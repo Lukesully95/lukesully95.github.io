@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,32 +366,25 @@
   ],
   "news": [
     {
-      "title": "Meta's $299 Muse Charm AI gadget goes on sale",
+      "title": "OpenAI brings Dots agents to ChatGPT Plus worldwide",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
+      "date": "Dec 3",
+      "type": "launch"
+    },
+    {
+      "title": "Jeff Dean's Discovery Loop raises $1.2B seed round",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "date": "Dec 2",
-      "type": "launch"
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "date": "Dec 3",
+      "type": "funding"
     },
     {
-      "title": "Nvidia and SpaceX unveil Kyber Galaxy for orbital AI data centers",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63735672/nvda-stock-surges-3-as-nvidia-teams-up-with-spacex-to-bring-ai-supercomputers-to-space",
-      "date": "Dec 2",
-      "type": "launch"
-    },
-    {
-      "title": "Google lets users opt out of AI training but keep Search history",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "date": "Dec 2",
-      "type": "policy"
-    },
-    {
-      "title": "Apple widens OpenAI lawsuit to 481 alleged trade secrets",
-      "source": "TipRanks",
-      "url": "https://www.tipranks.com/news/apple-aapl-expands-openai-lawsuit-alleges-481-trade-secrets-were-stolen",
-      "date": "Dec 2",
-      "type": "policy"
+      "title": "AWS to run Anthropic's Claude inside customers' own data centers",
+      "source": "iTWire",
+      "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+      "date": "Dec 3",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -991,6 +984,29 @@
         "url": "https://www.tipranks.com/news/apple-aapl-expands-openai-lawsuit-alleges-481-trade-secrets-were-stolen",
         "date": "Dec 2",
         "type": "policy"
+      }
+    ],
+    "2026-12-03": [
+      {
+        "title": "OpenAI brings Dots agents to ChatGPT Plus worldwide",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
+        "date": "Dec 3",
+        "type": "launch"
+      },
+      {
+        "title": "Jeff Dean's Discovery Loop raises $1.2B seed round",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "date": "Dec 3",
+        "type": "funding"
+      },
+      {
+        "title": "AWS to run Anthropic's Claude inside customers' own data centers",
+        "source": "iTWire",
+        "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+        "date": "Dec 3",
+        "type": "company"
       }
     ]
   }
