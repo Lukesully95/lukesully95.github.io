@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T11:49:07+00:00",
+"updated": "2026-12-04T17:50:43+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-02",
@@ -9676,6 +9676,16 @@
 "location": "Dealy Hall, Room 305, Fordham Rose Hill Campus, Bronx, NY"
 },
 {
+"date": "2026-12-07",
+"time": "20:00",
+"endTime": "21:00",
+"title": "Mandatory floor meeting (Res Life)",
+"category": "Work",
+"src": "gcal",
+"gid": "8sl43cbsk666q51loeos713gus",
+"location": "14th/17th floor lounge, McMahon 109"
+},
+{
 "date": "2026-12-08",
 "time": "06:00",
 "endTime": "07:00",
@@ -9878,6 +9888,15 @@
 "gid": "cl6qk6p140esodnlip1448arho_20261212T010000Z"
 },
 {
+"date": "2026-12-11",
+"time": "23:00",
+"endTime": "23:59",
+"title": "DUE: Gabelli course evaluations (close at midnight)",
+"category": "Personal",
+"src": "gcal",
+"gid": "erjlfqpnkdj85jf2trnouae89c"
+},
+{
 "date": "2026-12-12",
 "time": "09:00",
 "endTime": "10:00",
@@ -10038,6 +10057,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "cl6qk6p140esodnlip1448arho_20261215T010000Z"
+},
+{
+"date": "2026-12-14",
+"time": "16:30",
+"endTime": "17:00",
+"title": "DUE: Winter Break Stay request form",
+"category": "Personal",
+"src": "gcal",
+"gid": "4vdiq542d2nlldbugjlfhp52gk"
 },
 {
 "date": "2026-12-14",
