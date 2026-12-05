@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:24:45.685870+00:00",
+  "updated": "2026-12-05T04:35:02.067230+00:00",
   "prices": {
     "AMZN": {
       "price": 254.52,
@@ -24,9 +24,9 @@
     },
     "HODL": {
       "price": 13.78,
-      "change": -1.6363,
-      "changePct": -10.6141,
-      "prevClose": 15.4163
+      "change": -1.26,
+      "changePct": -8.3777,
+      "prevClose": 15.04
     },
     "JOBY": {
       "price": 3.74,
@@ -120,11 +120,11 @@
       "marketCap": 212403656059
     },
     "TCEHY": {
-      "price": 42.76,
-      "change": -0.41,
-      "changePct": -0.9497,
+      "price": 42.8,
+      "change": -0.37,
+      "changePct": -0.8571,
       "prevClose": 43.17,
-      "marketCap": 385037005904
+      "marketCap": 385397198452
     }
   }
 }
