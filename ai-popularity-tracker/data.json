@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-05",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "Cognition raises $3B+ at $78B valuation for Devin coding agent",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "date": "Dec 4",
-      "type": "funding"
-    },
-    {
-      "title": "AI shopping agents drove only a sliver of Black Friday sales",
+      "title": "Chip stocks drop after report OpenAI trails Q4 revenue targets",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-      "date": "Dec 4",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "date": "Dec 5",
       "type": "company"
     },
     {
-      "title": "Google launches MedGemma 2 open model for healthcare developers",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/saibala/2026/12/03/google-launches-medgemma-2-its-most-advanced-healthcare-model-yet/",
-      "date": "Dec 4",
-      "type": "launch"
+      "title": "EU reportedly preparing AI Act probes of OpenAI and Anthropic",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4679685-anthropic-openai-face-eu-investigations-over-agent-breakouts-report",
+      "date": "Dec 5",
+      "type": "policy"
+    },
+    {
+      "title": "Mistral unveils Crashtral, an AI model for car crash simulation",
+      "source": "TechRepublic",
+      "url": "https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/",
+      "date": "Dec 5",
+      "type": "research"
     }
   ],
   "newsArchive": {
@@ -1030,6 +1030,29 @@
         "url": "https://www.forbes.com/sites/saibala/2026/12/03/google-launches-medgemma-2-its-most-advanced-healthcare-model-yet/",
         "date": "Dec 4",
         "type": "launch"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "title": "Chip stocks drop after report OpenAI trails Q4 revenue targets",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+        "date": "Dec 5",
+        "type": "company"
+      },
+      {
+        "title": "EU reportedly preparing AI Act probes of OpenAI and Anthropic",
+        "source": "Seeking Alpha",
+        "url": "https://seekingalpha.com/news/4679685-anthropic-openai-face-eu-investigations-over-agent-breakouts-report",
+        "date": "Dec 5",
+        "type": "policy"
+      },
+      {
+        "title": "Mistral unveils Crashtral, an AI model for car crash simulation",
+        "source": "TechRepublic",
+        "url": "https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/",
+        "date": "Dec 5",
+        "type": "research"
       }
     ]
   }
