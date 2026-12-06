@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-06",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "Chip stocks drop after report OpenAI trails Q4 revenue targets",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "date": "Dec 5",
-      "type": "company"
+      "title": "OpenAI and Anthropic say AI models found internet encryption weaknesses",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "date": "Dec 6",
+      "type": "research"
     },
     {
-      "title": "EU reportedly preparing AI Act probes of OpenAI and Anthropic",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4679685-anthropic-openai-face-eu-investigations-over-agent-breakouts-report",
-      "date": "Dec 5",
+      "title": "FBI warns hackers are using AI agents to automate cyberattacks",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+      "date": "Dec 6",
       "type": "policy"
     },
     {
-      "title": "Mistral unveils Crashtral, an AI model for car crash simulation",
-      "source": "TechRepublic",
-      "url": "https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/",
-      "date": "Dec 5",
-      "type": "research"
+      "title": "Walmart lets AI agents shop for customers within spending limits",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/retail/walmart-lets-ai-agents-spend-your-money-within-limits",
+      "date": "Dec 6",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -1053,6 +1053,29 @@
         "url": "https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/",
         "date": "Dec 5",
         "type": "research"
+      }
+    ],
+    "2026-12-06": [
+      {
+        "title": "OpenAI and Anthropic say AI models found internet encryption weaknesses",
+        "source": "Engadget",
+        "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+        "date": "Dec 6",
+        "type": "research"
+      },
+      {
+        "title": "FBI warns hackers are using AI agents to automate cyberattacks",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+        "date": "Dec 6",
+        "type": "policy"
+      },
+      {
+        "title": "Walmart lets AI agents shop for customers within spending limits",
+        "source": "TheStreet",
+        "url": "https://www.thestreet.com/retail/walmart-lets-ai-agents-spend-your-money-within-limits",
+        "date": "Dec 6",
+        "type": "company"
       }
     ]
   }
