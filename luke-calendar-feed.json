@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-05T11:49:42+00:00",
+"updated": "2026-12-06T11:49:31+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
-"to": "2027-04-03",
+"to": "2027-04-04",
 "events": [
 {
 "date": "2026-01-15",
@@ -14182,6 +14182,69 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270403T190000Z"
+},
+{
+"date": "2027-04-04",
+"time": "09:00",
+"endTime": "10:00",
+"title": "Gym",
+"category": "Health",
+"src": "gcal",
+"gid": "bl5rqdtqosumq65cf69maa9i94_20270404T130000Z"
+},
+{
+"date": "2027-04-04",
+"time": "10:00",
+"endTime": "11:00",
+"title": "Shower",
+"category": "Health",
+"src": "gcal",
+"gid": "62tti5irhreboa8i2466t9u4v0_20270404T140000Z"
+},
+{
+"date": "2027-04-04",
+"time": "11:00",
+"endTime": "12:00",
+"title": "Driving Practice",
+"category": "Personal",
+"src": "gcal",
+"gid": "8indbqis1shk0beppjjumgcb74_20270404T150000Z"
+},
+{
+"date": "2027-04-04",
+"time": "12:00",
+"endTime": "13:00",
+"title": "Guitar",
+"category": "Personal",
+"src": "gcal",
+"gid": "uq9586novcuokp5irr2cbhr5l4_20270404T160000Z"
+},
+{
+"date": "2027-04-04",
+"time": "13:00",
+"endTime": "14:00",
+"title": "Acting Practice",
+"category": "Personal",
+"src": "gcal",
+"gid": "59rtkjo0hgf8q3o28mu58snmfk_20270404T170000Z"
+},
+{
+"date": "2027-04-04",
+"time": "14:00",
+"endTime": "15:00",
+"title": "Swim",
+"category": "Personal",
+"src": "gcal",
+"gid": "fe2ui2ck2s0k37dsnhq53t7pus_20270404T180000Z"
+},
+{
+"date": "2027-04-04",
+"time": "15:00",
+"endTime": "21:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "1dqjgd210v6id3of332lupq7gk_20270404T190000Z"
 }
 ]
 }
