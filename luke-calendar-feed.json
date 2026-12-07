@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-06T11:49:31+00:00",
+"updated": "2026-12-07T11:50:08+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
-"to": "2027-04-04",
+"to": "2027-04-05",
 "events": [
 {
 "date": "2026-01-15",
@@ -14245,6 +14245,51 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270404T190000Z"
+},
+{
+"date": "2027-04-05",
+"time": "06:00",
+"endTime": "07:00",
+"title": "Gym",
+"category": "Health",
+"src": "gcal",
+"gid": "j1d1j47a4dsskrqrvcsqq4b3bs_20270405T100000Z"
+},
+{
+"date": "2027-04-05",
+"time": "07:00",
+"endTime": "08:00",
+"title": "Shower",
+"category": "Health",
+"src": "gcal",
+"gid": "lj5dssregcqgepk25bfds7amic_20270405T110000Z"
+},
+{
+"date": "2027-04-05",
+"time": "08:00",
+"endTime": "10:00",
+"title": "Long walk",
+"category": "Personal",
+"src": "gcal",
+"gid": "sj87v47oi3r3jfjbc0ikumedl0_20270405T120000Z"
+},
+{
+"date": "2027-04-05",
+"time": "12:00",
+"endTime": "13:00",
+"title": "Basketball practice",
+"category": "Personal",
+"src": "gcal",
+"gid": "2jiig6suihrbj1pe0hsqa7si10_20270405T160000Z"
+},
+{
+"date": "2027-04-05",
+"time": "20:00",
+"endTime": "22:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "cl6qk6p140esodnlip1448arho_20270406T000000Z"
 }
 ]
 }
