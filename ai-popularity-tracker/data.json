@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-07",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "OpenAI and Anthropic say AI models found internet encryption weaknesses",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-      "date": "Dec 6",
+      "title": "OpenAI claims its AI disproved the smooth 4D Poincaré conjecture",
+      "source": "Technology.org",
+      "url": "https://www.technology.org/2026/12/07/openai-exotic-four-spheres-smooth-4d-poincare-conjecture-lean/",
+      "date": "Dec 7",
       "type": "research"
     },
     {
-      "title": "FBI warns hackers are using AI agents to automate cyberattacks",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
-      "date": "Dec 6",
-      "type": "policy"
+      "title": "Apple reportedly weighs an App Store for AI agents",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/phones/apples-next-app-store-idea-is-ai-that-uses-apps-so-you-dont-have-to/",
+      "date": "Dec 7",
+      "type": "company"
     },
     {
-      "title": "Walmart lets AI agents shop for customers within spending limits",
-      "source": "TheStreet",
-      "url": "https://www.thestreet.com/retail/walmart-lets-ai-agents-spend-your-money-within-limits",
-      "date": "Dec 6",
-      "type": "company"
+      "title": "YouTube cuts fully AI-generated music from subscription payouts",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+      "date": "Dec 7",
+      "type": "policy"
     }
   ],
   "newsArchive": {
@@ -1076,6 +1076,29 @@
         "url": "https://www.thestreet.com/retail/walmart-lets-ai-agents-spend-your-money-within-limits",
         "date": "Dec 6",
         "type": "company"
+      }
+    ],
+    "2026-12-07": [
+      {
+        "title": "OpenAI claims its AI disproved the smooth 4D Poincaré conjecture",
+        "source": "Technology.org",
+        "url": "https://www.technology.org/2026/12/07/openai-exotic-four-spheres-smooth-4d-poincare-conjecture-lean/",
+        "date": "Dec 7",
+        "type": "research"
+      },
+      {
+        "title": "Apple reportedly weighs an App Store for AI agents",
+        "source": "Digital Trends",
+        "url": "https://www.digitaltrends.com/phones/apples-next-app-store-idea-is-ai-that-uses-apps-so-you-dont-have-to/",
+        "date": "Dec 7",
+        "type": "company"
+      },
+      {
+        "title": "YouTube cuts fully AI-generated music from subscription payouts",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+        "date": "Dec 7",
+        "type": "policy"
       }
     ]
   }
