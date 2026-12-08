@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-08",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,24 +366,24 @@
   ],
   "news": [
     {
-      "title": "OpenAI claims its AI disproved the smooth 4D Poincaré conjecture",
-      "source": "Technology.org",
-      "url": "https://www.technology.org/2026/12/07/openai-exotic-four-spheres-smooth-4d-poincare-conjecture-lean/",
-      "date": "Dec 7",
-      "type": "research"
+      "title": "Meta launches its Muse personal AI agent in the EU",
+      "source": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/meta-launches-muse-ai-agent-in-eu",
+      "date": "Dec 8",
+      "type": "launch"
     },
     {
-      "title": "Apple reportedly weighs an App Store for AI agents",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/phones/apples-next-app-store-idea-is-ai-that-uses-apps-so-you-dont-have-to/",
-      "date": "Dec 7",
-      "type": "company"
+      "title": "AI coworker startup Viktor raises $100M at $2B valuation",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+      "date": "Dec 8",
+      "type": "funding"
     },
     {
-      "title": "YouTube cuts fully AI-generated music from subscription payouts",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
-      "date": "Dec 7",
+      "title": "Microsoft's Suleyman warns self-sustaining AI agents threaten global economy",
+      "source": "Semafor",
+      "url": "https://www.semafor.com/article/12/07/2026/microsofts-suleyman-warns-ai-agents-pose-threat-to-global-economy",
+      "date": "Dec 8",
       "type": "policy"
     }
   ],
@@ -1098,6 +1098,29 @@
         "source": "Axios",
         "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
         "date": "Dec 7",
+        "type": "policy"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "title": "Meta launches its Muse personal AI agent in the EU",
+        "source": "The Star (Reuters)",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/meta-launches-muse-ai-agent-in-eu",
+        "date": "Dec 8",
+        "type": "launch"
+      },
+      {
+        "title": "AI coworker startup Viktor raises $100M at $2B valuation",
+        "source": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+        "date": "Dec 8",
+        "type": "funding"
+      },
+      {
+        "title": "Microsoft's Suleyman warns self-sustaining AI agents threaten global economy",
+        "source": "Semafor",
+        "url": "https://www.semafor.com/article/12/07/2026/microsofts-suleyman-warns-ai-agents-pose-threat-to-global-economy",
+        "date": "Dec 8",
         "type": "policy"
       }
     ]
