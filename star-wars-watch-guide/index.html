@@ -148,6 +148,18 @@ ol.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .tag.new{color:#0a0a0a;background:#fff;border-color:transparent}
 .it.done label{opacity:.5}.it.done .t{text-decoration:line-through;text-decoration-color:var(--c)}
 .hide-done .it.done{display:none}
+.it[data-t=movie] label{padding:20px 18px;min-height:88px;border-color:color-mix(in srgb,var(--c) 50%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 14%,var(--bg2)),var(--bg2) 70%)}
+.it[data-t=movie] .t{font:800 23px/1.15 "Exo 2",sans-serif}
+.it[data-t=movie] .n{font-size:15px;margin-top:4px}
+.it[data-t=movie] .no{width:36px;height:36px;font-size:15px}
+.it.saga label{border-color:var(--gold);box-shadow:0 0 22px rgba(255,232,31,.16);background:linear-gradient(90deg,rgba(255,232,31,.12),var(--bg2) 70%)}
+.it.saga .t{color:var(--gold)}.it.saga .no{border-color:var(--gold);color:var(--gold)}
+.it[data-t=show] label{padding:14px 16px;min-height:66px}
+.it[data-t=show] .t{font-size:17.5px}
+.it[data-t=comic] label{padding:7px 16px;min-height:46px;background:transparent}
+.it[data-t=comic] .t{font-size:14.5px;font-weight:500}
+.it[data-t=comic] .n{font-size:13px;margin-top:0}
+.it[data-t=comic] .no{width:26px;height:26px;font-size:12px}
 @media(max-width:600px){.it label{grid-template-columns:24px minmax(0,1fr)}.it .when{grid-column:2}.it .mid,.it .tg{grid-column:2}.tg{justify-content:flex-start}}
 .empty{color:var(--dim);padding:20px 0;display:none}
 </style>
@@ -319,7 +331,7 @@ document.getElementById("main").innerHTML=ERAS.map((e,ei)=>`
   <div class="esaber"><i></i></div><div class="epc"></div>
  </div>${planet(css(e.c),ei)}</div>
  <ol class="list">${I.map(x=>x[1]!==ei?"":`
-  <li class="it" data-t="${x[2]}" data-k="${x[6].includes("k")?1:0}" data-s="${esc((x[3]+" "+x[5]).toLowerCase())}">
+  <li class="it${/^Episode /.test(x[3])?" saga":""}" data-t="${x[2]}" data-k="${x[6].includes("k")?1:0}" data-s="${esc((x[3]+" "+x[5]).toLowerCase())}">
    <label><input type="checkbox" data-id="${esc(x[0])}">
     <span class="when"><b class="no">${no[x[0]]}</b>${esc(x[4])}</span>
     <span class="mid"><span class="t">${esc(x[3])}</span><span class="n">${esc(x[5])}</span></span>
