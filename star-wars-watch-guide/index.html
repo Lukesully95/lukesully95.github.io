@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Wars Watch Order Guide</title>
+<meta name="description" content="Every Star Wars movie, show and big comic in story order. A simple watch order guide you can check off as you go.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: a fan's field guide — confident, fun, exact about dates.
+   IDEA: a hyperspace route map; each era is a jump on the journey across the galaxy.
+   PICTURE: live starfield hero with a ringed planet, and a glowing saber timeline of six eras with a dot per story.
+   COLOUR and TYPE: deep space black, crawl gold #ffe81f as the accent, each era its own saber colour. Exo 2 + Inter.
+   LAYOUT: hero + timeline, sticky filter bar, era sections with planet banners and checkable rows, countdown band, footer. */
+:root{color-scheme:dark;--bg:#04050b;--bg2:#0c1020;--bg3:#121832;--line:rgba(255,255,255,.1);--ink:#f2f4ff;--dim:#a2abcf;--gold:#ffe81f;--hr:#ffd25a;--pq:#4fa8ff;--dt:#ff4a5e;--ot:#4ee07f;--nr:#3fd8cc;--sq:#b783ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+h1,h2,h3{font-family:"Exo 2",Inter,sans-serif;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.fig{position:relative}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(760px,100svh);display:flex;flex-direction:column;justify-content:center;background:radial-gradient(70% 60% at 80% 10%,rgba(79,168,255,.16),transparent 70%),radial-gradient(60% 60% at 0% 100%,rgba(255,74,94,.13),transparent 70%),var(--bg)}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+.planet{position:absolute;right:-6vw;top:50%;translate:0 -50%;width:min(52vw,620px);aspect-ratio:1;pointer-events:none}
+.hero .in{position:relative;width:100%}
+.hero .copy{max-width:640px}
+.kick{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 10px}
+.hero h1{font-size:clamp(38px,6.4vw,72px);line-height:1.02;font-weight:800;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.hero h1 em{font-style:normal;color:var(--gold);text-shadow:0 0 24px rgba(255,232,31,.35)}
+.lede{color:var(--dim);font-size:17px;max-width:56ch;margin:16px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 30px;margin:26px 0 0}
+.stat b{display:block;font:800 30px/1 "Exo 2",sans-serif}
+.stat span{color:var(--dim);font-size:13px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--gold);color:#0a0a0a;font-weight:700;text-decoration:none;box-shadow:0 0 28px rgba(255,232,31,.35)}
+.cta:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:820px){.planet{opacity:.45;right:-30vw;width:90vw}}
+</style>
+<header class="hero band">
+ <canvas id="stars" aria-hidden="true"></canvas>
+ <svg class="planet" viewBox="0 0 400 400" aria-hidden="true">
+  <defs>
+   <radialGradient id="pg" cx="35%" cy="32%" r="75%"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".35" stop-color="#d9773a"/><stop offset=".75" stop-color="#5a1f2c"/><stop offset="1" stop-color="#12060c"/></radialGradient>
+   <radialGradient id="glow" r="50%"><stop offset=".7" stop-color="#ff9a4a" stop-opacity=".35"/><stop offset="1" stop-color="#ff9a4a" stop-opacity="0"/></radialGradient>
+   <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#ffe81f" stop-opacity="0"/><stop offset=".5" stop-color="#ffe9b0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe81f" stop-opacity="0"/></linearGradient>
+   <clipPath id="back"><rect x="0" y="0" width="400" height="200"/></clipPath>
+  </defs>
+  <circle cx="200" cy="200" r="190" fill="url(#glow)"/>
+  <ellipse cx="200" cy="205" rx="195" ry="42" fill="none" stroke="url(#ring)" stroke-width="6" clip-path="url(#back)" transform="rotate(-14 200 200)"/>
+  <circle cx="200" cy="200" r="140" fill="url(#pg)"/>
+  <g opacity=".22" fill="none" stroke="#fff"><path d="M70 170 Q200 150 330 175" stroke-width="5"/><path d="M64 215 Q200 235 336 205" stroke-width="3"/><path d="M90 260 Q200 280 312 250" stroke-width="6"/></g>
+  <ellipse cx="200" cy="205" rx="195" ry="42" fill="none" stroke="url(#ring)" stroke-width="6" transform="rotate(-14 200 200)" stroke-dasharray="0 307 307 0"/>
+  <circle cx="340" cy="70" r="14" fill="#9aa3c7"/><circle cx="345" cy="66" r="14" fill="#04050b" opacity=".55"/>
+ </svg>
+ <div class="in"><div class="copy">
+  <p class="kick">The simple watch order guide</p>
+  <h1>Every <em>Star Wars</em> story, in the order it happened</h1>
+  <p class="lede">Not sure what to watch first? This list puts every Star Wars movie, show and big comic in story order. Start at the top, work your way down, and check things off as you go.</p>
+  <div class="stats" id="stats"></div>
+  <a class="cta" href="#timeline">Start here ↓</a>
+ </div></div>
+</header>
+
+<style>
+.tl{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.tl h2,.soon h2{font-size:clamp(28px,3.6vw,40px);line-height:1.05}
+.sub{color:var(--dim);margin:8px 0 0;max-width:68ch}
+#tlfig{height:230px;margin-top:26px}
+#tlfig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#tlfig a{cursor:pointer}
+#tlfig a:focus-visible rect{stroke:#fff;stroke-width:2}
+.mode{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.mode div{flex:1 1 220px;border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.025)}
+.mode b{font-family:"Exo 2",sans-serif;font-size:17px;color:var(--gold)}
+.mode p{margin:4px 0 0;color:var(--dim);font-size:14.5px}
+.how{font-size:20px;margin-top:30px}.how+.mode{margin-top:12px}
+.key{color:var(--dim);font-size:15px;max-width:76ch;margin:16px 0 0}.key strong{color:var(--ink)}
+</style>
+<section class="band tl" id="timeline"><div class="in">
+ <h2>The galaxy at a glance</h2>
+ <p class="sub">The story is split into six eras, oldest first. Each dot is one movie, show or comic. Dots fill in as you finish them. Tap an era to jump to it.</p>
+ <div class="fig" id="tlfig"></div>
+ <h3 class="how">How to use this guide</h3>
+ <div class="mode">
+  <div><b>1. Start at the top</b><p>Everything is numbered in story order. Watch number 1, then 2, and keep going down.</p></div>
+  <div><b>2. Short on time?</b><p>Tap <strong>Essentials</strong> below. It shows only the must-watch movies and shows and skips the rest.</p></div>
+  <div><b>3. Check it off</b><p>Tick the box when you finish something. Your progress saves on this device.</p></div>
+ </div>
+ <p class="key"><strong>What do BBY and ABY mean?</strong> They're Star Wars years. <strong>BBY</strong> is how many years before the first movie (A New Hope). <strong>ABY</strong> is how many years after it. So 32 BBY happens long before 4 ABY.</p>
+ <p class="key">Want the order the movies came out in theaters instead? Watch Episodes IV, V and VI first, then I, II and III, then everything else.</p>
+</div></section>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:rgba(4,5,11,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:12px max(5vw,16px)}
+.chip{font:600 14px Inter,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:#0a0a0a;border-color:transparent}
+.chip:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#q{flex:1 1 200px;font:16px Inter,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px}
+.tog{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:14px;min-height:44px;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--gold)}
+</style>
+<div class="bar"><div class="in" role="toolbar" aria-label="Filters">
+ <button class="chip" data-f="all" aria-pressed="true">All</button>
+ <button class="chip" data-f="key" aria-pressed="false">Essentials</button>
+ <button class="chip" data-f="movie" aria-pressed="false">Movies</button>
+ <button class="chip" data-f="show" aria-pressed="false">Shows</button>
+ <button class="chip" data-f="comic" aria-pressed="false">Comics</button>
+ <input id="q" type="search" placeholder="Search titles, characters…" aria-label="Search">
+ <label class="tog"><input type="checkbox" id="hd"> Hide finished</label>
+</div></div>
+
+<style>
+.era{border-top:1px solid var(--line);position:relative;overflow:hidden}
+.era::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 100% 0%,color-mix(in srgb,var(--c) 14%,transparent),transparent 70%);pointer-events:none}
+.era .in{position:relative}
+.ehead{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:20px;align-items:center;margin-bottom:18px}
+.ehead h2{font-size:clamp(28px,3.6vw,40px);line-height:1.05}
+.ehead .yrs{color:var(--c);font-weight:600;white-space:nowrap;margin-top:4px}
+.edesc{color:var(--dim);max-width:66ch;margin:8px 0 0}
+.esaber{height:4px;border-radius:4px;background:#232842;margin-top:14px;max-width:420px;position:relative}
+.esaber i{position:absolute;inset:0 auto 0 0;border-radius:4px;background:var(--c);box-shadow:0 0 12px var(--c),0 0 2px #fff;transition:width .5s}
+.epc{color:var(--dim);font-size:13px;margin-top:6px}
+.eplanet{width:150px;height:150px}
+@media(max-width:600px){.ehead{grid-template-columns:minmax(0,1fr) 84px}.eplanet{width:84px;height:84px}}
+ol.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.it label{display:grid;grid-template-columns:28px 148px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:color-mix(in srgb,var(--bg2) 92%,transparent);border:1px solid var(--line);border-radius:12px;padding:12px 16px;cursor:pointer;min-height:58px;transition:border-color .2s}
+.it label:hover{border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+.it input{width:20px;height:20px;accent-color:var(--c);margin:0}
+.it .when{color:var(--c);font-size:13px;font-weight:600;display:flex;align-items:center;gap:10px}
+.no{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);color:var(--ink);font:700 13px "Exo 2",sans-serif}
+.it .t{font-weight:600}
+.it .n{display:block;color:var(--dim);font-size:14px;font-weight:400;margin-top:2px}
+.tg{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap;border:1px solid var(--line);color:var(--dim)}
+.tag.movie{color:#0a0a0a;background:var(--c);border-color:transparent}
+.tag.k{color:var(--gold);border-color:rgba(255,232,31,.4)}
+.tag.new{color:#0a0a0a;background:#fff;border-color:transparent}
+.it.done label{opacity:.5}.it.done .t{text-decoration:line-through;text-decoration-color:var(--c)}
+.hide-done .it.done{display:none}
+@media(max-width:600px){.it label{grid-template-columns:24px minmax(0,1fr)}.it .when{grid-column:2}.it .mid,.it .tg{grid-column:2}.tg{justify-content:flex-start}}
+.empty{color:var(--dim);padding:20px 0;display:none}
+</style>
+<main id="main"></main>
+
+<style>
+.soon{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;background:rgba(255,255,255,.025);position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold);box-shadow:0 0 14px var(--gold);opacity:.8}
+.card .d{font:700 15px Inter,sans-serif;color:var(--gold)}
+.card .cd{font:800 34px/1 "Exo 2",sans-serif;margin-top:10px}
+.card .cd small{font:500 13px Inter,sans-serif;color:var(--dim);margin-left:6px}
+.card h3{font-size:18px;margin-top:10px}.card p{color:var(--dim);font-size:14.5px;margin:6px 0 0}
+.card .ty{display:inline-block;margin-top:10px}
+</style>
+<section class="band soon" id="coming-soon"><div class="in">
+ <h2>Coming next</h2>
+ <p class="sub">What's on the way. Things move here into the timeline once they're out.</p>
+ <div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--ink)}
+.reset{background:none;border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:0 16px;min-height:44px;font:14px Inter,sans-serif;cursor:pointer}
+</style>
+<footer class="band"><div class="in">
+ <p id="upd"></p>
+ <p>This list only has official (canon) stories. Star Wars: Visions, the LEGO specials and straight comic adaptations of the movies and shows are fun extras, but they aren't on the list. Novels aren't listed either.</p>
+ <p>Want every novel and one-shot too? <a href="https://starwars.fandom.com/wiki/Timeline_of_canon_media">Wookieepedia's canon media timeline</a> has them all.</p>
+ <p>A fan-made guide. Not affiliated with Lucasfilm or Disney.</p>
+ <button class="reset" id="reset">Clear my checkmarks</button>
+</div></footer>
+
+<script type="application/json" id="data">
+{
+"updated":"2026-12-08",
+"eras":[
+ {"id":"high-republic","name":"The High Republic","yrs":"382–132 BBY","c":"--hr","d":"Centuries before the Skywalkers, the Jedi are at their peak, the Nihil terrorize the frontier, and something dark is stirring. Comics carry most of this era."},
+ {"id":"prequels","name":"Prequels & Clone Wars","yrs":"32–19 BBY","c":"--pq","d":"Anakin's rise and fall, the Clone Wars, and the Republic rotting from the inside until Palpatine takes it all."},
+ {"id":"dark-times","name":"Dark Times & Rebellion","yrs":"19–0 BBY","c":"--dt","d":"The Empire rules, the Jedi are hunted, and a rebellion slowly builds, ending with the Death Star plans."},
+ {"id":"original-trilogy","name":"Original Trilogy","yrs":"0–5 ABY","c":"--ot","d":"Luke, Leia, Han and Vader. Marvel's comics fill the years between each movie with hundreds of issues."},
+ {"id":"new-republic","name":"The New Republic","yrs":"5–11 ABY","c":"--nr","d":"The Empire is gone but its remnants aren't. Din Djarin, Grogu, Boba Fett and Ahsoka hold this era together."},
+ {"id":"sequels","name":"Sequel Era","yrs":"28–35 ABY","c":"--sq","d":"Ben Solo falls, the First Order rises, and Rey, Finn and Poe take over the story."}
+],
+"_items":"[id, era index, movie|show|comic, title, in-universe time, note, flags: k = essential, n = new in 2026]",
+"items":[
+ ["i0",0,"comic","The High Republic: The Blade","382 BBY","Jedi Porter Engle's origin",""],
+ ["i1",0,"comic","The High Republic (2022) #1–10 & High Republic Adventures (2022)","382 BBY","Phase II of the High Republic",""],
+ ["i2",0,"comic","The High Republic (2021) #1–15 & High Republic Adventures (2021)","232 BBY","Phase I: the Great Disaster and the Nihil",""],
+ ["i3",0,"comic","The Monster of Temple Peak & Trail of Shadows","232 BBY","Phase I companion stories",""],
+ ["i4",0,"show","Young Jedi Adventures","232 BBY","Animated, made for kids, all seasons",""],
+ ["i5",0,"comic","The High Republic: Shadows of Starlight & Phase III titles","230 BBY","The end of the High Republic",""],
+ ["i6",0,"comic","The Acolyte: Kelnacca","133 BBY","One-shot prequel to the show",""],
+ ["i7",0,"show","The Acolyte — Season 1","132 BBY","Live action, a century before the prequels","k"],
+ ["i8",1,"comic","Star Wars: Jedi Knights","c. 40 BBY","Qui-Gon and Obi-Wan's missions before Phantom Menace","n"],
+ ["i9",1,"comic","Darth Maul (2017) #1–5","c. 33 BBY","Maul hunting Jedi before Episode I",""],
+ ["i10",1,"comic","Qui-Gon Jinn, Jango Fett & Mace Windu miniseries","pre-32 BBY","Marvel",""],
+ ["i11",1,"movie","Episode I: The Phantom Menace","32 BBY","Where the Skywalker saga starts","k"],
+ ["i12",1,"comic","Obi-Wan & Anakin #1–5","29 BBY","Between Episodes I and II",""],
+ ["i13",1,"comic","Age of Republic one-shots","32–19 BBY","Qui-Gon, Obi-Wan, Anakin, Padmé, Dooku, Maul, Grievous, Jango",""],
+ ["i14",1,"movie","Episode II: Attack of the Clones","22 BBY","The Clone Wars begin","k"],
+ ["i15",1,"show","Tales of the Jedi","68–19 BBY","Ahsoka and Dooku origin shorts",""],
+ ["i16",1,"movie","The Clone Wars (2008 film)","22 BBY","Animated movie that launches the series",""],
+ ["i17",1,"show","The Clone Wars — Seasons 1–7","22–19 BBY","133 episodes. The heart of the era","k"],
+ ["i18",1,"comic","Darth Maul: Son of Dathomir #1–4","20 BBY","Dark Horse, ties into Clone Wars",""],
+ ["i19",1,"show","Tales of the Underworld","c. 20–2 BBY","Asajj Ventress and Cad Bane shorts","n"],
+ ["i20",1,"movie","Episode III: Revenge of the Sith","19 BBY","Order 66 and the birth of Vader","k"],
+ ["i21",2,"comic","Darth Vader: Dark Lord of the Sith (2017) #1–25","19 BBY","Right after Revenge of the Sith. Essential reading","k"],
+ ["i22",2,"comic","Kanan: The Last Padawan #1–12","19 BBY","An Order 66 survivor story",""],
+ ["i23",2,"show","The Bad Batch — Seasons 1–3","19–18 BBY","Clone Force 99 after Order 66","k"],
+ ["shadow-of-maul",2,"comic","Shadow of Maul #1–5","c. 18 BBY","Prequel to Maul: Shadow Lord. A detective and his droid on the crime planet Janix","n"],
+ ["i24",2,"show","Maul: Shadow Lord — Season 1","c. 18 BBY","Maul rebuilds his criminal empire. Released April 2026","nk"],
+ ["i25",2,"comic","Jedi: Fallen Order – Dark Temple #1–5","c. 18 BBY","Video game tie-in",""],
+ ["i26",2,"comic","Inquisitors #1–4","c. 18 BBY","Vader's Jedi hunters",""],
+ ["i27",2,"comic","Han Solo: Imperial Cadet #1–5","c. 13 BBY","Han in the Imperial Academy",""],
+ ["i28",2,"comic","Lando: Double or Nothing #1–5","c. 10 BBY","Pre-Solo",""],
+ ["i29",2,"movie","Solo: A Star Wars Story","13–10 BBY","How Han met Chewie and Lando","k"],
+ ["i30",2,"show","Obi-Wan Kenobi","9 BBY","Obi-Wan vs. Vader, ten years after Order 66","k"],
+ ["i31",2,"show","Tales of the Empire","19–8 BBY","Morgan Elsbeth and Barriss Offee shorts",""],
+ ["i32",2,"comic","Thrawn #1–6","c. 8–2 BBY","Thrawn's rise in the Empire",""],
+ ["i33",2,"show","Andor — Seasons 1–2","5–0 BBY","Cassian's path to rebellion. Widely called the best Star Wars show","k"],
+ ["i34",2,"show","Rebels — Seasons 1–4","5–0 BBY","The Ghost crew. Sets up Ahsoka","k"],
+ ["i35",2,"movie","Rogue One: A Star Wars Story","0 BBY","Stealing the Death Star plans. Turns 10 on Dec 16, 2026","k"],
+ ["i36",3,"movie","Episode IV: A New Hope","0 ABY","Where it all started in 1977","k"],
+ ["i37",3,"comic","Star Wars (2015) & Darth Vader (2015)","0–3 ABY","Main Marvel runs between IV and V, including Vader Down and The Screaming Citadel",""],
+ ["i38",3,"comic","Doctor Aphra (2016) #1–40","0–3 ABY","The best original character in canon comics",""],
+ ["i39",3,"movie","Episode V: The Empire Strikes Back","3 ABY","\"I am your father\"","k"],
+ ["i40",3,"comic","Star Wars (2020), Darth Vader (2020), Bounty Hunters & Doctor Aphra (2020)","3–4 ABY","Between V and VI, including War of the Bounty Hunters, Crimson Reign, Hidden Empire and Dark Droids",""],
+ ["i41",3,"comic","Galaxy's Edge: Echoes of the Empire #1–5","Civil War era","Tie-in to Disney's revamped Galaxy's Edge","n"],
+ ["i42",3,"movie","Episode VI: Return of the Jedi","4 ABY","The Emperor falls","k"],
+ ["i43",3,"comic","Shattered Empire #1–4","4 ABY","Right after Endor",""],
+ ["i44",3,"comic","Star Wars (2025)","4–5 ABY","Marvel's flagship relaunch, set after Return of the Jedi","n"],
+ ["i45",3,"comic","The Battle of Jakku: Insurgency Rising, Republic Under Siege & Last Stand","5 ABY","Three-part event. The Empire's final battle","n"],
+ ["i46",4,"show","The Mandalorian — Seasons 1–3","9 ABY","Din Djarin and Grogu. Watch Book of Boba Fett before Season 3","k"],
+ ["i47",4,"show","The Book of Boba Fett","9 ABY","Watch after Mandalorian Season 2","k"],
+ ["i48",4,"show","Skeleton Crew","c. 9 ABY","Kids lost in the galaxy, with Jude Law",""],
+ ["i49",4,"show","Ahsoka — Season 1","c. 9–11 ABY","Sequel to Rebels; Thrawn returns","k"],
+ ["i50",4,"movie","The Mandalorian & Grogu","c. 9 ABY","In theaters May 2026","nk"],
+ ["i51",5,"comic","The Rise of Kylo Ren #1–4","c. 28 ABY","How Ben Solo fell",""],
+ ["i52",5,"comic","Poe Dameron #1–31","c. 34 ABY","Resistance missions before The Force Awakens",""],
+ ["i53",5,"show","Resistance — Seasons 1–2","34 ABY","Animated, runs alongside VII and VIII",""],
+ ["i54",5,"comic","Age of Resistance one-shots","34 ABY","Rey, Finn, Poe, Rose, Kylo, Hux, Snoke, Phasma",""],
+ ["i55",5,"movie","Episode VII: The Force Awakens","34 ABY","Rey, Finn and the First Order","k"],
+ ["i56",5,"comic","Captain Phasma #1–4","34 ABY","Between VII and VIII",""],
+ ["i57",5,"movie","Episode VIII: The Last Jedi","34 ABY","Luke's last stand","k"],
+ ["i58",5,"comic","Star Wars: Legacy of Vader","34 ABY","Kylo Ren chases Vader's past","n"],
+ ["i59",5,"comic","Allegiance #1–4","35 ABY","Between VIII and IX",""],
+ ["fall-of-kylo-ren",5,"comic","The Fall of Kylo Ren #1–5","35 ABY","Picks up after Legacy of Vader and runs right up to The Rise of Skywalker. Finished Dec 2026","n"],
+ ["i60",5,"movie","Episode IX: The Rise of Skywalker","35 ABY","The end of the Skywalker saga","k"]
+],
+"_soon":"[ISO date or empty, date label, title, note, type]",
+"soon":[
+ ["2027-01-13","Jan 13, 2027","Star Wars/Marvel: Hope Assembles","Kevin Smith's six-issue crossover that drops Star Wars characters onto Marvel's Earth, for the 50th anniversary.","Comic"],
+ ["2027-01-20","Jan 20, 2027","Ahsoka — Season 2","Disney+. Picks up with Ahsoka, Sabine and Huyang stranded on Peridea, chasing Thrawn.","Show"],
+ ["2027-01-20","Jan 20, 2027","Ahsoka: Escape from Thrawn #1","Five-issue comic by Dave Filoni about Ezra's escape, out the same day as Season 2.","Comic"],
+ ["2027-02-19","Feb 19, 2027","A New Hope, back in theaters","The 1977 original returns for its 50th anniversary, including IMAX 70mm.","Movie"],
+ ["2027-04-01","Apr 1–4, 2027","Star Wars Celebration","Los Angeles. Where the next big announcements usually drop.","Event"],
+ ["2027-05-28","May 28, 2027","Star Wars: Starfighter","Shawn Levy's film with Ryan Gosling, Matt Smith, Mia Goth and Amy Adams, set years after The Rise of Skywalker.","Movie"],
+ ["","Late 2027","Maul: Shadow Lord — Season 2","Already confirmed. Maul's story continues on Disney+.","Show"],
+ ["","TBA","Episode X","Jon Watts directing, Simon Kinberg writing. Screen tests for a new generation of heroes started in December 2026.","Movie"]
+]
+}
+</script>
+<script>
+{
+const D=JSON.parse(document.getElementById("data").textContent);
+const ERAS=D.eras,I=D.items;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const lab={movie:"Movie",show:"Show",comic:"Comic"};
+const KEY="sw-order-done-v1";
+let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const no={};I.forEach((x,i)=>no[x[0]]=i+1);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}};
+
+/* era planets */
+const planet=(c,i)=>`<svg class="eplanet" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="ep${i}" cx="34%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".25" stop-color="${c}"/><stop offset=".8" stop-color="${c}" stop-opacity=".35"/><stop offset="1" stop-color="#04050b"/></radialGradient></defs><circle cx="50" cy="50" r="46" fill="${c}" opacity=".12"/><circle cx="50" cy="50" r="34" fill="url(#ep${i})"/>${i%2?`<ellipse cx="50" cy="52" rx="48" ry="9" fill="none" stroke="${c}" stroke-opacity=".6" stroke-width="1.5" transform="rotate(-18 50 50)"/>`:`<circle cx="84" cy="20" r="5" fill="${c}" opacity=".7"/>`}</svg>`;
+
+document.getElementById("main").innerHTML=ERAS.map((e,ei)=>`
+<section class="band era" id="${e.id}" style="--c:var(${e.c})"><div class="in">
+ <div class="ehead"><div>
+  <h2>${esc(e.name)}</h2><div class="yrs">${esc(e.yrs)}</div>
+  <p class="edesc">${esc(e.d)}</p>
+  <div class="esaber"><i></i></div><div class="epc"></div>
+ </div>${planet(css(e.c),ei)}</div>
+ <ol class="list">${I.map(x=>x[1]!==ei?"":`
+  <li class="it" data-t="${x[2]}" data-k="${x[6].includes("k")?1:0}" data-s="${esc((x[3]+" "+x[5]).toLowerCase())}">
+   <label><input type="checkbox" data-id="${esc(x[0])}">
+    <span class="when"><b class="no">${no[x[0]]}</b>${esc(x[4])}</span>
+    <span class="mid"><span class="t">${esc(x[3])}</span><span class="n">${esc(x[5])}</span></span>
+    <span class="tg"><span class="tag ${x[2]}">${lab[x[2]]}</span>${x[6].includes("k")?'<span class="tag k">Essential</span>':""}${x[6].includes("n")?'<span class="tag new">New</span>':""}</span>
+   </label></li>`).join("")}</ol>
+ <p class="empty">Nothing here matches.</p>
+</div></section>`).join("");
+
+const boxes=[...document.querySelectorAll(".it input")];
+boxes.forEach(b=>{b.checked=!!done[b.dataset.id];b.closest(".it").classList.toggle("done",b.checked)});
+
+/* timeline figure */
+const fig=document.getElementById("tlfig"),SH=["High Rep.","Prequels","Dark Times","Original","New Rep.","Sequels"];
+function drawTL(){
+ const W=fig.clientWidth,H=fig.clientHeight,n=ERAS.length,gap=W<520?6:14,sw=(W-gap*(n-1))/n,small=W<620;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Timeline of the six eras">`;
+ s+=`<line x1="0" x2="${W}" y1="70" y2="70" stroke="rgba(255,255,255,.12)" stroke-dasharray="2 6"/>`;
+ ERAS.forEach((e,ei)=>{
+  const x=ei*(sw+gap),c=css(e.c),its=I.filter(t=>t[1]===ei),dn=its.filter(t=>done[t[0]]).length;
+  s+=`<a href="#${e.id}" tabindex="0"><rect x="${x}" y="40" width="${sw}" height="180" rx="12" fill="rgba(255,255,255,.025)" stroke="rgba(255,255,255,.08)"/>`;
+  s+=`<rect x="${x+8}" y="68" width="${sw-16}" height="5" rx="3" fill="${c}" opacity=".9" style="filter:drop-shadow(0 0 6px ${c})"/>`;
+  const cols=Math.max(2,Math.floor((sw-16)/14)),r=small?3:4.2,rmax=Math.max(...ERAS.map((_,j)=>Math.ceil(I.filter(t=>t[1]===j).length/cols))),dy=Math.min(14,(H-150)/rmax);
+  its.forEach((t,k)=>{const cx=x+14+(k%cols)*((sw-28)/Math.max(cols-1,1)),cy=92+Math.floor(k/cols)*dy;
+   s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${done[t[0]]?c:"none"}" stroke="${c}" stroke-opacity="${done[t[0]]?1:.55}"/>`});
+  s+=`<text x="${x+10}" y="${H-36}" fill="#f2f4ff" font-family="Exo 2" font-weight="700" font-size="${small?11:14}">${esc(small?SH[ei]:e.name)}</text>`;
+  s+=`<text x="${x+10}" y="${H-18}" fill="${c}" font-family="Inter" font-size="${small?10:12.5}">${small?dn+"/"+its.length:esc(e.yrs)+" · "+dn+"/"+its.length}</text></a>`;
+ });
+ const yx=3*(sw+gap)-gap/2;
+ s+=`<line x1="${yx}" x2="${yx}" y1="10" y2="40" stroke="#ffe81f"/><text x="${yx}" y="22" text-anchor="${small?"middle":"end"}" dx="${small?0:-6}" fill="#ffe81f" font-family="Inter" font-weight="600" font-size="12">${small?"Year 0":"Battle of Yavin · year 0"}</text></svg>`;
+ fig.innerHTML=s;
+}
+const tlro=new ResizeObserver(drawTL);tlro.observe(fig);
+
+function stats(){
+ const n=I.length,d=boxes.filter(b=>b.checked).length,cnt=t=>I.filter(x=>x[2]===t).length;
+ document.getElementById("stats").innerHTML=[[cnt("movie"),"movies"],[cnt("show"),"shows"],[cnt("comic"),"comic runs"],[d+" / "+n,"you've finished"]]
+  .map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+ ERAS.forEach(e=>{const bs=[...document.querySelectorAll("#"+e.id+" .it input")],dn=bs.filter(b=>b.checked).length,sec=document.getElementById(e.id);
+  sec.querySelector(".esaber i").style.width=Math.max(dn/bs.length*100,3)+"%";sec.querySelector(".epc").textContent=dn+" of "+bs.length+" done"});
+ drawTL();
+}
+stats();
+document.getElementById("main").addEventListener("change",ev=>{
+ const b=ev.target;if(!b.dataset.id)return;
+ if(b.checked)done[b.dataset.id]=1;else delete done[b.dataset.id];
+ b.closest(".it").classList.toggle("done",b.checked);save();stats();
+});
+let f="all";
+function filt(){
+ const q=document.getElementById("q").value.trim().toLowerCase();
+ document.querySelectorAll(".era").forEach(sec=>{let shown=0;
+  sec.querySelectorAll(".it").forEach(li=>{const ok=(f==="all"||(f==="key"?li.dataset.k==="1":li.dataset.t===f))&&(!q||li.dataset.s.includes(q));li.hidden=!ok;if(ok)shown++});
+  sec.querySelector(".empty").style.display=shown?"none":"block"});
+}
+document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{f=c.dataset.f;document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));filt()}));
+document.getElementById("q").addEventListener("input",filt);
+document.getElementById("hd").addEventListener("change",e=>document.body.classList.toggle("hide-done",e.target.checked));
+document.getElementById("reset").addEventListener("click",()=>{done={};save();boxes.forEach(b=>{b.checked=false;b.closest(".it").classList.remove("done")});stats()});
+
+/* countdown cards */
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+document.getElementById("cards").innerHTML=D.soon.filter(x=>!x[0]||pd(x[0])>=today).map(x=>{
+ const days=x[0]?Math.round((pd(x[0])-today)/864e5):null;
+ return `<div class="card"><div class="d">${esc(x[1])}</div>${days!==null?`<div class="cd">${days===0?"Today":days}<small>${days===0?"":days===1?"day to go":"days to go"}</small></div>`:""}<h3>${esc(x[2])}</h3><p>${esc(x[3])}</p><span class="tag ty">${esc(x[4])}</span></div>`}).join("");
+const ud=pd(D.updated);
+document.getElementById("upd").textContent="Last updated "+ud.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+". New releases and announcements get added every week.";
+
+/* starfield: one hyperspace jump on load, then a slow drift */
+const cv=document.getElementById("stars"),cx=cv.getContext("2d"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let S=[],w=0,h=0,t0=performance.now();
+function size(){const r=devicePixelRatio||1;w=cv.clientWidth;h=cv.clientHeight;cv.width=w*r;cv.height=h*r;cx.setTransform(r,0,0,r,0,0);
+ S=Array.from({length:Math.round(w*h/2600)},()=>({x:Math.random()*2-1,y:Math.random()*2-1,z:Math.random()*.9+.1,b:Math.random()}))}
+const cvro=new ResizeObserver(size);cvro.observe(cv);size();
+function frame(t){
+ const e=(t-t0)/1000,warp=still?0:Math.max(0,1-e/1.6),sp=still?0:.0006+warp*.03;
+ cx.fillStyle=warp>0?"rgba(4,5,11,.35)":"#04050b";cx.fillRect(0,0,w,h);
+ const ox=w*.38,oy=h*.5;
+ for(const s of S){const pz=s.z;s.z-=sp;if(s.z<=.02){s.z=1;s.x=Math.random()*2-1;s.y=Math.random()*2-1}
+  const k=Math.max(w,h)*.5,x=ox+s.x/s.z*k,y=oy+s.y/s.z*k,px=ox+s.x/pz*k,py=oy+s.y/pz*k,a=Math.min(1,(1-s.z)*1.4)*(.5+s.b*.5);
+  cx.strokeStyle=s.b>.92?`rgba(255,232,150,${a})`:`rgba(220,232,255,${a})`;cx.lineWidth=(1-s.z)*1.8+.3;
+  cx.beginPath();cx.moveTo(px,py);cx.lineTo(x+.1,y+.1);cx.stroke()}
+ if(!still)requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
