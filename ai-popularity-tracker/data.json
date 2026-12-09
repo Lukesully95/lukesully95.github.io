@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-09",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,24 +366,24 @@
   ],
   "news": [
     {
-      "title": "Meta launches its Muse personal AI agent in the EU",
-      "source": "The Star (Reuters)",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/meta-launches-muse-ai-agent-in-eu",
-      "date": "Dec 8",
+      "title": "Google launches Nano Banana 3 with editable image layers",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+      "date": "Dec 9",
       "type": "launch"
     },
     {
-      "title": "AI coworker startup Viktor raises $100M at $2B valuation",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
-      "date": "Dec 8",
-      "type": "funding"
+      "title": "New York Times sues SpaceX's AI unit over Grok copyright",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit",
+      "date": "Dec 9",
+      "type": "policy"
     },
     {
-      "title": "Microsoft's Suleyman warns self-sustaining AI agents threaten global economy",
-      "source": "Semafor",
-      "url": "https://www.semafor.com/article/12/07/2026/microsofts-suleyman-warns-ai-agents-pose-threat-to-global-economy",
-      "date": "Dec 8",
+      "title": "Microsoft's Brad Smith urges Congress to pass AI safety law in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "date": "Dec 9",
       "type": "policy"
     }
   ],
@@ -1121,6 +1121,29 @@
         "source": "Semafor",
         "url": "https://www.semafor.com/article/12/07/2026/microsofts-suleyman-warns-ai-agents-pose-threat-to-global-economy",
         "date": "Dec 8",
+        "type": "policy"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "title": "Google launches Nano Banana 3 with editable image layers",
+        "source": "VentureBeat",
+        "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+        "date": "Dec 9",
+        "type": "launch"
+      },
+      {
+        "title": "New York Times sues SpaceX's AI unit over Grok copyright",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit",
+        "date": "Dec 9",
+        "type": "policy"
+      },
+      {
+        "title": "Microsoft's Brad Smith urges Congress to pass AI safety law in 2027",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "date": "Dec 9",
         "type": "policy"
       }
     ]
