@@ -364,7 +364,7 @@ function drawTL(){
   s+=`<text x="${x+10}" y="${H-18}" fill="${c}" font-family="Inter" font-size="${small?10:12.5}">${small?dn+"/"+its.length:esc(e.yrs)+" · "+dn+"/"+its.length}</text></a>`;
  });
  const yx=3*(sw+gap)-gap/2;
- s+=`<line x1="${yx}" x2="${yx}" y1="10" y2="40" stroke="#ffe81f"/><text x="${yx}" y="22" text-anchor="${small?"middle":"end"}" dx="${small?0:-6}" fill="#ffe81f" font-family="Inter" font-weight="600" font-size="12">${small?"Year 0":"Battle of Yavin · year 0"}</text></svg>`;
+ s+=`<line x1="${yx}" x2="${yx}" y1="${small?26:10}" y2="40" stroke="#ffe81f"/><text x="${yx}" y="${small?18:22}" text-anchor="${small?"middle":"end"}" dx="${small?0:-6}" fill="#ffe81f" font-family="Inter" font-weight="600" font-size="12">${small?"Year 0":"Battle of Yavin · year 0"}</text></svg>`;
  fig.innerHTML=s;
 }
 const tlro=new ResizeObserver(drawTL);tlro.observe(fig);

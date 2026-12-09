@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCU Watch Order Guide</title>
+<meta name="description" content="Every Marvel Cinematic Universe movie, show and special in story order. A simple watch order guide you can check off as you go.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: a fan's field guide — confident, fun, exact about years.
+   IDEA: a comic-book reading order card; each part of the story is a numbered issue.
+   PICTURE: red halftone hero with a comic starburst, and a glowing timeline of six parts with a dot per story.
+   COLOUR and TYPE: ink black, comic red #ed1d24 as the accent, each part its own colour. Oswald + Inter.
+   LAYOUT: hero + timeline, sticky filter bar, sections with starburst badges and checkable rows, countdown band, footer. */
+:root{color-scheme:dark;--bg:#0a0a0c;--bg2:#15151a;--bg3:#1e1e25;--line:rgba(255,255,255,.11);--ink:#f6f6f8;--dim:#b1b1bd;--gold:#f5333c;--red:#ed1d24;--hr:#ffc233;--pq:#f5333c;--dt:#4c8dff;--ot:#b07cff;--nr:#ff8a3d;--sq:#2fd3c1}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+h1,h2,h3{font-family:"Oswald",Inter,sans-serif;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.fig{position:relative}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(720px,100svh);display:flex;flex-direction:column;justify-content:center;background:radial-gradient(65% 90% at 100% 10%,rgba(237,29,36,.6),transparent 62%),radial-gradient(50% 60% at 0% 100%,rgba(237,29,36,.16),transparent 70%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1.3px,transparent 1.7px);background-size:14px 14px;-webkit-mask-image:linear-gradient(115deg,transparent 38%,#000 100%);mask-image:linear-gradient(115deg,transparent 38%,#000 100%)}
+.burst{position:absolute;right:-3vw;top:50%;translate:0 -50%;width:min(48vw,580px);aspect-ratio:1;pointer-events:none;filter:drop-shadow(0 18px 40px rgba(0,0,0,.55))}
+.hero .in{position:relative;width:100%}
+.hero .copy{max-width:640px}
+.kick{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 10px}
+.hero h1{font-size:clamp(38px,6.4vw,72px);line-height:1.02;font-weight:700;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.hero h1 em{font-style:normal;color:var(--gold);text-shadow:0 0 24px rgba(245,51,60,.35)}
+.lede{color:var(--dim);font-size:17px;max-width:56ch;margin:16px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 30px;margin:26px 0 0}
+.stat b{display:block;font:700 30px/1 "Oswald",sans-serif}
+.stat span{color:var(--dim);font-size:13px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta2{min-height:48px;padding:0 20px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.25);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.cta2:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.cta{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 0 28px rgba(245,51,60,.35)}
+.cta:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:820px){.burst{opacity:.35;right:-34vw;width:95vw}}
+</style>
+<header class="hero band">
+ <svg class="burst" viewBox="0 0 400 400" aria-hidden="true">
+  <defs><pattern id="ht" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="6.5" cy="6.5" r="3.4" fill="#fff" opacity=".2"/></pattern>
+  <radialGradient id="bg1" r="62%"><stop offset="0" stop-color="#ff6a6f"/><stop offset="1" stop-color="#b10f17"/></radialGradient></defs>
+  <polygon points="217.6,12.8 236.1,74.8 283.3,30.6 279.5,95.2 339.0,69.8 313.3,129.2 377.9,125.7 333.4,172.6 395.3,191.5 337.4,220.4 389.2,259.2 324.9,266.7 360.2,320.9 297.3,305.8 312.0,368.9 258.0,333.2 250.2,397.5 211.7,345.5 182.4,403.2 163.9,341.2 116.7,385.4 120.5,320.8 61.0,346.2 86.7,286.8 22.1,290.3 66.6,243.4 4.7,224.5 62.6,195.6 10.8,156.8 75.1,149.3 39.8,95.1 102.7,110.2 88.0,47.1 142.0,82.8 149.8,18.5 188.3,70.5" fill="#000" opacity=".45"/>
+  <polygon points="217.6,4.8 236.1,66.8 283.3,22.6 279.5,87.2 339.0,61.8 313.3,121.2 377.9,117.7 333.4,164.6 395.3,183.5 337.4,212.4 389.2,251.2 324.9,258.7 360.2,312.9 297.3,297.8 312.0,360.9 258.0,325.2 250.2,389.5 211.7,337.5 182.4,395.2 163.9,333.2 116.7,377.4 120.5,312.8 61.0,338.2 86.7,278.8 22.1,282.3 66.6,235.4 4.7,216.5 62.6,187.6 10.8,148.8 75.1,141.3 39.8,87.1 102.7,102.2 88.0,39.1 142.0,74.8 149.8,10.5 188.3,62.5" fill="url(#bg1)"/>
+  <polygon points="217.6,4.8 236.1,66.8 283.3,22.6 279.5,87.2 339.0,61.8 313.3,121.2 377.9,117.7 333.4,164.6 395.3,183.5 337.4,212.4 389.2,251.2 324.9,258.7 360.2,312.9 297.3,297.8 312.0,360.9 258.0,325.2 250.2,389.5 211.7,337.5 182.4,395.2 163.9,333.2 116.7,377.4 120.5,312.8 61.0,338.2 86.7,278.8 22.1,282.3 66.6,235.4 4.7,216.5 62.6,187.6 10.8,148.8 75.1,141.3 39.8,87.1 102.7,102.2 88.0,39.1 142.0,74.8 149.8,10.5 188.3,62.5" fill="url(#ht)"/>
+  <polygon points="200.0,72.0 221.4,106.4 255.5,84.7 259.9,124.9 300.1,120.2 286.5,158.3 324.8,171.5 296.0,200.0 324.8,228.5 286.5,241.7 300.1,279.8 259.9,275.1 255.5,315.3 221.4,293.6 200.0,328.0 178.6,293.6 144.5,315.3 140.1,275.1 99.9,279.8 113.5,241.7 75.2,228.5 104.0,200.0 75.2,171.5 113.5,158.3 99.9,120.2 140.1,124.9 144.5,84.7 178.6,106.4" fill="#0a0a0c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="172,150 172,250 256,200" fill="#fff"/>
+ </svg>
+ <div class="in"><div class="copy">
+  <p class="kick">The simple watch order guide</p>
+  <h1>Every <em>MCU</em> story, in the order it happened</h1>
+  <p class="lede">Not sure what to watch first? This list puts every Marvel Cinematic Universe movie, show and special in story order. Start at the top, work your way down, and check things off as you go.</p>
+  <div class="stats" id="stats"></div>
+  <div class="ctas"><a class="cta" href="#timeline">Start here ↓</a><button class="cta2 sync" type="button">Use on another device</button></div>
+ </div></div>
+</header>
+
+<style>
+.tl{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.tl h2,.soon h2{font-size:clamp(28px,3.6vw,40px);line-height:1.05}
+.sub{color:var(--dim);margin:8px 0 0;max-width:68ch}
+#tlfig{height:230px;margin-top:26px}
+#tlfig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#tlfig a{cursor:pointer}
+#tlfig a:focus-visible rect{stroke:#fff;stroke-width:2}
+.mode{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.mode div{flex:1 1 220px;border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.025)}
+.mode b{font-family:"Oswald",sans-serif;font-size:17px;color:var(--gold)}
+.mode p{margin:4px 0 0;color:var(--dim);font-size:14.5px}
+.how{font-size:20px;margin-top:30px}.how+.mode{margin-top:12px}
+.key{color:var(--dim);font-size:15px;max-width:76ch;margin:16px 0 0}.key strong{color:var(--ink)}
+</style>
+<section class="band tl" id="timeline"><div class="in">
+ <h2>The timeline at a glance</h2>
+ <p class="sub">The story is split into six parts, oldest first. Each dot is one movie, show or special. Dots fill in as you finish them. Tap a part to jump to it.</p>
+ <div class="fig" id="tlfig"></div>
+ <h3 class="how">How to use this guide</h3>
+ <div class="mode">
+  <div><b>1. Start at the top</b><p>Everything is numbered in story order. Watch number 1, then 2, and keep going down.</p></div>
+  <div><b>2. Short on time?</b><p>Tap <strong>Essentials</strong> below. It shows only the must-watch movies and shows and skips the rest.</p></div>
+  <div><b>3. Check it off</b><p>Tick the box when you finish something. It saves on this device. Switching devices? Tap <strong>Use on another device</strong> to bring your checkmarks with you.</p></div>
+ </div>
+ <p class="key"><strong>What do the years mean?</strong> They're the year the story takes place, not the year it came out. Captain Marvel came out in 2019 but happens in 1995, so it's near the top.</p>
+ <p class="key">Want the order they came out in theaters instead? Start with Iron Man (2008) and follow the release dates. A lot of first-time watchers like that better.</p>
+</div></section>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:rgba(10,10,12,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:12px max(5vw,16px)}
+.chip{font:600 14px Inter,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);color:#fff;border-color:transparent}
+.chip:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#q{flex:1 1 200px;font:16px Inter,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px}
+.tog{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:14px;min-height:44px;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--gold)}
+</style>
+<div class="bar"><div class="in" role="toolbar" aria-label="Filters">
+ <button class="chip" data-f="all" aria-pressed="true">All</button>
+ <button class="chip" data-f="key" aria-pressed="false">Essentials</button>
+ <button class="chip" data-f="movie" aria-pressed="false">Movies</button>
+ <button class="chip" data-f="show" aria-pressed="false">Shows</button>
+ <input id="q" type="search" placeholder="Search titles, characters…" aria-label="Search">
+ <label class="tog"><input type="checkbox" id="hd"> Hide finished</label>
+</div></div>
+
+<style>
+.era{border-top:1px solid var(--line);position:relative;overflow:hidden}
+.era::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 100% 0%,color-mix(in srgb,var(--c) 14%,transparent),transparent 70%);pointer-events:none}
+.era .in{position:relative}
+.ehead{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:20px;align-items:center;margin-bottom:18px}
+.ehead h2{font-size:clamp(28px,3.6vw,40px);line-height:1.05}
+.ehead .yrs{color:var(--c);font-weight:600;white-space:nowrap;margin-top:4px}
+.edesc{color:var(--dim);max-width:66ch;margin:8px 0 0}
+.esaber{height:4px;border-radius:4px;background:#232842;margin-top:14px;max-width:420px;position:relative}
+.esaber i{position:absolute;inset:0 auto 0 0;border-radius:4px;background:var(--c);box-shadow:0 0 12px var(--c),0 0 2px #fff;transition:width .5s}
+.epc{color:var(--dim);font-size:13px;margin-top:6px}
+.eplanet{width:150px;height:150px}
+@media(max-width:600px){.ehead{grid-template-columns:minmax(0,1fr) 84px}.eplanet{width:84px;height:84px}}
+ol.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.it label{display:grid;grid-template-columns:28px 178px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:color-mix(in srgb,var(--bg2) 92%,transparent);border:1px solid var(--line);border-radius:12px;padding:12px 16px;cursor:pointer;min-height:58px;transition:border-color .2s}
+.it label:hover{border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+.it input{width:20px;height:20px;accent-color:var(--c);margin:0}
+.it .when{color:var(--c);font-size:13px;font-weight:600;display:flex;align-items:center;gap:10px}
+.no{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);color:var(--ink);font:700 13px "Oswald",sans-serif}
+.it .t{font-weight:600}
+.it .n{display:block;color:var(--dim);font-size:14px;font-weight:400;margin-top:2px}
+.tg{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap;border:1px solid var(--line);color:var(--dim)}
+.tag.movie{color:#0a0a0a;background:var(--c);border-color:transparent}
+.tag.k{color:var(--gold);border-color:rgba(245,51,60,.4)}
+.tag.new{color:#0a0a0a;background:#fff;border-color:transparent}
+.tag.go{color:var(--ink);text-decoration:none;padding:6px 12px;border-color:rgba(255,255,255,.28)}.tag.go:hover{border-color:var(--gold);color:var(--gold)}.tag.go:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.it.done label{opacity:.5}.it.done .t{text-decoration:line-through;text-decoration-color:var(--c)}
+.hide-done .it.done{display:none}
+.it[data-t=movie] label{padding:22px 20px;min-height:100px;border-color:color-mix(in srgb,var(--c) 50%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 14%,var(--bg2)),var(--bg2) 70%)}
+.it[data-t=movie] .t{font:700 clamp(22px,2.4vw,27px)/1.15 "Oswald",sans-serif}
+.it[data-t=movie] .n{font-size:15.5px;margin-top:4px}
+.it[data-t=movie] .no{width:38px;height:38px;font-size:16px}
+.it.saga label{border-color:var(--gold);box-shadow:0 0 22px rgba(245,51,60,.16);background:linear-gradient(90deg,rgba(245,51,60,.12),var(--bg2) 70%)}
+.it.saga .t{color:var(--gold)}.it.saga .no{border-color:var(--gold);color:var(--gold)}
+.it[data-t=show] label{padding:15px 18px;min-height:72px}
+.it[data-t=show] .t{font:700 19px/1.2 "Oswald",sans-serif}.it[data-t=show] .n{font-size:14.5px}
+.it[data-t=comic] label{padding:5px 16px;min-height:44px;background:transparent}
+.it[data-t=comic] .t{font-size:14px;font-weight:500}
+.it[data-t=comic] .n{font-size:13px;margin-top:0}
+.it[data-t=comic] .no{width:26px;height:26px;font-size:12px}
+@media(max-width:600px){.it label{grid-template-columns:24px minmax(0,1fr)}.it .when{grid-column:2}.it .mid,.it .tg{grid-column:2}.tg{justify-content:flex-start}}
+.empty{color:var(--dim);padding:20px 0;display:none}
+</style>
+<main id="main"></main>
+
+<style>
+.soon{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;background:rgba(255,255,255,.025);position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold);box-shadow:0 0 14px var(--gold);opacity:.8}
+.card .d{font:700 15px Inter,sans-serif;color:var(--gold)}
+.card .cd{font:700 34px/1 "Oswald",sans-serif;margin-top:10px}
+.card .cd small{font:500 13px Inter,sans-serif;color:var(--dim);margin-left:6px}
+.card h3{font-size:18px;margin-top:10px}.card p{color:var(--dim);font-size:14.5px;margin:6px 0 0}
+.card .ty{display:inline-block;margin-top:10px}
+</style>
+<section class="band soon" id="coming-soon"><div class="in">
+ <h2>Coming next</h2>
+ <p class="sub">What's on the way. Things move here into the timeline once they're out.</p>
+ <div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--ink)}
+.fbtns{display:flex;flex-wrap:wrap;gap:10px}
+dialog{background:var(--bg3);color:var(--ink);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:24px;width:min(520px,calc(100vw - 32px))}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog h3{font-size:22px}dialog p{color:var(--dim);margin:8px 0 14px}
+#synclink{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:0 12px;min-height:44px}
+.drow{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.dbtn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--red);color:#fff;font:700 15px Inter,sans-serif;cursor:pointer}
+#syncmsg{margin:12px 0 0;min-height:1.5em;color:var(--gold)}
+.toast{position:fixed;left:50%;bottom:20px;translate:-50% 0;background:var(--red);color:#fff;font-weight:700;padding:12px 20px;border-radius:999px;z-index:9;box-shadow:0 6px 30px rgba(0,0,0,.5)}
+.reset{background:none;border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:0 16px;min-height:44px;font:14px Inter,sans-serif;cursor:pointer}
+</style>
+<footer class="band"><div class="in">
+ <p id="upd"></p>
+ <p>This list covers the Marvel Cinematic Universe: the Marvel Studios movies, the Disney+ shows and specials, and the Netflix-era Defenders shows that are now part of the official timeline. Short extras like the One-Shots aren't listed, and X-Men '97 is its own universe.</p>
+ <p>Order and years follow Marvel's official timeline: the Disney+ timeline order and the official timeline book. A few newer titles use the dates their filmmakers have given.</p>
+ <p>Made by <a href="https://2xai-studio.netlify.app">2x AI</a>. Not affiliated with Marvel or Disney.</p>
+ <div class="fbtns"><button class="reset sync" type="button">Use on another device</button><button class="reset" id="reset">Clear my checkmarks</button></div>
+</div></footer>
+<dialog id="syncdlg" aria-labelledby="synch">
+ <h3 id="synch">Use on another device</h3>
+ <p>This is your personal link. Open it on your other phone or computer and your checkmarks come with you.</p>
+ <input id="synclink" readonly aria-label="Your progress link">
+ <div class="drow"><button class="dbtn" id="synccopy" type="button">Copy link</button><button class="reset" id="syncclose" type="button">Close</button></div>
+ <p id="syncmsg" role="status"></p>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script type="application/json" id="data">
+{
+"updated":"2026-12-08",
+"eras":[
+ {"id":"origins","name":"Origins","yrs":"Up to 2011","c":"--hr","d":"Ancient Wakanda, World War II, and the first heroes Nick Fury finds: Iron Man, Hulk and Thor."},
+ {"id":"avengers-era","name":"The Avengers era","yrs":"2012–2016","c":"--pq","d":"The team forms, S.H.I.E.L.D. falls, the Guardians show up, and street-level heroes rise in New York."},
+ {"id":"civil-war-endgame","name":"Civil War to Endgame","yrs":"2016–2023","c":"--dt","d":"The Avengers break apart, Thanos snaps half of all life away, and the survivors fight to bring everyone back."},
+ {"id":"after-the-blip","name":"After the Blip","yrs":"2023–2025","c":"--ot","d":"The world five years later. New heroes step up and the multiverse cracks open."},
+ {"id":"road-to-doomsday","name":"The road to Doomsday","yrs":"2026–2028","c":"--nr","d":"Kang, the Skrulls, a new Captain America and the New Avengers, right up to where Avengers: Doomsday begins."},
+ {"id":"other-universes","name":"Other universes","yrs":"The multiverse","c":"--sq","d":"Stories set outside the main MCU timeline. Watch them any time, but see The Fantastic Four before Doomsday."}
+],
+"_items":"[id, era index, movie|show|special, title, in-universe year, note, flags: k = essential, n = new in 2026, link: official Marvel.com page or empty]",
+"items":[
+ ["eyes-of-wakanda",0,"show","Eyes of Wakanda","1260 BC–1896","Animated. Wakanda's secret agents across history","","https://www.marvel.com/tv-shows/animation/eyes-of-wakanda/1"],
+ ["first-avenger",0,"movie","Captain America: The First Avenger","1943–1945","Steve Rogers becomes Captain America in World War II","k","https://www.marvel.com/movies/captain-america-the-first-avenger"],
+ ["captain-marvel",0,"movie","Captain Marvel","1995","Carol Danvers meets a young Nick Fury","","https://www.marvel.com/movies/captain-marvel"],
+ ["iron-man",0,"movie","Iron Man","2008","Tony Stark builds the suit. The movie that started the MCU","k","https://www.marvel.com/movies/iron-man"],
+ ["iron-man-2",0,"movie","Iron Man 2","2010","Tony faces Whiplash and meets Black Widow","","https://www.marvel.com/movies/iron-man-2"],
+ ["incredible-hulk",0,"movie","The Incredible Hulk","2010","Bruce Banner on the run","","https://www.marvel.com/movies/the-incredible-hulk"],
+ ["thor",0,"movie","Thor","2010","Thor is banished to Earth, and Loki makes his first move","k","https://www.marvel.com/movies/thor"],
+ ["the-avengers",1,"movie","The Avengers","2012","The team comes together to stop Loki","k","https://www.marvel.com/movies/the-avengers"],
+ ["dark-world",1,"movie","Thor: The Dark World","2013","Thor and Loki against the Dark Elves","","https://www.marvel.com/movies/thor-the-dark-world"],
+ ["iron-man-3",1,"movie","Iron Man 3","2013","Tony deals with the fallout from the Battle of New York","","https://www.marvel.com/movies/iron-man-3"],
+ ["winter-soldier",1,"movie","Captain America: The Winter Soldier","2014","S.H.I.E.L.D. falls and Bucky returns","k","https://www.marvel.com/movies/captain-america-the-winter-soldier"],
+ ["guardians-1",1,"movie","Guardians of the Galaxy","2014","A band of outlaws saves the galaxy","k","https://www.marvel.com/movies/guardians-of-the-galaxy"],
+ ["guardians-2",1,"movie","Guardians of the Galaxy Vol. 2","2014","Star-Lord meets his father","","https://www.marvel.com/movies/guardians-of-the-galaxy-vol-2"],
+ ["i-am-groot",1,"show","I Am Groot — Seasons 1–2","2014","Animated shorts about Baby Groot","","https://www.marvel.com/tv-shows/i-am-groot/1"],
+ ["daredevil-s1",1,"show","Daredevil — Season 1","2015","Matt Murdock takes on Wilson Fisk in Hell's Kitchen","","https://www.marvel.com/tv-shows/marvel-s-daredevil/2"],
+ ["jessica-jones-s1",1,"show","Jessica Jones — Season 1","2015","A private eye with powers faces Kilgrave","","https://www.marvel.com/tv-shows/marvel-s-jessica-jones/2"],
+ ["age-of-ultron",1,"movie","Avengers: Age of Ultron","2015","The Avengers against Tony's rogue AI","k","https://www.marvel.com/movies/avengers-age-of-ultron"],
+ ["ant-man",1,"movie","Ant-Man","2015","Scott Lang pulls off a heist in a shrinking suit","","https://www.marvel.com/movies/ant-man"],
+ ["daredevil-s2",1,"show","Daredevil — Season 2","2015","The Punisher and Elektra arrive","","https://www.marvel.com/tv-shows/marvel-s-daredevil/2"],
+ ["luke-cage-s1",1,"show","Luke Cage — Season 1","2015–2016","Harlem's bulletproof hero","","https://www.marvel.com/tv-shows/marvel-s-luke-cage/2"],
+ ["iron-fist-s1",1,"show","Iron Fist — Season 1","2016","Danny Rand returns to New York","","https://www.marvel.com/tv-shows/marvel-s-iron-fist/1"],
+ ["the-defenders",1,"show","The Defenders","2016","Daredevil, Jessica Jones, Luke Cage and Iron Fist team up","","https://www.marvel.com/tv-shows/marvel-s-the-defenders/1"],
+ ["civil-war",2,"movie","Captain America: Civil War","2016","The Avengers split in two","k","https://www.marvel.com/movies/captain-america-civil-war"],
+ ["black-widow",2,"movie","Black Widow","2016","Natasha on the run, right after Civil War","","https://www.marvel.com/movies/black-widow"],
+ ["black-panther",2,"movie","Black Panther","2016","T'Challa becomes king of Wakanda","k","https://www.marvel.com/movies/black-panther"],
+ ["homecoming",2,"movie","Spider-Man: Homecoming","2016","Peter Parker balances high school and the Vulture","k","https://www.marvel.com/movies/spider-man-homecoming"],
+ ["punisher-s1",2,"show","The Punisher — Season 1","2016","Frank Castle uncovers a conspiracy","","https://www.marvel.com/tv-shows/marvel-s-the-punisher/1"],
+ ["doctor-strange",2,"movie","Doctor Strange","2016–2017","A surgeon becomes a sorcerer","k","https://www.marvel.com/movies/doctor-strange"],
+ ["jessica-jones-s2",2,"show","Jessica Jones — Season 2","2017","Jessica digs into her past","","https://www.marvel.com/tv-shows/marvel-s-jessica-jones/2"],
+ ["luke-cage-s2",2,"show","Luke Cage — Season 2","2017","Luke faces Bushmaster","","https://www.marvel.com/tv-shows/marvel-s-luke-cage/2"],
+ ["iron-fist-s2",2,"show","Iron Fist — Season 2","2017","Danny protects the city after The Defenders","","https://www.marvel.com/tv-shows/marvel-s-iron-fist/2"],
+ ["daredevil-s3",2,"show","Daredevil — Season 3","2017","Fisk gets out of prison","","https://www.marvel.com/tv-shows/marvel-s-daredevil/3"],
+ ["ragnarok",2,"movie","Thor: Ragnarok","2017","Thor and Hulk against Hela","k","https://www.marvel.com/movies/thor-ragnarok"],
+ ["punisher-s2",2,"show","The Punisher — Season 2","2017","Frank protects a girl on the run","","https://www.marvel.com/tv-shows/marvel-s-the-punisher/2"],
+ ["jessica-jones-s3",2,"show","Jessica Jones — Season 3","2017","Jessica's last case","","https://www.marvel.com/tv-shows/marvel-s-jessica-jones/3"],
+ ["ant-man-wasp",2,"movie","Ant-Man and the Wasp","2018","Its end-credits scene happens during Infinity War","","https://www.marvel.com/movies/ant-man-and-the-wasp"],
+ ["infinity-war",2,"movie","Avengers: Infinity War","2018","Thanos comes for the Infinity Stones","k","https://www.marvel.com/movies/avengers-infinity-war"],
+ ["endgame",2,"movie","Avengers: Endgame","2018–2023","The Avengers try to undo the Snap","k","https://www.marvel.com/movies/avengers-endgame"],
+ ["loki-s1",3,"show","Loki — Season 1","Outside of time","A Loki from 2012 gets pulled out of the timeline. Watch after Endgame","k","https://www.marvel.com/tv-shows/loki/1"],
+ ["wandavision",3,"show","WandaVision","2023","Wanda builds a sitcom world in Westview","k","https://www.marvel.com/tv-shows/wandavision/1"],
+ ["shang-chi",3,"movie","Shang-Chi and the Legend of the Ten Rings","2024","Shang-Chi faces his father and the Ten Rings","","https://www.marvel.com/movies/shang-chi-and-the-legend-of-the-ten-rings"],
+ ["falcon-winter-soldier",3,"show","The Falcon and the Winter Soldier","2024","Sam Wilson decides whether to take up the shield","","https://www.marvel.com/tv-shows/the-falcon-and-the-winter-soldier/1"],
+ ["far-from-home",3,"movie","Spider-Man: Far From Home","2024","Peter's school trip runs into Mysterio","","https://www.marvel.com/movies/spider-man-far-from-home"],
+ ["eternals",3,"movie","Eternals","2024","Immortal heroes who have lived on Earth for 7,000 years","","https://www.marvel.com/movies/eternals"],
+ ["no-way-home",3,"movie","Spider-Man: No Way Home","2024","A spell goes wrong and breaks open the multiverse","k","https://www.marvel.com/movies/spider-man-no-way-home"],
+ ["multiverse-of-madness",3,"movie","Doctor Strange in the Multiverse of Madness","2024","Strange chases Wanda across universes","k","https://www.marvel.com/movies/doctor-strange-in-the-multiverse-of-madness"],
+ ["hawkeye",3,"show","Hawkeye","Christmas 2024","Clint Barton trains Kate Bishop","","https://www.marvel.com/tv-shows/hawkeye/1"],
+ ["moon-knight",3,"show","Moon Knight","2025","Marc Spector and an Egyptian moon god","","https://www.marvel.com/tv-shows/moon-knight/1"],
+ ["wakanda-forever",3,"movie","Black Panther: Wakanda Forever","2025","Wakanda mourns its king and meets Namor","k","https://www.marvel.com/movies/black-panther-wakanda-forever"],
+ ["echo",3,"show","Echo","2025","Maya Lopez goes home to Oklahoma","","https://www.marvel.com/tv-shows/echo/1"],
+ ["she-hulk",3,"show","She-Hulk: Attorney at Law","2025","Jennifer Walters, lawyer and Hulk","","https://www.marvel.com/tv-shows/she-hulk-attorney-at-law/1"],
+ ["ms-marvel",3,"show","Ms. Marvel","2025","Kamala Khan gets her powers","","https://www.marvel.com/tv-shows/ms-marvel/1"],
+ ["love-and-thunder",3,"movie","Thor: Love and Thunder","2025","Thor and Jane Foster against Gorr the God Butcher","","https://www.marvel.com/movies/thor-love-and-thunder"],
+ ["ironheart",3,"show","Ironheart","2025","Riri Williams builds her own suit, after Wakanda Forever","","https://www.marvel.com/tv-shows/ironheart/1"],
+ ["werewolf-by-night",3,"special","Werewolf by Night","2025","A black-and-white monster hunt","","https://www.marvel.com/tv-shows/werewolf-by-night/1"],
+ ["holiday-special",3,"special","The Guardians of the Galaxy Holiday Special","Christmas 2025","The Guardians try to cheer up Star-Lord","","https://www.marvel.com/tv-shows/guardians-of-the-galaxy-holiday-special/1"],
+ ["quantumania",4,"movie","Ant-Man and the Wasp: Quantumania","2026","The Ant-Man family meets Kang in the Quantum Realm","","https://www.marvel.com/movies/ant-man-and-the-wasp-quantumania"],
+ ["guardians-3",4,"movie","Guardians of the Galaxy Vol. 3","2026","The Guardians' last ride, and Rocket's past","k","https://www.marvel.com/movies/guardians-of-the-galaxy-volume-3"],
+ ["secret-invasion",4,"show","Secret Invasion","2026","Nick Fury against a secret Skrull takeover","","https://www.marvel.com/tv-shows/secret-invasion/1"],
+ ["the-marvels",4,"movie","The Marvels","2026","Captain Marvel, Ms. Marvel and Monica Rambeau keep swapping places","","https://www.marvel.com/movies/the-marvels"],
+ ["loki-s2",4,"show","Loki — Season 2","Outside of time","Loki tries to save the timelines. Sets up the multiverse","k","https://www.marvel.com/tv-shows/loki/2"],
+ ["deadpool-wolverine",4,"movie","Deadpool & Wolverine","Another universe","Deadpool and Wolverine team up. The TVA from Loki returns","k","https://www.marvel.com/movies/deadpool-and-wolverine"],
+ ["agatha",4,"show","Agatha All Along","2026","Agatha Harkness walks the Witches' Road, three years after WandaVision","","https://www.marvel.com/tv-shows/agatha-all-along/1"],
+ ["born-again-s1",4,"show","Daredevil: Born Again — Season 1","2026–2027","Matt Murdock against Mayor Fisk","","https://www.marvel.com/tv-shows/daredevil-born-again/1"],
+ ["brave-new-world",4,"movie","Captain America: Brave New World","2027","Sam Wilson's first big mission as Captain America","k","https://www.marvel.com/movies/captain-america-brave-new-world"],
+ ["thunderbolts",4,"movie","Thunderbolts*","2027","A team of antiheroes becomes the New Avengers","k","https://www.marvel.com/movies/thunderbolts"],
+ ["wonder-man",4,"show","Wonder Man","2027","An actor with powers in superhero-obsessed Hollywood","n","https://www.marvel.com/tv-shows/wonder-man/1"],
+ ["born-again-s2",4,"show","Daredevil: Born Again — Season 2","2027","The fight against Mayor Fisk continues","n","https://www.marvel.com/tv-shows/daredevil-born-again/2"],
+ ["punisher-one-last-kill",4,"special","The Punisher: One Last Kill","2027","A Frank Castle special, set around Born Again Season 2","n","https://www.marvel.com/tv-shows/the-punisher-one-last-kill/1"],
+ ["brand-new-day",4,"movie","Spider-Man: Brand New Day","2028","Four years after No Way Home, nobody remembers Peter Parker","nk","https://www.marvel.com/movies/spider-man-brand-new-day"],
+ ["visionquest",4,"show","VisionQuest","c. 2028","Vision searches for who he is. The furthest point on the timeline so far","n","https://www.marvel.com/tv-shows/visionquest/1"],
+ ["what-if",5,"show","What If...? — Seasons 1–3","The multiverse","Animated. The Watcher shows how things could have gone differently","","https://www.marvel.com/tv-shows/animation/what-if/1"],
+ ["marvel-zombies",5,"show","Marvel Zombies","The multiverse","Animated. The zombie-outbreak universe from What If...?","","https://www.marvel.com/tv-shows/animation/marvel-zombies/1"],
+ ["fantastic-four",5,"movie","The Fantastic Four: First Steps","1960s, Earth-828","Marvel's first family in a retro-future world. Watch before Avengers: Doomsday","k","https://www.marvel.com/movies/the-fantastic-four-first-steps"],
+ ["spider-man-animated",5,"show","Your Friendly Neighborhood Spider-Man — Season 1","The multiverse","Animated. A different Peter Parker's first year as Spider-Man","","https://www.marvel.com/tv-shows/animation/your-friendly-neighborhood-spider-man/1"]
+],
+"_soon":"[ISO date or empty, date label, title, note, type]",
+"soon":[
+ ["2026-12-18","Dec 18, 2026","Avengers: Doomsday","The Avengers, the Fantastic Four and more face Doctor Doom.","Movie"],
+ ["2027-01-13","Jan 13, 2027","Your Friendly Neighborhood Spider-Man — Season 2","Animated. Peter Parker's story continues.","Show"],
+ ["","March 2027","Daredevil: Born Again — Season 3","The final season.","Show"],
+ ["","Halloween 2027","Marvel Zombies: The Winter Soldier","Animated special, the first of three.","Special"],
+ ["2027-12-17","Dec 17, 2027","Avengers: Secret Wars","The finale of the Multiverse Saga.","Movie"],
+ ["2028-05-05","May 5, 2028","X-Men","Marvel Studios' first X-Men movie.","Movie"],
+ ["2028-07-28","Jul 28, 2028","Ghost Rider","Ryan Gosling as Ghost Rider.","Movie"],
+ ["2028-12-15","Dec 15, 2028","Black Panther 3","The next chapter for Wakanda.","Movie"]
+]
+}
+</script>
+<script>
+{
+const D=JSON.parse(document.getElementById("data").textContent);
+const ERAS=D.eras,I=D.items;
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const lab={movie:"Movie",show:"Show",special:"Special"};
+const KEY="mcu-order-done-v1";
+let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const no={};I.forEach((x,i)=>no[x[0]]=i+1);
+let brought=false;
+if(location.hash.startsWith("#p=")){const valid=new Set(I.map(x=>x[0]));
+ location.hash.slice(3).split(".").forEach(t=>{const id=/^\d+$/.test(t)?"i"+t:t;if(valid.has(id))done[id]=1});
+ try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}
+ try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}
+ brought=true}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}};
+
+/* part badges */
+const planet=(c,i)=>`<svg class="eplanet" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,2.0 57.8,15.9 70.8,6.8 71.8,22.6 87.5,20.1 81.5,34.8 96.8,39.3 85.0,50.0 96.8,60.7 81.5,65.2 87.5,79.9 71.8,77.4 70.8,93.2 57.8,84.1 50.0,98.0 42.2,84.1 29.2,93.2 28.2,77.4 12.5,79.9 18.5,65.2 3.2,60.7 15.0,50.0 3.2,39.3 18.5,34.8 12.5,20.1 28.2,22.6 29.2,6.8 42.2,15.9" fill="${c}"/><circle cx="50" cy="50" r="23" fill="#0a0a0c"/><text x="50" y="60" text-anchor="middle" font-family="Oswald,Inter,sans-serif" font-weight="700" font-size="28" fill="${c}">${i+1}</text></svg>`;
+
+document.getElementById("main").innerHTML=ERAS.map((e,ei)=>`
+<section class="band era" id="${e.id}" style="--c:var(${e.c})"><div class="in">
+ <div class="ehead"><div>
+  <h2>${esc(e.name)}</h2><div class="yrs">${esc(e.yrs)}</div>
+  <p class="edesc">${esc(e.d)}</p>
+  <div class="esaber"><i></i></div><div class="epc"></div>
+ </div>${planet(css(e.c),ei)}</div>
+ <ol class="list">${I.map(x=>x[1]!==ei?"":`
+  <li class="it${/Avengers/.test(x[3])?" saga":""}" data-t="${x[2]==="special"?"show":x[2]}" data-k="${x[6].includes("k")?1:0}" data-s="${esc((x[3]+" "+x[5]).toLowerCase())}">
+   <label><input type="checkbox" data-id="${esc(x[0])}">
+    <span class="when"><b class="no">${no[x[0]]}</b>${esc(x[4])}</span>
+    <span class="mid"><span class="t">${esc(x[3])}</span><span class="n">${esc(x[5])}</span></span>
+    <span class="tg"><span class="tag ${x[2]}">${lab[x[2]]}</span>${x[6].includes("k")?'<span class="tag k">Essential</span>':""}${x[6].includes("n")?'<span class="tag new">New</span>':""}${x[7]?`<a class="tag go" href="${esc(x[7])}" target="_blank" rel="noopener">Official page ↗</a>`:""}</span>
+   </label></li>`).join("")}</ol>
+ <p class="empty">Nothing here matches.</p>
+</div></section>`).join("");
+
+const boxes=[...document.querySelectorAll(".it input")];
+boxes.forEach(b=>{b.checked=!!done[b.dataset.id];b.closest(".it").classList.toggle("done",b.checked)});
+
+/* timeline figure */
+const fig=document.getElementById("tlfig"),SH=["Origins","Avengers","Civil War","The Blip","Doomsday","Other"];
+function drawTL(){
+ const W=fig.clientWidth,H=fig.clientHeight,n=ERAS.length,gap=W<520?6:14,sw=(W-gap*(n-1))/n,small=W<620;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Timeline of the six eras">`;
+ s+=`<line x1="0" x2="${W}" y1="70" y2="70" stroke="rgba(255,255,255,.12)" stroke-dasharray="2 6"/>`;
+ ERAS.forEach((e,ei)=>{
+  const x=ei*(sw+gap),c=css(e.c),its=I.filter(t=>t[1]===ei),dn=its.filter(t=>done[t[0]]).length;
+  s+=`<a href="#${e.id}" tabindex="0"><rect x="${x}" y="40" width="${sw}" height="180" rx="12" fill="rgba(255,255,255,.025)" stroke="rgba(255,255,255,.08)"/>`;
+  s+=`<rect x="${x+8}" y="68" width="${sw-16}" height="5" rx="3" fill="${c}" opacity=".9" style="filter:drop-shadow(0 0 6px ${c})"/>`;
+  const cols=Math.max(2,Math.floor((sw-16)/14)),r=small?3:4.2,rmax=Math.max(...ERAS.map((_,j)=>Math.ceil(I.filter(t=>t[1]===j).length/cols))),dy=Math.min(14,(H-150)/rmax);
+  its.forEach((t,k)=>{const cx=x+14+(k%cols)*((sw-28)/Math.max(cols-1,1)),cy=92+Math.floor(k/cols)*dy;
+   s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${done[t[0]]?c:"none"}" stroke="${c}" stroke-opacity="${done[t[0]]?1:.55}"/>`});
+  s+=`<text x="${x+10}" y="${H-36}" fill="#f2f4ff" font-family="Oswald" font-weight="700" font-size="${small?11:14}">${esc(small?SH[ei]:e.name)}</text>`;
+  s+=`<text x="${x+10}" y="${H-18}" fill="${c}" font-family="Inter" font-size="${small?10:12.5}">${small?dn+"/"+its.length:esc(e.yrs)+" · "+dn+"/"+its.length}</text></a>`;
+ });
+ const yx=3*(sw+gap)-gap/2;
+ s+=`<line x1="${yx}" x2="${yx}" y1="${small?26:10}" y2="40" stroke="#f5333c"/><text x="${yx}" y="${small?18:22}" text-anchor="${small?"middle":"end"}" dx="${small?0:-6}" fill="#f5333c" font-family="Inter" font-weight="600" font-size="12">${small?"The Snap":"The Snap · 2018"}</text></svg>`;
+ fig.innerHTML=s;
+}
+const tlro=new ResizeObserver(drawTL);tlro.observe(fig);
+
+function stats(){
+ const n=I.length,d=boxes.filter(b=>b.checked).length,cnt=t=>I.filter(x=>x[2]===t).length;
+ document.getElementById("stats").innerHTML=[[cnt("movie"),"movies"],[I.length-cnt("movie"),"shows and specials"],[d+" / "+n,"you've finished"]]
+  .map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+ ERAS.forEach(e=>{const bs=[...document.querySelectorAll("#"+e.id+" .it input")],dn=bs.filter(b=>b.checked).length,sec=document.getElementById(e.id);
+  sec.querySelector(".esaber i").style.width=Math.max(dn/bs.length*100,3)+"%";sec.querySelector(".epc").textContent=dn+" of "+bs.length+" done"});
+ drawTL();
+}
+stats();
+document.getElementById("main").addEventListener("change",ev=>{
+ const b=ev.target;if(!b.dataset.id)return;
+ if(b.checked)done[b.dataset.id]=1;else delete done[b.dataset.id];
+ b.closest(".it").classList.toggle("done",b.checked);save();stats();
+});
+let f="all";
+function filt(){
+ const q=document.getElementById("q").value.trim().toLowerCase();
+ document.querySelectorAll(".era").forEach(sec=>{let shown=0;
+  sec.querySelectorAll(".it").forEach(li=>{const ok=(f==="all"||(f==="key"?li.dataset.k==="1":li.dataset.t===f))&&(!q||li.dataset.s.includes(q));li.hidden=!ok;if(ok)shown++});
+  sec.querySelector(".empty").style.display=shown?"none":"block"});
+}
+document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{f=c.dataset.f;document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));filt()}));
+document.getElementById("q").addEventListener("input",filt);
+document.getElementById("hd").addEventListener("change",e=>document.body.classList.toggle("hide-done",e.target.checked));
+document.getElementById("reset").addEventListener("click",()=>{done={};save();boxes.forEach(b=>{b.checked=false;b.closest(".it").classList.remove("done")});stats()});
+
+/* carry progress to another device with a personal link */
+const SITE="https://mcu-watch-guide.netlify.app/",dlg=document.getElementById("syncdlg"),lk=document.getElementById("synclink"),smsg=document.getElementById("syncmsg");
+function mkLink(){const ids=I.map(x=>x[0]).filter(id=>done[id]).map(id=>/^i\d+$/.test(id)?id.slice(1):id);
+ return (/netlify\.app$/.test(location.hostname)?location.origin+location.pathname:SITE)+"#p="+ids.join(".")}
+document.querySelectorAll(".sync").forEach(b=>b.addEventListener("click",()=>{lk.value=mkLink();
+ smsg.textContent=Object.keys(done).length?"":"You haven't checked anything off yet.";
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}));
+document.getElementById("synccopy").addEventListener("click",async()=>{
+ try{await navigator.clipboard.writeText(lk.value);smsg.textContent="Copied. Text or email it to yourself, then open it on your other device."}
+ catch(e){lk.focus();lk.select();smsg.textContent="Press and hold the link above to copy it."}});
+document.getElementById("syncclose").addEventListener("click",()=>{if(dlg.close)dlg.close();else dlg.removeAttribute("open")});
+if(brought){const t=document.getElementById("toast");t.textContent="Your checkmarks are now on this device.";t.hidden=false;setTimeout(()=>{t.hidden=true},5000)}
+
+/* countdown cards */
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+document.getElementById("cards").innerHTML=D.soon.filter(x=>!x[0]||pd(x[0])>=today).map(x=>{
+ const days=x[0]?Math.round((pd(x[0])-today)/864e5):null;
+ return `<div class="card"><div class="d">${esc(x[1])}</div>${days!==null?`<div class="cd">${days===0?"Today":days}<small>${days===0?"":days===1?"day to go":"days to go"}</small></div>`:""}<h3>${esc(x[2])}</h3><p>${esc(x[3])}</p><span class="tag ty">${esc(x[4])}</span></div>`}).join("");
+const ud=pd(D.updated);
+document.getElementById("upd").textContent="Last updated "+ud.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+". New releases and announcements get added every week.";
+
+}
+</script>
+</body>
+</html>
