@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:48:50+00:00",
+"updated": "2026-12-09T21:49:59+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-07",
@@ -9886,6 +9886,15 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "fepkl257li5oh78ltfmhu085do_20261211T171500Z"
+},
+{
+"date": "2026-12-11",
+"time": "13:00",
+"endTime": "17:00",
+"title": "Drinks & food with Nikki (after work)",
+"category": "Work",
+"src": "gcal",
+"gid": "qajgrlrqduqvbcfiopri0kmv2s"
 },
 {
 "date": "2026-12-11",
