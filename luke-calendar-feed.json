@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T11:49:35+00:00",
+"updated": "2026-12-09T02:50:57+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-06",
@@ -10413,6 +10413,16 @@
 },
 {
 "date": "2026-12-23",
+"time": "19:00",
+"endTime": "22:00",
+"title": "Holiday cocktail party — Nikki & Jack's",
+"category": "Holiday",
+"src": "gcal",
+"gid": "4663u21plnrba597403o9ho9f0",
+"location": "Boston"
+},
+{
+"date": "2026-12-23",
 "time": "20:00",
 "endTime": "22:00",
 "title": "AI Business Work",
@@ -10440,12 +10450,32 @@
 },
 {
 "date": "2026-12-24",
+"time": "19:30",
+"endTime": "20:30",
+"title": "Christmas Eve bubbly at Collen's",
+"category": "Holiday",
+"src": "gcal",
+"gid": "d5qfee3amuihvqfpk3ei7jhm3s",
+"location": "Collen's place, Boston"
+},
+{
+"date": "2026-12-24",
 "time": "20:00",
 "endTime": "22:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
 "gid": "cl6qk6p140esodnlip1448arho_20261225T010000Z"
+},
+{
+"date": "2026-12-24",
+"time": "20:30",
+"endTime": "22:30",
+"title": "Christmas Eve dinner at Bondo (10 of us)",
+"category": "Holiday",
+"src": "gcal",
+"gid": "vn39alq0mogcjngl8pnsvghuf8",
+"location": "Bondo, Boston"
 },
 {
 "date": "2026-12-25",
@@ -10483,6 +10513,16 @@
 "category": "Work",
 "src": "gcal",
 "gid": "cl6qk6p140esodnlip1448arho_20261226T010000Z"
+},
+{
+"date": "2026-12-25",
+"time": "",
+"endTime": "",
+"title": "Christmas Day in Boston w/ Dad's side",
+"category": "Holiday",
+"src": "gcal",
+"gid": "j689ia2et63rhvqeulqc3262ug",
+"location": "Boston"
 },
 {
 "date": "2026-12-26",
