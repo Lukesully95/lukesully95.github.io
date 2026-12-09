@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T02:50:57+00:00",
+"updated": "2026-12-09T04:52:49+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-06",
@@ -9767,6 +9767,15 @@
 "src": "gcal",
 "gid": "iuriitfif1rcicaub9voqqoujk_20261209T193000Z",
 "location": "140 W 62nd St, Room 328, Fordham Lincoln Center, New York, NY"
+},
+{
+"date": "2026-12-09",
+"time": "15:00",
+"endTime": "16:00",
+"title": "Audition",
+"category": "Personal",
+"src": "gcal",
+"gid": "t5ut0v5oiq8hi0m8p84qaskv7o"
 },
 {
 "date": "2026-12-09",
