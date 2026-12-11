@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T11:49:59+00:00",
+"updated": "2026-12-11T19:49:59+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-09",
@@ -9898,22 +9898,22 @@
 },
 {
 "date": "2026-12-11",
-"time": "13:00",
-"endTime": "17:00",
-"title": "Pool at Jimmy Wu's (w/ Shruti & Andy)",
-"category": "Personal",
-"src": "gcal",
-"gid": "kjam8kgghb2qgcrqovhcmulc14",
-"location": "Jimmy Wu's apartment"
-},
-{
-"date": "2026-12-11",
 "time": "14:00",
 "endTime": "16:00",
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
 "gid": "qa7kg76rqgrrdcesonl99jb3gs_20261211T190000Z"
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"endTime": "21:00",
+"title": "Pool at Jimmy Wu's (w/ Shruti & Andy)",
+"category": "Personal",
+"src": "gcal",
+"gid": "kjam8kgghb2qgcrqovhcmulc14",
+"location": "Jimmy Wu's place, Brooklyn"
 },
 {
 "date": "2026-12-11",
