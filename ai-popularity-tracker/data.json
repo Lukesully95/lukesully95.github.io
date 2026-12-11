@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "Broadcom AI chip sales jump 245% as it raises outlook",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "date": "Dec 10",
-      "type": "company"
+      "title": "Anthropic says catastrophic AI risks have risen since August",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "date": "Dec 11",
+      "type": "research"
     },
     {
-      "title": "Nvidia's delayed filing reveals federal probes; Huang takes $1 salary",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
-      "date": "Dec 10",
-      "type": "company"
-    },
-    {
-      "title": "AI agent search engine Exa raises $500M at $7B valuation",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
-      "date": "Dec 10",
+      "title": "DeepSeek reportedly targets $250B valuation in Shanghai listing",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
+      "date": "Dec 11",
       "type": "funding"
+    },
+    {
+      "title": "Midjourney releases V9 with live previews and 4K upscaling",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+      "date": "Dec 11",
+      "type": "launch"
     }
   ],
   "newsArchive": {
@@ -1168,6 +1168,29 @@
         "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
         "date": "Dec 10",
         "type": "funding"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "title": "Anthropic says catastrophic AI risks have risen since August",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+        "date": "Dec 11",
+        "type": "research"
+      },
+      {
+        "title": "DeepSeek reportedly targets $250B valuation in Shanghai listing",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
+        "date": "Dec 11",
+        "type": "funding"
+      },
+      {
+        "title": "Midjourney releases V9 with live previews and 4K upscaling",
+        "source": "The Defiant",
+        "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+        "date": "Dec 11",
+        "type": "launch"
       }
     ]
   }
