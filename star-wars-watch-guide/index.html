@@ -163,8 +163,14 @@ ol.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .it[data-t=comic] .no{width:26px;height:26px;font-size:12px}
 @media(max-width:600px){.it label{grid-template-columns:24px minmax(0,1fr)}.it .when{grid-column:2}.it .mid,.it .tg{grid-column:2}.tg{justify-content:flex-start}}
 .empty{color:var(--dim);padding:20px 0;display:none}
+.searching .ehead,.searching .era .empty,.searching .era::before{display:none}
+.searching .era{border-top:0;padding-top:4px;padding-bottom:4px}
+.searching #main{padding-top:14px;padding-bottom:24px}
+#noq{display:none;color:var(--dim);text-align:center;padding:40px 16px;margin:0}
+.searching #noq.on{display:block}
 </style>
 <main id="main"></main>
+<p id="noq">Nothing matches that search.</p>
 
 <style>
 .soon{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line)}
@@ -385,10 +391,14 @@ document.getElementById("main").addEventListener("change",ev=>{
 });
 let f="all";
 function filt(){
- const q=document.getElementById("q").value.trim().toLowerCase();
+ const q=document.getElementById("q").value.trim().toLowerCase(),sq=q.replace(/[\s\-:'’.]/g,""),was=document.body.classList.contains("searching");
+ let total=0;document.body.classList.toggle("searching",!!q);
  document.querySelectorAll(".era").forEach(sec=>{let shown=0;
-  sec.querySelectorAll(".it").forEach(li=>{const ok=(f==="all"||(f==="key"?li.dataset.k==="1":li.dataset.t===f))&&(!q||li.dataset.s.includes(q));li.hidden=!ok;if(ok)shown++});
+  sec.querySelectorAll(".it").forEach(li=>{const s=li.dataset.s,ok=(f==="all"||(f==="key"?li.dataset.k==="1":li.dataset.t===f))&&(!q||s.includes(q)||s.replace(/[\s\-:'’.]/g,"").includes(sq));li.hidden=!ok;if(ok)shown++});
+  total+=shown;sec.hidden=!!q&&!shown;
   sec.querySelector(".empty").style.display=shown?"none":"block"});
+ document.getElementById("noq").classList.toggle("on",!total);
+ if(q&&!was){const m=document.getElementById("main"),bh=document.querySelector(".bar").offsetHeight,y=m.getBoundingClientRect().top+scrollY-bh;if(scrollY<y-2)scrollTo({top:y})}
 }
 document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{f=c.dataset.f;document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));filt()}));
 document.getElementById("q").addEventListener("input",filt);
