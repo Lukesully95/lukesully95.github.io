@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "Anthropic says catastrophic AI risks have risen since August",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
-      "date": "Dec 11",
-      "type": "research"
-    },
-    {
-      "title": "DeepSeek reportedly targets $250B valuation in Shanghai listing",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
-      "date": "Dec 11",
-      "type": "funding"
-    },
-    {
-      "title": "Midjourney releases V9 with live previews and 4K upscaling",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
-      "date": "Dec 11",
+      "title": "OpenAI launches GPT-6.3 Astra after GPT-6.2 criticism",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "date": "Dec 12",
       "type": "launch"
+    },
+    {
+      "title": "Trump signs memo to expand AI use in federal cyber defense",
+      "source": "The Peninsula (Washington Post)",
+      "url": "http://thepeninsulaqatar.com/article/12/12/2026/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+      "date": "Dec 12",
+      "type": "policy"
+    },
+    {
+      "title": "Oura completes $625M purchase of AI primary care firm Counsel Health",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+      "date": "Dec 12",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -1191,6 +1191,29 @@
         "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
         "date": "Dec 11",
         "type": "launch"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "title": "OpenAI launches GPT-6.3 Astra after GPT-6.2 criticism",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+        "date": "Dec 12",
+        "type": "launch"
+      },
+      {
+        "title": "Trump signs memo to expand AI use in federal cyber defense",
+        "source": "The Peninsula (Washington Post)",
+        "url": "http://thepeninsulaqatar.com/article/12/12/2026/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+        "date": "Dec 12",
+        "type": "policy"
+      },
+      {
+        "title": "Oura completes $625M purchase of AI primary care firm Counsel Health",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+        "date": "Dec 12",
+        "type": "company"
       }
     ]
   }
