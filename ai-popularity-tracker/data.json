@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "OpenAI launches GPT-6.3 Astra after GPT-6.2 criticism",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
-      "date": "Dec 12",
-      "type": "launch"
+      "title": "OpenAI posts unreviewed AI papers claiming abc and Riemann proofs",
+      "source": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/",
+      "date": "Dec 13",
+      "type": "research"
     },
     {
-      "title": "Trump signs memo to expand AI use in federal cyber defense",
-      "source": "The Peninsula (Washington Post)",
-      "url": "http://thepeninsulaqatar.com/article/12/12/2026/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
-      "date": "Dec 12",
+      "title": "US officials and AI labs reportedly discuss 'soft nationalization'",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "date": "Dec 13",
       "type": "policy"
     },
     {
-      "title": "Oura completes $625M purchase of AI primary care firm Counsel Health",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
-      "date": "Dec 12",
-      "type": "company"
+      "title": "Proton releases open-source AI coding agent Lumo Code",
+      "source": "Heise",
+      "url": "https://www.heise.de/en/news/Proton-releases-open-source-AI-coding-agent-Lumo-Code-11557786.html",
+      "date": "Dec 13",
+      "type": "launch"
     }
   ],
   "newsArchive": {
@@ -1214,6 +1214,29 @@
         "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
         "date": "Dec 12",
         "type": "company"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "title": "OpenAI posts unreviewed AI papers claiming abc and Riemann proofs",
+        "source": "FourWeekMBA",
+        "url": "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/",
+        "date": "Dec 13",
+        "type": "research"
+      },
+      {
+        "title": "US officials and AI labs reportedly discuss 'soft nationalization'",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "date": "Dec 13",
+        "type": "policy"
+      },
+      {
+        "title": "Proton releases open-source AI coding agent Lumo Code",
+        "source": "Heise",
+        "url": "https://www.heise.de/en/news/Proton-releases-open-source-AI-coding-agent-Lumo-Code-11557786.html",
+        "date": "Dec 13",
+        "type": "launch"
       }
     ]
   }
