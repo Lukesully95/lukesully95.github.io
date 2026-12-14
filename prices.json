@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:53:29.999831+00:00",
+  "updated": "2026-12-14T04:45:52.938803+00:00",
   "prices": {
     "AMZN": {
       "price": 252.39,
@@ -10,9 +10,9 @@
     },
     "COIN": {
       "price": 97.53,
-      "change": -1.49,
-      "changePct": -1.5047,
-      "prevClose": 99.02,
+      "change": -1.4786,
+      "changePct": -1.4934,
+      "prevClose": 99.0086,
       "marketCap": 25822375834
     },
     "DIS": {
