@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T11:49:51+00:00",
+"updated": "2026-12-15T03:49:51+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-12",
@@ -10215,6 +10215,15 @@
 },
 {
 "date": "2026-12-17",
+"time": "18:30",
+"endTime": "20:30",
+"title": "Marketing Analytics exam",
+"category": "School",
+"src": "gcal",
+"gid": "amfm34l92t6r0sg3f787r15avg"
+},
+{
+"date": "2026-12-17",
 "time": "20:00",
 "endTime": "22:00",
 "title": "AI Business Work",
@@ -10248,6 +10257,15 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "fepkl257li5oh78ltfmhu085do_20261218T171500Z"
+},
+{
+"date": "2026-12-18",
+"time": "13:00",
+"endTime": "17:00",
+"title": "Ride NYC → Boston with Waheed (pickup 1pm)",
+"category": "Personal",
+"src": "gcal",
+"gid": "h585vf06fv6mm584oimu4m3174"
 },
 {
 "date": "2026-12-18",
