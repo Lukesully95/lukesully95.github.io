@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T11:49:53+00:00",
+"updated": "2026-12-16T01:49:42+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-13",
@@ -10623,6 +10623,16 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20261226T200000Z"
+},
+{
+"date": "2026-12-26",
+"time": "",
+"endTime": "",
+"title": "Gloucester + visit Grandpa",
+"category": "Personal",
+"src": "gcal",
+"gid": "oeu31dusn75prgebq7tlcsehig",
+"location": "Gloucester, MA"
 },
 {
 "date": "2026-12-27",
