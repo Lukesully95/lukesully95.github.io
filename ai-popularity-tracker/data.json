@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,32 +366,25 @@
   ],
   "news": [
     {
-      "title": "OpenAI launches Skydive for voice control of your computer",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
-      "date": "Dec 15",
-      "type": "launch"
-    },
-    {
-      "title": "Google rolls out free Gemini agent that shops and calls businesses",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/google-gemini-ai-agent-launch/",
-      "date": "Dec 15",
-      "type": "launch"
-    },
-    {
-      "title": "Cloudflare signs $8.6B computing deal with unnamed AI lab",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
-      "date": "Dec 15",
-      "type": "company"
-    },
-    {
-      "title": "Senators propose bill letting Commerce halt risky AI model releases",
-      "source": "The Hill",
-      "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
-      "date": "Dec 15",
+      "title": "Trump rejects global AI regulation at G20, open to China talks",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/",
+      "date": "Dec 16",
       "type": "policy"
+    },
+    {
+      "title": "UK orders Meta to keep rival AI agents on WhatsApp",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "date": "Dec 16",
+      "type": "policy"
+    },
+    {
+      "title": "Google launches Lyria 4 music model with section-by-section editing",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+      "date": "Dec 16",
+      "type": "launch"
     }
   ],
   "newsArchive": {
@@ -1290,6 +1283,29 @@
         "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
         "date": "Dec 15",
         "type": "policy"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "title": "Trump rejects global AI regulation at G20, open to China talks",
+        "source": "BNN Bloomberg",
+        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/",
+        "date": "Dec 16",
+        "type": "policy"
+      },
+      {
+        "title": "UK orders Meta to keep rival AI agents on WhatsApp",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "date": "Dec 16",
+        "type": "policy"
+      },
+      {
+        "title": "Google launches Lyria 4 music model with section-by-section editing",
+        "source": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+        "date": "Dec 16",
+        "type": "launch"
       }
     ]
   }
