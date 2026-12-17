@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "Trump rejects global AI regulation at G20, open to China talks",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/",
-      "date": "Dec 16",
+      "title": "Four states sue major AI labs to halt high-risk frontier models",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "date": "Dec 17",
       "type": "policy"
     },
     {
-      "title": "UK orders Meta to keep rival AI agents on WhatsApp",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "date": "Dec 16",
+      "title": "Google to pay $1B FTC settlement, offer AI-free Search for schools",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
+      "date": "Dec 17",
       "type": "policy"
     },
     {
-      "title": "Google launches Lyria 4 music model with section-by-section editing",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
-      "date": "Dec 16",
-      "type": "launch"
+      "title": "Replit acquires open-source coding agent Cline",
+      "source": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-replit-buys-cline-at-about-6-5m-per-employee-report-says/",
+      "date": "Dec 17",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -1306,6 +1306,29 @@
         "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
         "date": "Dec 16",
         "type": "launch"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "title": "Four states sue major AI labs to halt high-risk frontier models",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+        "date": "Dec 17",
+        "type": "policy"
+      },
+      {
+        "title": "Google to pay $1B FTC settlement, offer AI-free Search for schools",
+        "source": "ABC News",
+        "url": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
+        "date": "Dec 17",
+        "type": "policy"
+      },
+      {
+        "title": "Replit acquires open-source coding agent Cline",
+        "source": "FourWeekMBA",
+        "url": "https://fourweekmba.com/ai-replit-buys-cline-at-about-6-5m-per-employee-report-says/",
+        "date": "Dec 17",
+        "type": "company"
       }
     ]
   }
