@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:50:13+00:00",
+"updated": "2026-12-18T17:50:00+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-16",
@@ -10279,6 +10279,15 @@
 },
 {
 "date": "2026-12-18",
+"time": "15:00",
+"endTime": "19:00",
+"title": "Ride NYC → Boston with Waheed (pickup 3pm)",
+"category": "Personal",
+"src": "gcal",
+"gid": "h585vf06fv6mm584oimu4m3174"
+},
+{
+"date": "2026-12-18",
 "time": "20:00",
 "endTime": "22:00",
 "title": "AI Business Work",
@@ -10322,15 +10331,6 @@
 "src": "gcal",
 "gid": "33p4h1g8ubbfm61u2map24p0cs",
 "location": "Boston, MA"
-},
-{
-"date": "2026-12-19",
-"time": "15:00",
-"endTime": "19:00",
-"title": "Ride NYC → Boston with Waheed (pickup 3pm)",
-"category": "Personal",
-"src": "gcal",
-"gid": "h585vf06fv6mm584oimu4m3174"
 },
 {
 "date": "2026-12-20",
