@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-17T23:49:49+00:00",
+"updated": "2026-12-18T11:50:13+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
-"to": "2027-04-15",
+"to": "2027-04-16",
 "events": [
 {
 "date": "2026-01-15",
@@ -10270,15 +10270,6 @@
 },
 {
 "date": "2026-12-18",
-"time": "13:00",
-"endTime": "17:00",
-"title": "Ride NYC → Boston with Waheed (pickup 1pm)",
-"category": "Personal",
-"src": "gcal",
-"gid": "h585vf06fv6mm584oimu4m3174"
-},
-{
-"date": "2026-12-18",
 "time": "14:00",
 "endTime": "16:00",
 "title": "School Work",
@@ -10331,6 +10322,15 @@
 "src": "gcal",
 "gid": "33p4h1g8ubbfm61u2map24p0cs",
 "location": "Boston, MA"
+},
+{
+"date": "2026-12-19",
+"time": "15:00",
+"endTime": "19:00",
+"title": "Ride NYC → Boston with Waheed (pickup 3pm)",
+"category": "Personal",
+"src": "gcal",
+"gid": "h585vf06fv6mm584oimu4m3174"
 },
 {
 "date": "2026-12-20",
@@ -14738,6 +14738,42 @@
 "category": "Work",
 "src": "gcal",
 "gid": "cl6qk6p140esodnlip1448arho_20270416T000000Z"
+},
+{
+"date": "2027-04-16",
+"time": "06:00",
+"endTime": "07:00",
+"title": "Gym",
+"category": "Health",
+"src": "gcal",
+"gid": "j1d1j47a4dsskrqrvcsqq4b3bs_20270416T100000Z"
+},
+{
+"date": "2027-04-16",
+"time": "07:00",
+"endTime": "08:00",
+"title": "Shower",
+"category": "Health",
+"src": "gcal",
+"gid": "lj5dssregcqgepk25bfds7amic_20270416T110000Z"
+},
+{
+"date": "2027-04-16",
+"time": "12:15",
+"endTime": "13:05",
+"title": "Tim Rice (Zoom)",
+"category": "Personal",
+"src": "gcal",
+"gid": "fepkl257li5oh78ltfmhu085do_20270416T161500Z"
+},
+{
+"date": "2027-04-16",
+"time": "20:00",
+"endTime": "22:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "cl6qk6p140esodnlip1448arho_20270417T000000Z"
 }
 ]
 }
