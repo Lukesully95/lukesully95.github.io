@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "Four states sue major AI labs to halt high-risk frontier models",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-      "date": "Dec 17",
-      "type": "policy"
+      "title": "Mistral releases open-weight Nano and Flash 5 to rival Chinese models",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "Dec 18",
+      "type": "launch"
     },
     {
-      "title": "Google to pay $1B FTC settlement, offer AI-free Search for schools",
-      "source": "ABC News",
-      "url": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
-      "date": "Dec 17",
-      "type": "policy"
+      "title": "Robot AI startup Physical Intelligence raises $1.5B at $20.6B valuation",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+      "date": "Dec 18",
+      "type": "funding"
     },
     {
-      "title": "Replit acquires open-source coding agent Cline",
-      "source": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-replit-buys-cline-at-about-6-5m-per-employee-report-says/",
-      "date": "Dec 17",
-      "type": "company"
+      "title": "Microsoft and Amazon join White House voluntary AI safety pact",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "date": "Dec 18",
+      "type": "policy"
     }
   ],
   "newsArchive": {
@@ -1329,6 +1329,29 @@
         "url": "https://fourweekmba.com/ai-replit-buys-cline-at-about-6-5m-per-employee-report-says/",
         "date": "Dec 17",
         "type": "company"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "title": "Mistral releases open-weight Nano and Flash 5 to rival Chinese models",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "date": "Dec 18",
+        "type": "launch"
+      },
+      {
+        "title": "Robot AI startup Physical Intelligence raises $1.5B at $20.6B valuation",
+        "source": "Forbes",
+        "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+        "date": "Dec 18",
+        "type": "funding"
+      },
+      {
+        "title": "Microsoft and Amazon join White House voluntary AI safety pact",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+        "date": "Dec 18",
+        "type": "policy"
       }
     ]
   }
