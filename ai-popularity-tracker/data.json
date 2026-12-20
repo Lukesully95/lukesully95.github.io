@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,18 +366,25 @@
   ],
   "news": [
     {
-      "title": "Anthropic says next Opus model will block LLM pretraining research",
-      "source": "Interesting Engineering",
-      "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
-      "date": "Dec 19",
+      "title": "Nvidia board tells Congress why it reinstated Jensen Huang",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+      "date": "Dec 20",
       "type": "company"
     },
     {
-      "title": "Microsoft adds OpenAI's GPT-6.3 Astra to Copilot in Word, Excel, PowerPoint",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/",
-      "date": "Dec 19",
-      "type": "launch"
+      "title": "FAA whistleblower says AI air traffic tool was rolled out too hastily",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "date": "Dec 20",
+      "type": "policy"
+    },
+    {
+      "title": "Tencent's WorkBuddy adds rival Alibaba's Qwen4-Max model",
+      "source": "Pandaily",
+      "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
+      "date": "Dec 20",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -1361,6 +1368,29 @@
         "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/",
         "date": "Dec 19",
         "type": "launch"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "title": "Nvidia board tells Congress why it reinstated Jensen Huang",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+        "date": "Dec 20",
+        "type": "company"
+      },
+      {
+        "title": "FAA whistleblower says AI air traffic tool was rolled out too hastily",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+        "date": "Dec 20",
+        "type": "policy"
+      },
+      {
+        "title": "Tencent's WorkBuddy adds rival Alibaba's Qwen4-Max model",
+        "source": "Pandaily",
+        "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
+        "date": "Dec 20",
+        "type": "company"
       }
     ]
   }
