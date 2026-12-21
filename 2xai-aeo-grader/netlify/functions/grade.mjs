@@ -1,113 +1,176 @@
-// 2x AI AEO Grader: live check. Asks Gemini customer-style questions and checks the business's website.
-// Needs env var GEMINI_API_KEY (free key from aistudio.google.com). Optional GEMINI_MODEL.
+// 2x AI AEO Grader: website audit.
+// The score comes only from measurable checks on the site itself (same site in, same score out).
+// It also asks Gemini (free key in GEMINI_API_KEY) to read what the business is, for the separate AI check.
 const clip = (v, n) => String(v ?? '').trim().slice(0, n);
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json' } });
+const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 2xAI-AEO-Grader';
 
 export default async (req) => {
   if (req.method !== 'POST') return json({ error: 'method' }, 405);
   let b; try { b = await req.json(); } catch { return json({ error: 'bad_request' }, 400); }
-  const info = { name: clip(b.name, 80), city: clip(b.city, 80), cat: clip(b.cat, 80), site: clip(b.site, 200) };
-  if (!info.name || !info.city || !info.cat) return json({ error: 'missing' }, 400);
-  const [ai, web] = await Promise.all([askAI(info).catch(e => ({ error: String(e.message || e) })), checkSite(info).catch(() => null)]);
-  return json({ ai, web });
+  const site = clip(b.site, 300);
+  if (!site) return json({ error: 'missing' }, 400);
+  const audit = await auditSite(site);
+  if (!audit.ok) return json({ audit });
+  // Netlify functions stop at 10s, so the profile read gets a short leash.
+  const profile = await Promise.race([readProfile(audit.page).catch(() => null), new Promise(r => setTimeout(() => r(null), 3500))]);
+  delete audit.page;
+  return json({ audit, profile });
 };
 
+function toUrl(site) {
+  let u; try { u = new URL(/^https?:\/\//i.test(site) ? site : 'https://' + site); } catch { return null; }
+  if (!/^https?:$/.test(u.protocol) || !u.hostname.includes('.') ||
+      /^(localhost|127\.|10\.|192\.168\.|169\.254\.|0\.|172\.(1[6-9]|2\d|3[01])\.)/.test(u.hostname)) return null;
+  return u;
+}
+
+async function get(url, ms = 6000) {
+  const t0 = Date.now();
+  try {
+    const r = await fetch(url, { redirect: 'follow', headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml,text/plain,application/xml;q=0.9,*/*;q=0.8' }, signal: AbortSignal.timeout(ms) });
+    const text = r.ok ? (await r.text()).slice(0, 2000000) : '';
+    return { ok: r.ok, status: r.status, url: r.url, type: r.headers.get('content-type') || '', text, ms: Date.now() - t0 };
+  } catch { return { ok: false, status: 0, text: '', type: '', ms: Date.now() - t0 }; }
+}
+
+const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'PerplexityBot', 'Google-Extended'];
+
+// Is bot fully blocked from the site root by robots.txt?
+function robotsBlocks(robots, bot) {
+  const groups = []; let cur = null;
+  for (const raw of robots.split(/\r?\n/)) {
+    const line = raw.replace(/#.*/, '').trim(); if (!line) continue;
+    const [k, ...rest] = line.split(':'); const key = k.trim().toLowerCase(); const val = rest.join(':').trim();
+    if (key === 'user-agent') { if (!cur || cur.rules.length) { cur = { agents: [], rules: [] }; groups.push(cur); } cur.agents.push(val.toLowerCase()); }
+    else if ((key === 'disallow' || key === 'allow') && cur) cur.rules.push({ key, val });
+  }
+  const b = bot.toLowerCase();
+  let g = groups.filter(x => x.agents.some(a => a !== '*' && b.includes(a)));
+  if (!g.length) g = groups.filter(x => x.agents.includes('*'));
+  const rules = g.flatMap(x => x.rules);
+  const disallowAll = rules.some(r => r.key === 'disallow' && r.val === '/');
+  const allowRoot = rules.some(r => r.key === 'allow' && (r.val === '/' || r.val === '/$'));
+  return disallowAll && !allowRoot;
+}
+
+async function auditSite(site) {
+  const u = toUrl(site);
+  if (!u) return { ok: false, reason: 'bad_url' };
+  const origin = u.origin;
+  const [home, robots, llms, sitemap] = await Promise.all([
+    get(u.href, 6000), get(origin + '/robots.txt', 4000), get(origin + '/llms.txt', 4000), get(origin + '/sitemap.xml', 4000)
+  ]);
+  if (!home.ok || !/html/i.test(home.type || 'text/html')) return { ok: false, reason: home.status ? 'status_' + home.status : 'unreachable' };
+
+  const html = home.text, low = html.toLowerCase();
+  const body = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>|<svg[\s\S]*?<\/svg>/gi, ' ');
+  const text = body.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+  const words = text ? text.split(' ').filter(w => /[a-z]/i.test(w)).length : 0;
+  const metas = [...html.matchAll(/<meta\b[^>]*>/gi)].map(m => m[0]);
+  const metaVal = (re) => { const t = metas.find(m => re.test(m)); const c = t && t.match(/content\s*=\s*("([^"]*)"|'([^']*)')/i); return c ? (c[2] ?? c[3] ?? '').trim() : ''; };
+  const title = ((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/\s+/g, ' ').trim();
+  const desc = metaVal(/name\s*=\s*["']?description["'\s>]/i);
+  const ogTitle = metaVal(/property\s*=\s*["']?og:title/i), ogDesc = metaVal(/property\s*=\s*["']?og:description/i), ogSite = metaVal(/property\s*=\s*["']?og:site_name/i);
+  const heads = [...body.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ lvl: +m[1], text: m[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() })).filter(h => h.text);
+  const h1 = heads.filter(h => h.lvl === 1), sub = heads.filter(h => h.lvl > 1);
+  const qHeads = heads.filter(h => /\?\s*$/.test(h.text)).length + ((low.match(/<summary\b[^>]*>[^<]*\?/g) || []).length);
+  const ld = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]).join(' ');
+  const types = [...ld.matchAll(/"@type"\s*:\s*(\[[^\]]*\]|"[^"]+")/g)].flatMap(m => m[1].replace(/[\[\]"]/g, '').split(',').map(s => s.trim())).filter(Boolean);
+  const microdata = /itemtype\s*=\s*["'][^"']*schema\.org/i.test(html);
+  const orgTypes = /^(Organization|Corporation|LocalBusiness|ProfessionalService|FinancialService|Restaurant|FoodEstablishment|Store|MedicalBusiness|LegalService|HomeAndConstructionBusiness|AutomotiveBusiness|HealthAndBeautyBusiness|LodgingBusiness|SportsActivityLocation|EducationalOrganization|NGO|SoftwareApplication|WebApplication|Product|Brand|Dentist|Physician|Attorney|Hotel|.*Business)$/;
+  const hasOrg = types.some(t => orgTypes.test(t));
+  const hasFaqSchema = types.some(t => /^(FAQPage|QAPage|HowTo)$/.test(t));
+  const linkHrefs = [...html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)].map(m => (m[1] + ' ' + m[2].replace(/<[^>]+>/g, ' ')).toLowerCase());
+  const hasAbout = linkHrefs.some(l => /about|our[- ]story|who[- ]we[- ]are|team/.test(l));
+  const hasContact = linkHrefs.some(l => /contact|tel:|mailto:|get[- ]in[- ]touch|book|locations?/.test(l)) || /\(\d{3}\)\s?\d{3}-\d{4}|\b\d{3}[-.]\d{3}[-.]\d{4}\b/.test(text);
+  const hasFaqText = /\bfaqs?\b|frequently asked/i.test(text) || linkHrefs.some(l => /faq/.test(l));
+
+  // robots / sitemap / llms
+  const robotsTxt = robots.ok && !/html/i.test(robots.type) ? robots.text : '';
+  const blocked = AI_BOTS.filter(bot => robotsTxt && robotsBlocks(robotsTxt, bot));
+  const sitemapInRobots = /^\s*sitemap\s*:/im.test(robotsTxt);
+  const hasSitemap = (sitemap.ok && /<(urlset|sitemapindex)\b/i.test(sitemap.text)) || sitemapInRobots;
+  const hasLlms = llms.ok && !/html/i.test(llms.type) && llms.text.trim().length > 20 && !/<html/i.test(llms.text);
+
+  const C = [];
+  const add = (group, id, label, max, frac, fix, detail) => C.push({ group, id, label, max, pts: Math.round(max * Math.max(0, Math.min(1, frac)) * 10) / 10, ok: frac >= 1, fix, detail });
+
+  add('AI crawler access', 'ai_bots', 'AI crawlers allowed in robots.txt', 15, (AI_BOTS.length - blocked.length) / AI_BOTS.length,
+    `Your robots.txt blocks ${blocked.join(', ')}. Those are the crawlers ChatGPT, Claude, Perplexity and Google's AI use to read your site. Unblock them or AI can't learn about you.`,
+    blocked.length ? `Blocked: ${blocked.join(', ')}` : 'All major AI crawlers allowed');
+  add('AI crawler access', 'sitemap', 'Sitemap', 5, hasSitemap ? 1 : 0, 'Add a sitemap.xml (and list it in robots.txt) so crawlers can find every page.');
+  add('AI crawler access', 'llms', 'llms.txt file', 5, hasLlms ? 1 : 0, 'Add an llms.txt file: a short plain-text summary of who you are and your key pages, written for AI.');
+
+  add('Structured data', 'schema', 'Structured data (schema)', 10, ld || microdata ? 1 : 0, 'Add schema.org structured data (JSON-LD) so AI can read your business facts without guessing.');
+  add('Structured data', 'schema_org', 'Business type in schema', 5, hasOrg ? 1 : 0, 'Mark up your business with Organization or LocalBusiness schema: name, address, phone, hours, services.',
+    types.length ? `Found: ${[...new Set(types)].slice(0, 6).join(', ')}` : '');
+  add('Structured data', 'schema_faq', 'FAQ schema', 5, hasFaqSchema ? 1 : 0, 'Add FAQPage schema to your FAQ content so AI can lift your answers directly.');
+
+  add('Answer-ready content', 'depth', 'Enough readable text', 10, words / 500,
+    words < 150 ? 'AI crawlers found almost no readable text on your homepage, usually because it only appears after JavaScript runs. Put your key content in the page HTML.' : 'Add more plain text to your homepage: what you do, who for, where, prices, and why you. Aim for 500+ words.',
+    `${words} words readable`);
+  add('Answer-ready content', 'questions', 'Question-style headings / FAQ', 10, qHeads >= 2 ? 1 : (qHeads === 1 || hasFaqText) ? 0.5 : 0,
+    'Add an FAQ section with real customer questions as headings ("How much does X cost?") and short direct answers. This is the format AI quotes most.');
+  add('Answer-ready content', 'headings', 'Clear heading structure', 5, (h1.length >= 1 ? 0.5 : 0) + (sub.length >= 3 ? 0.5 : 0),
+    'Use one clear H1 that says what you do, plus H2/H3 sections for each topic, so AI can follow the page.', `${h1.length} H1, ${sub.length} subheadings`);
+  add('Answer-ready content', 'trust', 'About and contact info', 5, (hasAbout ? 0.5 : 0) + (hasContact ? 0.5 : 0),
+    'Link to an About page and show clear contact details (phone, address, booking). AI trusts businesses it can verify.');
+
+  add('Technical basics', 'https', 'Secure (https)', 5, (home.url || u.href).startsWith('https://') ? 1 : 0, 'Move your site to https.');
+  add('Technical basics', 'title', 'Page title', 5, title.length >= 10 && title.length <= 70 ? 1 : title ? 0.5 : 0,
+    'Write a homepage title of 10 to 70 characters that says what you do and where.', title ? `"${clip(title, 70)}"` : 'Missing');
+  add('Technical basics', 'desc', 'Meta description', 5, desc.length >= 50 && desc.length <= 170 ? 1 : desc ? 0.5 : 0,
+    'Add a meta description of 50 to 170 characters: one plain sentence on what you do, where, and for whom. AI often quotes it.', desc ? `${desc.length} characters` : 'Missing');
+  add('Technical basics', 'og', 'Social preview tags', 5, (ogTitle ? 0.5 : 0) + (ogDesc ? 0.5 : 0), 'Add Open Graph tags (og:title, og:description) so your pages preview cleanly wherever they are shared or cited.');
+  add('Technical basics', 'speed', 'Loads quickly', 5, home.ms <= 2500 ? 1 : home.ms <= 5000 ? 0.5 : 0, 'Speed up your homepage. Slow pages get crawled less.', `${(home.ms / 1000).toFixed(1)}s`);
+
+  const score = Math.round(C.reduce((a, c) => a + c.pts, 0));
+  return {
+    ok: true, url: home.url || u.href, score, checks: C,
+    page: { title, desc, ogSite, h1: h1.map(h => h.text).slice(0, 2), text: text.slice(0, 2500), host: u.hostname.replace(/^www\./, '') }
+  };
+}
+
+// ---- Gemini helpers ----
 const MODELS = () => [process.env.GEMINI_MODEL, 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite', 'gemini-flash-latest', 'gemini-2.5-flash'].filter(Boolean);
-// Pull the key out even if extra text (quotes, spaces, a pasted code sample) came with it.
 function getKey() {
   const raw = String(process.env.GEMINI_API_KEY || '');
   const m = raw.match(/AQ\.[A-Za-z0-9_\-]+|AIza[0-9A-Za-z_\-]{35}/);
   return m ? m[0] : raw.trim().replace(/^['"]|['"]$/g, '');
 }
-async function gemini(body) {
+async function gemini(prompt, temperature = 0.3) {
   const key = getKey();
   if (!key) throw new Error('no_key');
   let last;
   for (const model of MODELS()) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-      method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
-      signal: AbortSignal.timeout(22000)
+      method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
+      body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature } }),
+      signal: AbortSignal.timeout(8000)
     });
     if (r.ok) {
       const d = await r.json();
-      const text = (d.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
-      const sources = (d.candidates?.[0]?.groundingMetadata?.groundingChunks || []).map(c => c.web).filter(Boolean).map(w => ({ title: w.title, url: w.uri }));
-      return { text, sources };
+      const t = (d.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+      const m = t.match(/\{[\s\S]*\}/); if (!m) throw new Error('parse');
+      return JSON.parse(m[0]);
     }
     let why = ''; try { const e = await r.json(); why = (e.error?.details?.find(x => x.reason)?.reason || e.error?.status || '') + ''; } catch {}
     last = new Error(r.status === 429 ? 'rate_limited' : 'ai_error_' + r.status + (why ? '_' + why : ''));
-    if (![404, 500, 503].includes(r.status)) throw last; // model missing or overloaded: try the next one
+    if (![404, 500, 503].includes(r.status)) throw last;
   }
   throw last;
 }
 
-// Blind check: the AI never sees which business is being graded. We look for it in the answers ourselves.
-const norm = t => String(t || '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, ' ')
-  .replace(/\b(the|inc|llc|co|corp|company|group|ltd|restaurant|cafe)\b/g, ' ').replace(/\s+/g, ' ').trim();
-function sameBiz(a, b) {
-  const x = norm(a), y = norm(b);
-  if (!x || !y) return false;
-  if (x === y || x.includes(y) || y.includes(x)) return true;
-  const xc = x.replace(/ /g, ''), yc = y.replace(/ /g, '');
-  if (xc.length > 3 && yc.length > 3 && (xc.includes(yc) || yc.includes(xc))) return true;
-  const xs = x.split(' '), ys = new Set(y.split(' '));
-  const common = xs.filter(w => w.length > 2 && ys.has(w)).length;
-  return common >= Math.max(2, Math.ceil(xs.length * 0.6));
-}
-async function askAI({ name, city, cat }) {
-  const prompt = `You are a helpful AI assistant answering local customers.
-Category: ${cat}
-Area: ${city}
+async function readProfile(page) {
+  const fallbackName = clip((page.ogSite || page.title.split(/\s[|\-–—:]\s/)[0] || page.host), 60);
+  const p = await gemini(`Read this homepage and say what the business is. Use only what the page says.
+Site: ${page.host}
+Title: ${page.title}
+Description: ${page.desc}
+Main heading: ${page.h1.join(' / ')}
+Text: ${page.text.slice(0, 1800)}
 
-1. Write 5 realistic, different questions a customer in ${city} would ask an AI assistant when looking for a ${cat}.
-2. Answer each the way you normally would, recommending up to 5 specific real businesses or providers in order, best first.
-Only name businesses you actually know exist. Never invent names.
-
-Return ONLY JSON:
-{"prompts":[{"q":"...","top":["...","..."]}]}`;
-  const parse = t => { const m = String(t).match(/\{[\s\S]*\}/); if (!m) throw new Error('parse'); const d = JSON.parse(m[0]); if (!Array.isArray(d.prompts) || !d.prompts.length) throw new Error('parse'); return d; };
-  const cfg = t => ({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: t } });
-  const out = await gemini(cfg(0.4));
-  let data;
-  try { data = parse(out.text); } catch { data = parse((await gemini(cfg(0.2))).text); }
-  data.prompts = data.prompts.slice(0, 6).map(p => {
-    const top = (Array.isArray(p.top) ? p.top : []).slice(0, 5).map(t => clip(t, 80));
-    const i = top.findIndex(t => sameBiz(t, name));
-    return { q: clip(p.q, 200), top, mentioned: i >= 0, position: i >= 0 ? i + 1 : null };
-  });
-  const hits = data.prompts.filter(p => p.mentioned).length;
-  data.sentiment = hits ? 'positive' : 'unknown';
-  data.summary = hits
-    ? `AI recommended ${name} in ${hits} of ${data.prompts.length} answers about ${cat} in ${city}.`
-    : `AI didn't recommend ${name} in any of ${data.prompts.length} answers about ${cat} in ${city}.`;
-  data.sources = [];
-  data.searched = false;
-  return data;
-}
-
-async function checkSite({ site, city }) {
-  if (!site) return null;
-  let url = site.startsWith('http') ? site : 'https://' + site;
-  let u; try { u = new URL(url); } catch { return { ok: false, reason: 'bad_url' }; }
-  if (!/^https?:$/.test(u.protocol) || /^(localhost|127\.|10\.|192\.168\.|169\.254\.|0\.)/.test(u.hostname) || !u.hostname.includes('.')) return { ok: false, reason: 'bad_url' };
-  let r;
-  try { r = await fetch(u, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0 (2x AI AEO Grader)' }, signal: AbortSignal.timeout(9000) }); }
-  catch { return { ok: false, reason: 'unreachable' }; }
-  if (!r.ok) return { ok: false, reason: 'status_' + r.status };
-  const html = (await r.text()).slice(0, 1500000);
-  const low = html.toLowerCase();
-  const text = low.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ');
-  const ld = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(x => x[1]).join(' ');
-  const cityWord = (city || '').toLowerCase().split(/[,\s]+/).find(w => w.length > 3);
-  return {
-    ok: true,
-    checks: {
-      https: r.url.startsWith('https://'),
-      title: /<title>[^<]{5,}<\/title>/i.test(html),
-      description: [...html.matchAll(/<meta\b[^>]*>/gi)].some(t => /(name|property)\s*=\s*["']?(description|og:description)["'\s>]/i.test(t[0]) && /content\s*=\s*("[^"]{30,}"|'[^']{30,}')/i.test(t[0])),
-      schema: /"@type"\s*:\s*"[^"]*(LocalBusiness|Restaurant|Organization|Store|Service|Dentist|Physician|Attorney|Hotel)/i.test(ld) || /itemtype=["'][^"']*schema\.org/i.test(html),
-      faq: /faqpage/i.test(ld) || /href=["'][^"']*faq/i.test(low) || /frequently asked|\bfaqs?\b/.test(text),
-      location: cityWord ? text.includes(cityWord) : true
-    }
-  };
+Return ONLY JSON: {"name":"business or brand name","category":"what they offer, 2 to 5 words, e.g. 'pizza restaurant' or 'CRM software'","location":"city and state/country if the page clearly says they serve a specific local area, otherwise empty string"}`, 0.1);
+  return { name: clip(p.name || fallbackName, 60), category: clip(p.category, 60), location: clip(p.location, 60) };
 }

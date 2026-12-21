@@ -2,9 +2,9 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2x AI AEO Grader</title>
-<meta name="claude:search" content="A free AEO grader from 2x AI that asks AI about a local business and checks its website. Enter a business name, area, category and website, and get a score out of 100 with a letter grade and a list of fixes. Dark navy and light blue design with the 2x stacked-chevron logo, like an AI search visibility audit or SEO grader.">
+<meta name="claude:search" content="A free AEO grader from 2x AI that audits a website for the signals AI assistants rely on. Enter a website and get a score out of 100 with a letter grade and a list of fixes. Dark navy and light blue design with the 2x stacked-chevron logo, like an AI search visibility audit or SEO grader.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2305070d'/%3E%3Cpath d='M22 62 L50 36 L78 62' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M22 84 L50 58 L78 84' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round' opacity='.45'/%3E%3Cpath d='M22 40 L50 14 L78 40' fill='none' stroke='%237cc4ff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<meta name="description" content="Free AEO grader from 2x AI: see if AI assistants would recommend your business, get a score out of 100 and a fix list.">
+<meta name="description" content="Free AEO grader from 2x AI: enter your website and get a data-driven AI visibility score out of 100, a grade and a fix list.">
 <meta property="og:title" content="2x AI AEO Grader: does AI recommend your business?">
 <meta property="og:image" content="https://lukesully95.github.io/2x-ai/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,26 +70,20 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 <header class="hero" id="top"><div class="wrap">
   <div>
     <h1>Does AI recommend <span>your business?</span></h1>
-    <p class="lede">More customers now ask AI where to eat, who to call and what to buy, and they often never see a list of links. This free grader asks AI about your business, checks your website, and shows you what to fix first.</p>
+    <p class="lede">More customers now ask AI where to eat, who to call and what to buy, and they often never see a list of links. Enter your website and we'll audit it for the signals ChatGPT, Gemini, Claude and Perplexity rely on, then show you exactly what to fix.</p>
     <ul class="how">
-      <li><b>1</b><span>Tell us your business, your area and what you do.</span></li>
-      <li><b>2</b><span>We ask AI the questions your customers ask, and check your website for the signals AI looks for.</span></li>
-      <li><b>3</b><span>You get a score out of 100, a grade and a short fix list.</span></li>
+      <li><b>1</b><span>Enter your website.</span></li>
+      <li><b>2</b><span>We run 15 checks on what AI crawlers actually read: access, structured data, answer-ready content and basics.</span></li>
+      <li><b>3</b><span>You get a score out of 100, a grade, a fix list, and a look at what AI says about your space.</span></li>
     </ul>
   </div>
 
   <form class="card" id="form" novalidate>
-    <h2>Grade my business</h2>
-    
-    <div class="f"><label for="biz">Business name</label><input id="biz" autocomplete="organization" placeholder="Joe's Pizza"></div>
-    <div class="grid2">
-      <div class="f"><label for="city">Town or neighborhood</label><input id="city" placeholder="Fordham, Bronx NY"></div>
-      <div class="f"><label for="cat">What you do</label><input id="cat" placeholder="pizza restaurant"></div>
-    </div>
-    <div class="f"><label for="site">Website</label><input id="site" inputmode="url" placeholder="joespizza.com"></div>
-
+    <h2>Grade my website</h2>
+    <div class="f"><label for="site">Your website</label><input id="site" inputmode="url" autocomplete="url" placeholder="yourbusiness.com"></div>
     <button class="go" id="go" type="submit">Get my AEO grade</button>
     <p class="err" id="err" role="alert"></p>
+    <p class="note" style="margin-top:4px">Free. Takes about 10 seconds. Same site, same score, every time.</p>
   </form>
 </div></header>
 
@@ -134,6 +128,19 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 .src{font-size:13px;color:var(--mute);margin-top:14px}
 .src a{display:block;overflow-wrap:anywhere}
 .note{font-size:13px;color:var(--mute);margin-top:12px}
+.read{margin-top:14px;font-size:14px;color:#dbe7f7}
+.read b{color:#fff}
+.linkbtn{background:none;border:0;color:var(--sky);text-decoration:underline;cursor:pointer;padding:0 4px;font-size:14px;min-height:32px}
+.edit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:8px;margin-top:10px;align-items:end}
+.edit input{background:var(--card);border:1px solid var(--line);border-radius:10px;color:#fff;padding:10px 12px;font-size:16px;min-height:44px;width:100%}
+.edit button{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:600;min-height:44px;cursor:pointer}
+.ck{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#dbe7f7;padding:6px 0;border-top:1px solid rgba(34,64,110,.5)}
+.ck i{font-style:normal;flex:none;width:20px;text-align:center;font-weight:700}
+.ck i.y{color:var(--good)}.ck i.n{color:var(--bad)}.ck i.h{color:#e3b341}
+.ck span{flex:1}.ck small{color:var(--mute);display:block;font-size:12px}
+.ck em{font-style:normal;color:var(--mute);white-space:nowrap}
+.grp{margin-bottom:18px}
+@media(max-width:640px){.edit{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.rtop{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.rtop p{margin:0 auto}}
 </style>
@@ -173,79 +180,65 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const EMAIL='lukechristophersullivan@gmail.com';
-const ASK={
- c1:'Claim your Google Business Profile and fill in everything: hours, photos, services and categories. AI assistants lean on it heavily for local answers.',
- c2:'Build up Google reviews. Ask happy customers in person or by text; AI favors businesses with lots of recent, positive reviews.',
- c3:'Get listed on Yelp, TripAdvisor and the directories for your industry. These are the lists AI reads when it recommends places.',
- c7:'Get mentioned on local "best of" lists, blogs and news. AI repeats what trusted outside sources say about you.',
- c8:'Make your name, address and phone number match exactly across your site, Google, Yelp and social profiles.'
-};
-const WEB={
- https:['Site loads securely (https)','Move your site to https. AI and Google trust secure sites more.'],
- title:['Clear page title','Give your homepage a clear title with what you do and where, like "Joe\'s Pizza | Pizza in the Bronx".'],
- description:['Meta description','Add a meta description: one plain sentence saying what you do, where, and for whom. AI often quotes it.'],
- schema:['Schema markup','Add LocalBusiness schema markup so AI can read your name, address, hours and services reliably.'],
- faq:['FAQ content','Add an FAQ page answering the exact questions customers ask (prices, hours, parking, what makes you different).'],
- location:['Says where you are','Say your town or neighborhood on your homepage. AI can\'t recommend you for a place you never mention.']
-};
-const EXTRA=['c1','c2','c3'];
-let last=null,unlocked=false;
+let last=null,unlocked=false,profile=null,aiState=null;
 try{unlocked=localStorage.getItem('aeo-unlocked')==='1'}catch(e){}
-
 const gradeOf=s=>s>=85?'A':s>=70?'B':s>=55?'C':s>=40?'D':'F';
-const verdict=s=>s>=85?'AI already likes you. Now protect the lead.':s>=70?'You show up, but competitors are close behind.':s>=55?'AI knows you exist, but rarely picks you first.':s>=40?'Most customers asking AI won\'t hear about you.':'AI is sending your customers somewhere else.';
-const posVal=p=>p==null?0:p<=1?1:p==2?.8:p==3?.6:.4;
+const verdict=s=>s>=85?'Your site is built for AI. Keep it that way.':s>=70?'Solid, with a few gaps AI will notice.':s>=55?'AI can read you, but you\'re leaving a lot on the table.':s>=40?'AI is struggling to understand your site.':'Your site is hard for AI to read, so it\'s easy to skip you.';
 function ring(score){
   const r=74,c=2*Math.PI*r,off=c*(1-score/100);
   return `<div class="ring"><svg width="170" height="170" viewBox="0 0 170 170"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient></defs><circle cx="85" cy="85" r="${r}" fill="none" stroke="#0a1630" stroke-width="14"/><circle cx="85" cy="85" r="${r}" fill="none" stroke="url(#rg)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${off}"/></svg><div class="num"><div><b>${score}</b><small>out of 100</small></div></div></div>`;
 }
 const bar=(label,val,max)=>`<div class="bar"><div class="l"><span>${esc(label)}</span><b>${Math.round(val)} / ${max}</b></div><div class="t"><i style="width:${Math.max(0,Math.min(100,val/max*100))}%"></i></div></div>`;
-function srcs(list){
-  const ok=(Array.isArray(list)?list:[]).filter(s=>/^https:\/\//.test(String(s?.url||''))).slice(0,6);
-  return ok.length?`<div class="src">Sources AI used: ${ok.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join('')}</div>`:'';
+const fmt=n=>Number.isInteger(n)?n:n.toFixed(1);
+
+function render(a){
+  const groups=[...new Set(a.checks.map(c=>c.group))];
+  const breakdown=groups.map(g=>{
+    const cs=a.checks.filter(c=>c.group===g),pts=cs.reduce((x,c)=>x+c.pts,0),max=cs.reduce((x,c)=>x+c.max,0);
+    return `<div class="grp">${bar(g,pts,max)}${cs.map(c=>`<div class="ck"><i class="${c.ok?'y':c.pts>0?'h':'n'}">${c.ok?'✓':c.pts>0?'½':'✗'}</i><span>${esc(c.label)}${c.detail?`<small>${esc(c.detail)}</small>`:''}</span><em>${fmt(c.pts)}/${c.max}</em></div>`).join('')}</div>`;
+  }).join('');
+  const fixes=a.checks.filter(c=>!c.ok).sort((x,y)=>(y.max-y.pts)-(x.max-x.pts)).map(c=>c.fix);
+  if(!fixes.length)fixes.push('Nothing major to fix. Keep content fresh, add new FAQs as customers ask them, and re-check after site changes.');
+  const g=gradeOf(a.score),host=a.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
+  $('rbox').innerHTML=`<div class="rtop">${ring(a.score)}<div><span class="grade">Grade ${g}</span><h2>${esc(host)}: ${esc(verdict(a.score))}</h2><p>Based on 15 checks of what AI crawlers can read on your site right now.</p><div class="read" id="readAs"></div></div></div>
+  <div class="cols"><div class="panel"><h3>Score breakdown</h3>${breakdown}</div><div class="panel" id="fixPanel"></div></div>
+  <div class="cols" style="grid-template-columns:minmax(0,1fr)"><div class="panel" id="aiPanel"></div></div>`;
+  last={host,score:a.score,g,fixes:fixes.slice(0,8)};
+  drawFixes();drawRead();drawAI();
+  $('mailBtn').href=`mailto:${EMAIL}?subject=${encodeURIComponent(`AEO Grader: ${host} scored ${a.score} (${g})`)}`;
 }
 
-function render(info,res){
-  const ai=res&&res.ai&&Array.isArray(res.ai.prompts)&&res.ai.prompts.length?res.ai:null;
-  const web=res&&res.web;
-  const fixes=[],rows=[];
-  // website (20)
-  let webPts=0,webNote='';
-  if(web&&web.ok){
-    const ks=Object.keys(WEB),passed=ks.filter(k=>web.checks[k]);
-    webPts=30*passed.length/ks.length;
-    ks.filter(k=>!web.checks[k]).forEach(k=>fixes.push(WEB[k][1]));
-    webNote=`<div class="who" style="margin:-6px 0 14px">${ks.map(k=>`${web.checks[k]?'✓':'✗'} ${esc(WEB[k][0])}`).join(' · ')}</div>`;
-  }else if(!info.site){
-    fixes.push('Get a simple website that says what you do and where. Without one, AI has very little to go on.');
-  }else{
-    webNote=`<div class="who" style="margin:-6px 0 14px">We couldn't load ${esc(info.site)}. Double-check the address.</div>`;
+function drawRead(){
+  const R=$('readAs');if(!R)return;
+  if(!profile||!profile.category){R.innerHTML='';return}
+  R.innerHTML=`We read you as: <b>${esc(profile.name)}</b>, ${esc(profile.category)}${profile.location?' in '+esc(profile.location):''}. <button class="linkbtn" id="editBtn" type="button">edit</button><div id="editBox"></div>`;
+  $('editBtn').addEventListener('click',()=>{
+    $('editBox').innerHTML=`<form class="edit" id="editForm"><input id="eName" aria-label="Business name" value="${esc(profile.name)}"><input id="eCat" aria-label="What you do" value="${esc(profile.category)}"><input id="eLoc" aria-label="Location (blank if online)" placeholder="Location (blank if online)" value="${esc(profile.location)}"><button type="submit">Update</button></form>`;
+    $('editForm').addEventListener('submit',e=>{e.preventDefault();profile={name:$('eName').value.trim(),category:$('eCat').value.trim(),location:$('eLoc').value.trim()};drawRead();runAI();});
+  });
+}
+
+function drawAI(){
+  const P=$('aiPanel');if(!P)return;
+  const head=`<h3>What AI says when customers ask</h3><p class="note" style="margin:-6px 0 14px">Not part of your grade. Google's Gemini answers customer questions without knowing who's being checked, then we look for you in its answers.</p>`;
+  if(!profile||!profile.category){P.innerHTML=head+`<p class="note">We couldn't tell what your business does from your homepage. That's worth fixing too: AI has the same problem.</p>`;return}
+  if(!aiState||aiState.loading){P.innerHTML=head+`<div class="loading" style="padding:14px;border:0"><div class="spin"></div><span>Asking AI about ${esc(profile.category)}${profile.location?' in '+esc(profile.location):''}…</span></div>`;return}
+  if(aiState.error){P.innerHTML=head+`<p class="note">${aiState.error==='rate_limited'?'Our AI check has hit its limit for now. Your grade above is complete; try this part again later.':'The AI check couldn\'t run just now. Your grade above is complete; try this part again in a minute.'}</p>`;return}
+  const ps=aiState.prompts;
+  P.innerHTML=head+`<p style="margin:0 0 12px;font-family:Sora;font-size:20px;color:${aiState.hits?'#fff':'var(--bad)'}">AI named you in ${aiState.hits} of ${ps.length} answers.</p>`+ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?'You\'re #'+esc(p.position):'Not mentioned'}</span><div class="who">AI named: ${esc(p.top.join(', ')||'no specific businesses')}</div></div>`).join('');
+}
+
+async function runAI(){
+  if(!profile||!profile.category){drawAI();return}
+  aiState={loading:true};drawAI();
+  let res=null;
+  for(let i=0;i<2;i++){
+    try{const r=await fetch('/.netlify/functions/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(profile)});if(r.ok)res=await r.json();}catch(e){}
+    if(res&&(res.prompts||res.error==='rate_limited'))break;
+    await new Promise(w=>setTimeout(w,2500));
   }
-  let score,bars,prompts='',comp=[];
-  if(ai){
-    const ps=ai.prompts,n=ps.length,hit=ps.filter(p=>p.mentioned);
-    const vis=50*hit.length/n;
-    const pos=hit.length?20*hit.reduce((a,p)=>a+posVal(p.position),0)/hit.length:0;
-    score=Math.round(vis+pos+webPts);
-    bars=bar('Mentioned in AI answers',vis,50)+bar('Ranking when mentioned',pos,20)+bar('Your website',webPts,30)+webNote;
-    if(hit.length<n)EXTRA.forEach(id=>fixes.push(ASK[id]));
-    const low=info.name.toLowerCase();
-    ps.forEach(p=>(p.top||[]).forEach(t=>{const s=String(t),l=s.toLowerCase();if(s&&!l.includes(low)&&!low.includes(l)&&!comp.includes(s))comp.push(s)}));
-    if(comp.length&&hit.length<n)fixes.unshift(`Close the gap with ${comp.slice(0,3).join(', ')}. AI keeps naming them for searches you should win; get on the same lists and review sites they show up on.`);
-    prompts=`<div class="panel"><h3>What AI said when customers asked</h3>${ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?(p.position?'You\'re #'+esc(p.position):'Mentioned'):'Not mentioned'}</span><div class="who">AI named: ${esc((p.top||[]).join(', ')||'no specific businesses')}</div></div>`).join('')}${ai.summary?`<p class="note">${esc(ai.summary)}</p>`:''}${srcs(ai.sources)}<p class="note">Google's Gemini answered these questions without knowing which business was being graded. We then checked whether you appeared. Other assistants may answer differently.</p></div>`;
-  }else{
-    score=null;EXTRA.forEach(id=>fixes.push(ASK[id]));
-    const busy=res&&res.ai&&res.ai.error==='rate_limited';
-    bars=bar('Your website',webPts,30)+webNote+`<p class="note">${busy?'Our AI check has hit its limit for now, so we can\'t grade how AI sees you yet. Try again in a few minutes.':'Our AI check couldn\'t run, so we can\'t grade how AI sees you yet. Try again in a few minutes.'}</p>`;
-  }
-  if(!fixes.length)fixes.push('Keep it up: refresh reviews monthly, keep hours and photos current, and track your AI visibility over time so you notice if it slips.');
-  const g=score==null?'?':gradeOf(score);
-  $('rbox').innerHTML=`<div class="rtop">${score==null?'':ring(score)}<div>${score==null?'':`<span class="grade">Grade ${g}</span>`}<h2>${esc(info.name)}: ${esc(score==null?'here\'s your website check. Your AI grade needs one more try.':verdict(score))}</h2><p>${esc(info.cat)} in ${esc(info.city)}. ${ai?'Based on '+ai.prompts.length+' customer-style questions asked to AI and a check of your website.':'Based on a check of your website.'}</p></div></div>
-  <div class="cols"><div class="panel"><h3>Score breakdown</h3>${bars}</div><div class="panel" id="fixPanel"></div></div>
-  ${prompts?`<div class="cols" style="grid-template-columns:minmax(0,1fr)">${prompts}</div>`:''}`;
-  last={info,score,g,fixes:fixes.slice(0,6)};
-  drawFixes();
-  $('mailBtn').href=`mailto:${EMAIL}?subject=${encodeURIComponent(score==null?`AEO Grader: ${info.name}`:`AEO Grader: ${info.name} scored ${score} (${g})`)}`;
+  aiState=res&&res.prompts?res:{error:(res&&res.error)||'failed'};
+  drawAI();
 }
 
 function drawFixes(){
@@ -254,13 +247,13 @@ function drawFixes(){
     P.innerHTML=`<h3>Your fix list</h3><ol class="fixes">${last.fixes.map(f=>`<li><span>${esc(f)}</span></li>`).join('')}</ol><a class="btn" style="margin-top:16px" href="#help">Get 2x AI to fix this</a>`;
     return;
   }
-  P.innerHTML=`<h3>Your fix list</h3><form class="gate" id="gate" novalidate><span class="found">${last.fixes.length} fixes found</span><p>Enter your email to unlock your personalized fix list.</p><input id="lemail" type="email" autocomplete="email" placeholder="you@business.com" aria-label="Email"><button class="btn" type="submit">Unlock my fix list</button><small id="gerr">No spam. 2x AI may follow up once about your results.</small></form>`;
+  P.innerHTML=`<h3>Your fix list</h3><form class="gate" id="gate" novalidate><span class="found">${last.fixes.length} fix${last.fixes.length===1?'':'es'} found</span><p>Enter your email to unlock your fix list, ranked by impact.</p><input id="lemail" type="email" autocomplete="email" placeholder="you@business.com" aria-label="Email"><button class="btn" type="submit">Unlock my fix list</button><small id="gerr">No spam. 2x AI may follow up once about your results.</small></form>`;
   $('gate').addEventListener('submit',async e=>{
     e.preventDefault();
     const em=$('lemail').value.trim();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){$('gerr').textContent='Enter a valid email.';return}
     const b=P.querySelector('button');b.disabled=true;b.textContent='Unlocking…';
-    const body=new URLSearchParams({'form-name':'aeo-leads',email:em,business:last.info.name,area:last.info.city,category:last.info.cat,website:last.info.site,score:last.score==null?'n/a':String(last.score),grade:last.g});
+    const body=new URLSearchParams({'form-name':'aeo-leads',email:em,business:profile?.name||last.host,area:profile?.location||'',category:profile?.category||'',website:last.host,score:String(last.score),grade:last.g});
     try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()})}catch(err){}
     unlocked=true;try{localStorage.setItem('aeo-unlocked','1')}catch(err){}
     drawFixes();
@@ -269,26 +262,26 @@ function drawFixes(){
 
 $('form').addEventListener('submit',async e=>{
   e.preventDefault();
-  const info={name:$('biz').value.trim(),city:$('city').value.trim(),cat:$('cat').value.trim(),site:$('site').value.trim()};
-  if(!info.name||!info.city||!info.cat){$('err').textContent='Add your business name, area and what you do.';return}
+  const site=$('site').value.trim();
+  if(!site||!/\.[a-z]{2,}/i.test(site)){$('err').textContent='Enter your website, like yourbusiness.com';return}
   $('err').textContent='';
   $('results').classList.add('show');
   $('go').disabled=true;$('go').textContent='Grading…';
-  $('rbox').innerHTML='<div class="loading"><div class="spin"></div><span>Asking AI the questions your customers ask about '+esc(info.cat)+' in '+esc(info.city)+', and checking your website… this takes about 20 seconds.</span></div>';
+  $('rbox').innerHTML='<div class="loading"><div class="spin"></div><span>Auditing '+esc(site)+' the way AI crawlers see it…</span></div>';
   $('results').scrollIntoView({behavior:'smooth',block:'start'});
   let res=null;
-  try{
-    for(let i=0;i<2;i++){
-      const r=await fetch('/.netlify/functions/grade',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(info)});
-      if(r.ok)res=await r.json();
-      const ok=res&&res.ai&&Array.isArray(res.ai.prompts);
-      if(ok||(res&&res.ai&&res.ai.error==='rate_limited'))break;
-      await new Promise(w=>setTimeout(w,2500));
-    }
-  }catch(err){}
+  try{const r=await fetch('/.netlify/functions/grade',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({site})});if(r.ok)res=await r.json();}catch(err){}
   $('go').disabled=false;$('go').textContent='Get my AEO grade';
-  render(info,res);
+  if(!res||!res.audit||!res.audit.ok){
+    const why=res&&res.audit&&res.audit.reason;
+    $('rbox').innerHTML=`<div class="loading">${why==='bad_url'?'That doesn\'t look like a website address. Try something like yourbusiness.com.':why&&/status_40[13]/.test(why)?'That site blocked our check. Many AI crawlers get blocked the same way, which is worth fixing. Email us and we\'ll audit it by hand.':'We couldn\'t load that site. Check the address and try again.'}</div>`;
+    return;
+  }
+  profile=res.profile&&res.profile.category?res.profile:null;
+  aiState=null;
+  render(res.audit);
   $('results').scrollIntoView({behavior:'smooth',block:'start'});
+  runAI();
 });
 
 $('copyBtn').addEventListener('click',async()=>{
