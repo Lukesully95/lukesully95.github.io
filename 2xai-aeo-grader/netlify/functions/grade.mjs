@@ -3,6 +3,8 @@
 // It also asks Gemini (free key in GEMINI_API_KEY) to read what the business is, for the separate AI check.
 const clip = (v, n) => String(v ?? '').trim().slice(0, n);
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json' } });
+const decode = t => String(t || '').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+  .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ');
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 2xAI-AEO-Grader';
 
 export default async (req) => {
@@ -68,11 +70,11 @@ async function auditSite(site) {
   const text = body.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
   const words = text ? text.split(' ').filter(w => /[a-z]/i.test(w)).length : 0;
   const metas = [...html.matchAll(/<meta\b[^>]*>/gi)].map(m => m[0]);
-  const metaVal = (re) => { const t = metas.find(m => re.test(m)); const c = t && t.match(/content\s*=\s*("([^"]*)"|'([^']*)')/i); return c ? (c[2] ?? c[3] ?? '').trim() : ''; };
-  const title = ((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').replace(/\s+/g, ' ').trim();
+  const metaVal = (re) => { const t = metas.find(m => re.test(m)); const c = t && t.match(/content\s*=\s*("([^"]*)"|'([^']*)')/i); return c ? decode(c[2] ?? c[3] ?? '').trim() : ''; };
+  const title = decode(((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '')).replace(/\s+/g, ' ').trim();
   const desc = metaVal(/name\s*=\s*["']?description["'\s>]/i);
   const ogTitle = metaVal(/property\s*=\s*["']?og:title/i), ogDesc = metaVal(/property\s*=\s*["']?og:description/i), ogSite = metaVal(/property\s*=\s*["']?og:site_name/i);
-  const heads = [...body.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ lvl: +m[1], text: m[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() })).filter(h => h.text);
+  const heads = [...body.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ lvl: +m[1], text: decode(m[2].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() })).filter(h => h.text);
   const h1 = heads.filter(h => h.lvl === 1), sub = heads.filter(h => h.lvl > 1);
   const qHeads = heads.filter(h => /\?\s*$/.test(h.text)).length + ((low.match(/<summary\b[^>]*>[^<]*\?/g) || []).length);
   const ld = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]).join(' ');
@@ -171,6 +173,6 @@ Description: ${page.desc}
 Main heading: ${page.h1.join(' / ')}
 Text: ${page.text.slice(0, 1800)}
 
-Return ONLY JSON: {"name":"business or brand name","category":"what they offer, 2 to 5 words, e.g. 'pizza restaurant' or 'CRM software'","location":"city and state/country if the page clearly says they serve a specific local area, otherwise empty string"}`, 0.1);
+Return ONLY JSON: {"name":"business or brand name","category":"the plain, generic type of business a customer would search for, 1 to 4 words, with no brand-specific adjectives or slogans, e.g. 'pizza restaurant', 'CRM software', 'family office', 'dentist'","location":"the city (and state or country) if the page clearly says they serve a specific local area, e.g. 'New York, NY'; otherwise an empty string. No neighborhoods or street names."}`, 0.1);
   return { name: clip(p.name || fallbackName, 60), category: clip(p.category, 60), location: clip(p.location, 60) };
 }
