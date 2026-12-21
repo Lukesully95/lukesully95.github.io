@@ -12,9 +12,15 @@ export default async (req) => {
   return json({ ai, web });
 };
 
-const MODELS = () => [process.env.GEMINI_MODEL, 'gemini-2.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash'].filter(Boolean);
+const MODELS = () => [process.env.GEMINI_MODEL, 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite', 'gemini-flash-latest', 'gemini-2.5-flash'].filter(Boolean);
+// Pull the key out even if extra text (quotes, spaces, a pasted code sample) came with it.
+function getKey() {
+  const raw = String(process.env.GEMINI_API_KEY || '');
+  const m = raw.match(/AQ\.[A-Za-z0-9_\-]+|AIza[0-9A-Za-z_\-]{35}/);
+  return m ? m[0] : raw.trim().replace(/^['"]|['"]$/g, '');
+}
 async function gemini(body) {
-  const key = process.env.GEMINI_API_KEY;
+  const key = getKey();
   if (!key) throw new Error('no_key');
   let last;
   for (const model of MODELS()) {
