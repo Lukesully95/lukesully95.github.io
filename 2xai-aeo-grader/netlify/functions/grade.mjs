@@ -12,19 +12,27 @@ export default async (req) => {
   return json({ ai, web });
 };
 
+const MODELS = () => [process.env.GEMINI_MODEL, 'gemini-2.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash'].filter(Boolean);
 async function gemini(body) {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('no_key');
-  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash-lite';
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
-    signal: AbortSignal.timeout(22000)
-  });
-  if (!r.ok) { let why=''; try { const e = await r.json(); why = (e.error?.details?.find(x => x.reason)?.reason || e.error?.status || '') + ''; } catch {} throw new Error(r.status === 429 ? 'rate_limited' : 'ai_error_' + r.status + (why ? '_' + why : '')); }
-  const d = await r.json();
-  const text = (d.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
-  const sources = (d.candidates?.[0]?.groundingMetadata?.groundingChunks || []).map(c => c.web).filter(Boolean).map(w => ({ title: w.title, url: w.uri }));
-  return { text, sources };
+  let last;
+  for (const model of MODELS()) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
+      signal: AbortSignal.timeout(22000)
+    });
+    if (r.ok) {
+      const d = await r.json();
+      const text = (d.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+      const sources = (d.candidates?.[0]?.groundingMetadata?.groundingChunks || []).map(c => c.web).filter(Boolean).map(w => ({ title: w.title, url: w.uri }));
+      return { text, sources };
+    }
+    let why = ''; try { const e = await r.json(); why = (e.error?.details?.find(x => x.reason)?.reason || e.error?.status || '') + ''; } catch {}
+    last = new Error(r.status === 429 ? 'rate_limited' : 'ai_error_' + r.status + (why ? '_' + why : ''));
+    if (r.status !== 404) throw last; // only try the next model if this one doesn't exist
+  }
+  throw last;
 }
 
 async function askAI({ name, city, cat, site }) {
