@@ -36,7 +36,7 @@ async function gemini(body) {
     }
     let why = ''; try { const e = await r.json(); why = (e.error?.details?.find(x => x.reason)?.reason || e.error?.status || '') + ''; } catch {}
     last = new Error(r.status === 429 ? 'rate_limited' : 'ai_error_' + r.status + (why ? '_' + why : ''));
-    if (r.status !== 404) throw last; // only try the next model if this one doesn't exist
+    if (![404, 500, 503].includes(r.status)) throw last; // model missing or overloaded: try the next one
   }
   throw last;
 }
