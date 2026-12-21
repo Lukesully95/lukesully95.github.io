@@ -48,6 +48,8 @@ function sameBiz(a, b) {
   const x = norm(a), y = norm(b);
   if (!x || !y) return false;
   if (x === y || x.includes(y) || y.includes(x)) return true;
+  const xc = x.replace(/ /g, ''), yc = y.replace(/ /g, '');
+  if (xc.length > 3 && yc.length > 3 && (xc.includes(yc) || yc.includes(xc))) return true;
   const xs = x.split(' '), ys = new Set(y.split(' '));
   const common = xs.filter(w => w.length > 2 && ys.has(w)).length;
   return common >= Math.max(2, Math.ceil(xs.length * 0.6));

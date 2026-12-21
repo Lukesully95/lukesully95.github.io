@@ -278,8 +278,13 @@ $('form').addEventListener('submit',async e=>{
   $('results').scrollIntoView({behavior:'smooth',block:'start'});
   let res=null;
   try{
-    const r=await fetch('/.netlify/functions/grade',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(info)});
-    if(r.ok)res=await r.json();
+    for(let i=0;i<2;i++){
+      const r=await fetch('/.netlify/functions/grade',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(info)});
+      if(r.ok)res=await r.json();
+      const ok=res&&res.ai&&Array.isArray(res.ai.prompts);
+      if(ok||(res&&res.ai&&res.ai.error==='rate_limited'))break;
+      await new Promise(w=>setTimeout(w,2500));
+    }
   }catch(err){}
   $('go').disabled=false;$('go').textContent='Get my AEO grade';
   render(info,res);
