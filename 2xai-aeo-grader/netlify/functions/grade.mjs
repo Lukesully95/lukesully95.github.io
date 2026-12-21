@@ -41,32 +41,45 @@ async function gemini(body) {
   throw last;
 }
 
-async function askAI({ name, city, cat, site }) {
-  const prompt = `You are auditing how AI assistants (ChatGPT, Gemini, Perplexity) answer local customers.
-Business: ${name}
+// Blind check: the AI never sees which business is being graded. We look for it in the answers ourselves.
+const norm = t => String(t || '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, ' ')
+  .replace(/\b(the|inc|llc|co|corp|company|group|ltd|restaurant|cafe)\b/g, ' ').replace(/\s+/g, ' ').trim();
+function sameBiz(a, b) {
+  const x = norm(a), y = norm(b);
+  if (!x || !y) return false;
+  if (x === y || x.includes(y) || y.includes(x)) return true;
+  const xs = x.split(' '), ys = new Set(y.split(' '));
+  const common = xs.filter(w => w.length > 2 && ys.has(w)).length;
+  return common >= Math.max(2, Math.ceil(xs.length * 0.6));
+}
+async function askAI({ name, city, cat }) {
+  const prompt = `You are a helpful AI assistant answering local customers.
 Category: ${cat}
 Area: ${city}
-Website: ${site || 'not given'}
 
-1. Write 5 realistic questions a customer in ${city} would ask an AI assistant when looking for a ${cat}. Do not name the business.
-2. Answer each the way a helpful AI assistant would from what you know, recommending specific real businesses in order (up to 5).
-3. For each, say whether "${name}" appears in that answer and at what position.
-Be honest: if this business would not normally come up, mentioned is false. Never invent businesses.
+1. Write 5 realistic, different questions a customer in ${city} would ask an AI assistant when looking for a ${cat}.
+2. Answer each the way you normally would, recommending up to 5 specific real businesses or providers in order, best first.
+Only name businesses you actually know exist. Never invent names.
 
-Return ONLY JSON, no other text:
-{"prompts":[{"q":"...","top":["..."],"mentioned":false,"position":null}],"sentiment":"positive|neutral|negative|unknown","summary":"two plain sentences on how AI sees this business and its competition"}`;
+Return ONLY JSON:
+{"prompts":[{"q":"...","top":["...","..."]}]}`;
   const parse = t => { const m = String(t).match(/\{[\s\S]*\}/); if (!m) throw new Error('parse'); const d = JSON.parse(m[0]); if (!Array.isArray(d.prompts) || !d.prompts.length) throw new Error('parse'); return d; };
-  // Free tier: no Google Search grounding, so ask once in JSON mode (one call per grade).
-  const out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.4 } });
+  const cfg = t => ({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: t } });
+  const out = await gemini(cfg(0.4));
   let data;
-  try { data = parse(out.text); } catch { const again = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } }); data = parse(again.text); }
-  const searched = false;
-  data.prompts = (Array.isArray(data.prompts) ? data.prompts : []).slice(0, 6).map(p => ({
-    q: clip(p.q, 200), top: (Array.isArray(p.top) ? p.top : []).slice(0, 5).map(t => clip(t, 80)),
-    mentioned: !!p.mentioned, position: Number.isFinite(+p.position) && p.mentioned ? +p.position : null
-  }));
-  data.sources = out.sources.slice(0, 6);
-  data.searched = searched && out.sources.length > 0;
+  try { data = parse(out.text); } catch { data = parse((await gemini(cfg(0.2))).text); }
+  data.prompts = data.prompts.slice(0, 6).map(p => {
+    const top = (Array.isArray(p.top) ? p.top : []).slice(0, 5).map(t => clip(t, 80));
+    const i = top.findIndex(t => sameBiz(t, name));
+    return { q: clip(p.q, 200), top, mentioned: i >= 0, position: i >= 0 ? i + 1 : null };
+  });
+  const hits = data.prompts.filter(p => p.mentioned).length;
+  data.sentiment = hits ? 'positive' : 'unknown';
+  data.summary = hits
+    ? `AI recommended ${name} in ${hits} of ${data.prompts.length} answers about ${cat} in ${city}.`
+    : `AI didn't recommend ${name} in any of ${data.prompts.length} answers about ${cat} in ${city}.`;
+  data.sources = [];
+  data.searched = false;
   return data;
 }
 

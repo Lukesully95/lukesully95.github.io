@@ -213,7 +213,7 @@ function render(info,res){
   let webPts=0,webNote='';
   if(web&&web.ok){
     const ks=Object.keys(WEB),passed=ks.filter(k=>web.checks[k]);
-    webPts=25*passed.length/ks.length;
+    webPts=30*passed.length/ks.length;
     ks.filter(k=>!web.checks[k]).forEach(k=>fixes.push(WEB[k][1]));
     webNote=`<div class="who" style="margin:-6px 0 14px">${ks.map(k=>`${web.checks[k]?'✓':'✗'} ${esc(WEB[k][0])}`).join(' · ')}</div>`;
   }else if(!info.site){
@@ -226,18 +226,17 @@ function render(info,res){
     const ps=ai.prompts,n=ps.length,hit=ps.filter(p=>p.mentioned);
     const vis=50*hit.length/n;
     const pos=hit.length?20*hit.reduce((a,p)=>a+posVal(p.position),0)/hit.length:0;
-    const sen={positive:5,neutral:3}[ai.sentiment]||0;
-    score=Math.round(vis+pos+sen+webPts);
-    bars=bar('Mentioned in AI answers',vis,50)+bar('Ranking when mentioned',pos,20)+bar('How AI describes you',sen,5)+bar('Your website',webPts,25)+webNote;
+    score=Math.round(vis+pos+webPts);
+    bars=bar('Mentioned in AI answers',vis,50)+bar('Ranking when mentioned',pos,20)+bar('Your website',webPts,30)+webNote;
     if(hit.length<n)EXTRA.forEach(id=>fixes.push(ASK[id]));
     const low=info.name.toLowerCase();
     ps.forEach(p=>(p.top||[]).forEach(t=>{const s=String(t),l=s.toLowerCase();if(s&&!l.includes(low)&&!low.includes(l)&&!comp.includes(s))comp.push(s)}));
     if(comp.length&&hit.length<n)fixes.unshift(`Close the gap with ${comp.slice(0,3).join(', ')}. AI keeps naming them for searches you should win; get on the same lists and review sites they show up on.`);
-    prompts=`<div class="panel"><h3>What AI said when customers asked</h3>${ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?(p.position?'You\'re #'+esc(p.position):'Mentioned'):'Not mentioned'}</span><div class="who">AI named: ${esc((p.top||[]).join(', ')||'no specific businesses')}</div></div>`).join('')}${ai.summary?`<p class="note">${esc(ai.summary)}</p>`:''}${srcs(ai.sources)}<p class="note">Answers from Google's Gemini at the time of your check. Other assistants may answer differently.</p></div>`;
+    prompts=`<div class="panel"><h3>What AI said when customers asked</h3>${ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?(p.position?'You\'re #'+esc(p.position):'Mentioned'):'Not mentioned'}</span><div class="who">AI named: ${esc((p.top||[]).join(', ')||'no specific businesses')}</div></div>`).join('')}${ai.summary?`<p class="note">${esc(ai.summary)}</p>`:''}${srcs(ai.sources)}<p class="note">Google's Gemini answered these questions without knowing which business was being graded. We then checked whether you appeared. Other assistants may answer differently.</p></div>`;
   }else{
     score=null;EXTRA.forEach(id=>fixes.push(ASK[id]));
     const busy=res&&res.ai&&res.ai.error==='rate_limited';
-    bars=bar('Your website',webPts,25)+webNote+`<p class="note">${busy?'Our AI check has hit its limit for now, so we can\'t grade how AI sees you yet. Try again in a few minutes.':'Our AI check couldn\'t run, so we can\'t grade how AI sees you yet. Try again in a few minutes.'}</p>`;
+    bars=bar('Your website',webPts,30)+webNote+`<p class="note">${busy?'Our AI check has hit its limit for now, so we can\'t grade how AI sees you yet. Try again in a few minutes.':'Our AI check couldn\'t run, so we can\'t grade how AI sees you yet. Try again in a few minutes.'}</p>`;
   }
   if(!fixes.length)fixes.push('Keep it up: refresh reviews monthly, keep hours and photos current, and track your AI visibility over time so you notice if it slips.');
   const g=score==null?'?':gradeOf(score);
