@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2x AI AEO Grader</title>
-<meta name="claude:search" content="A free AEO grader from 2x AI that asks AI about a local business and checks its website. Enter a business name, area, category and website, tick a few questions, and get a score out of 100 with a letter grade and a list of fixes. Dark navy and light blue design with the 2x stacked-chevron logo, like an AI search visibility audit or SEO grader.">
+<meta name="claude:search" content="A free AEO grader from 2x AI that asks AI about a local business and checks its website. Enter a business name, area, category and website, and get a score out of 100 with a letter grade and a list of fixes. Dark navy and light blue design with the 2x stacked-chevron logo, like an AI search visibility audit or SEO grader.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2305070d'/%3E%3Cpath d='M22 62 L50 36 L78 62' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M22 84 L50 58 L78 84' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round' opacity='.45'/%3E%3Cpath d='M22 40 L50 14 L78 40' fill='none' stroke='%237cc4ff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta name="description" content="Free AEO grader from 2x AI: see if ChatGPT and other AI assistants would recommend your business, get a score out of 100 and a fix list.">
 <meta property="og:title" content="2x AI AEO Grader: does ChatGPT recommend your business?">
@@ -88,14 +88,6 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
     </div>
     <div class="f"><label for="site">Website</label><input id="site" inputmode="url" placeholder="joespizza.com"></div>
 
-    <div class="sub">A few quick questions: tick what's true</div>
-    <div class="checks">
-      <label class="chk"><input type="checkbox" id="c1"><span>Our Google Business Profile is claimed and filled out (hours, photos, categories)</span></label>
-      <label class="chk"><input type="checkbox" id="c2"><span>We have 50+ Google reviews, mostly 4 stars or higher</span></label>
-      <label class="chk"><input type="checkbox" id="c3"><span>We're listed on Yelp, TripAdvisor or our industry's directories</span></label>
-      <label class="chk"><input type="checkbox" id="c7"><span>We've been in local press, blogs or "best of" lists this past year</span></label>
-      <label class="chk"><input type="checkbox" id="c8"><span>Our name, address and phone match everywhere online</span></label>
-    </div>
     <button class="go" id="go" type="submit">Get my AEO grade</button>
     <p class="err" id="err" role="alert"></p>
   </form>
@@ -196,7 +188,7 @@ const WEB={
  faq:['FAQ content','Add an FAQ page answering the exact questions customers ask (prices, hours, parking, what makes you different).'],
  location:['Says where you are','Say your town or neighborhood on your homepage. AI can\'t recommend you for a place you never mention.']
 };
-const IDS=Object.keys(ASK);
+const EXTRA=['c1','c2','c3'];
 let last=null,unlocked=false;
 try{unlocked=localStorage.getItem('aeo-unlocked')==='1'}catch(e){}
 
@@ -213,7 +205,7 @@ function srcs(list){
   return ok.length?`<div class="src">Sources AI used: ${ok.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join('')}</div>`:'';
 }
 
-function render(info,checked,res){
+function render(info,res){
   const ai=res&&res.ai&&Array.isArray(res.ai.prompts)&&res.ai.prompts.length?res.ai:null;
   const web=res&&res.web;
   const fixes=[],rows=[];
@@ -221,7 +213,7 @@ function render(info,checked,res){
   let webPts=0,webNote='';
   if(web&&web.ok){
     const ks=Object.keys(WEB),passed=ks.filter(k=>web.checks[k]);
-    webPts=20*passed.length/ks.length;
+    webPts=25*passed.length/ks.length;
     ks.filter(k=>!web.checks[k]).forEach(k=>fixes.push(WEB[k][1]));
     webNote=`<div class="who" style="margin:-6px 0 14px">${ks.map(k=>`${web.checks[k]?'✓':'✗'} ${esc(WEB[k][0])}`).join(' · ')}</div>`;
   }else if(!info.site){
@@ -229,29 +221,27 @@ function render(info,checked,res){
   }else{
     webNote=`<div class="who" style="margin:-6px 0 14px">We couldn't load ${esc(info.site)}. Double-check the address.</div>`;
   }
-  // checklist (20)
-  const askPts=20*checked.length/IDS.length;
-  IDS.filter(id=>!checked.includes(id)).forEach(id=>fixes.push(ASK[id]));
   let score,bars,prompts='',comp=[];
   if(ai){
     const ps=ai.prompts,n=ps.length,hit=ps.filter(p=>p.mentioned);
-    const vis=40*hit.length/n;
-    const pos=hit.length?15*hit.reduce((a,p)=>a+posVal(p.position),0)/hit.length:0;
+    const vis=50*hit.length/n;
+    const pos=hit.length?20*hit.reduce((a,p)=>a+posVal(p.position),0)/hit.length:0;
     const sen={positive:5,neutral:3}[ai.sentiment]||0;
-    score=Math.round(vis+pos+sen+webPts+askPts);
-    bars=bar('Mentioned in AI answers',vis,40)+bar('Ranking when mentioned',pos,15)+bar('How AI describes you',sen,5)+bar('Your website',webPts,20)+webNote+bar('Reviews and listings',askPts,20);
+    score=Math.round(vis+pos+sen+webPts);
+    bars=bar('Mentioned in AI answers',vis,50)+bar('Ranking when mentioned',pos,20)+bar('How AI describes you',sen,5)+bar('Your website',webPts,25)+webNote;
+    if(hit.length<n)EXTRA.forEach(id=>fixes.push(ASK[id]));
     const low=info.name.toLowerCase();
     ps.forEach(p=>(p.top||[]).forEach(t=>{const s=String(t),l=s.toLowerCase();if(s&&!l.includes(low)&&!low.includes(l)&&!comp.includes(s))comp.push(s)}));
     if(comp.length&&hit.length<n)fixes.unshift(`Close the gap with ${comp.slice(0,3).join(', ')}. AI keeps naming them for searches you should win; get on the same lists and review sites they show up on.`);
     prompts=`<div class="panel"><h3>What AI said when customers asked</h3>${ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?(p.position?'You\'re #'+esc(p.position):'Mentioned'):'Not mentioned'}</span><div class="who">AI named: ${esc((p.top||[]).join(', ')||'no specific businesses')}</div></div>`).join('')}${ai.summary?`<p class="note">${esc(ai.summary)}</p>`:''}${srcs(ai.sources)}<p class="note">Answers from Google's Gemini${ai.searched?', using Google Search':''}, at the time of your check.</p></div>`;
   }else{
-    score=Math.round((webPts+askPts)*100/40);
-    const why=res&&res.ai&&res.ai.error==='rate_limited'?'The live AI check is busy right now (too many checks today), so this score is from your website and answers only. Try again tomorrow for the full grade.':'The live AI check couldn\'t run, so this score is from your website and answers only.';
-    bars=bar('Your website',webPts,20)+webNote+bar('Reviews and listings',askPts,20)+`<p class="note">${esc(why)}</p>`;
+    score=Math.round(webPts*4);EXTRA.forEach(id=>fixes.push(ASK[id]));
+    const why=res&&res.ai&&res.ai.error==='rate_limited'?'The live AI check is busy right now (too many checks today), so this score is from your website only. Try again later for the full grade.':'The live AI check couldn\'t run, so this score is from your website only.';
+    bars=bar('Your website',webPts,25)+webNote+`<p class="note">${esc(why)}</p>`;
   }
   if(!fixes.length)fixes.push('Keep it up: refresh reviews monthly, keep hours and photos current, and track your AI visibility over time so you notice if it slips.');
   const g=gradeOf(score);
-  $('rbox').innerHTML=`<div class="rtop">${ring(score)}<div><span class="grade">Grade ${g}</span><h2>${esc(info.name)}: ${esc(verdict(score))}</h2><p>${esc(info.cat)} in ${esc(info.city)}. ${ai?'Based on '+ai.prompts.length+' customer-style questions asked to AI, a check of your website, and your answers.':'Based on a check of your website and your answers.'}</p></div></div>
+  $('rbox').innerHTML=`<div class="rtop">${ring(score)}<div><span class="grade">Grade ${g}</span><h2>${esc(info.name)}: ${esc(verdict(score))}</h2><p>${esc(info.cat)} in ${esc(info.city)}. ${ai?'Based on '+ai.prompts.length+' customer-style questions asked to AI and a check of your website.':'Based on a check of your website.'}</p></div></div>
   <div class="cols"><div class="panel"><h3>Score breakdown</h3>${bars}</div><div class="panel" id="fixPanel"></div></div>
   ${prompts?`<div class="cols" style="grid-template-columns:minmax(0,1fr)">${prompts}</div>`:''}`;
   last={info,score,g,fixes:fixes.slice(0,6)};
@@ -283,7 +273,6 @@ $('form').addEventListener('submit',async e=>{
   const info={name:$('biz').value.trim(),city:$('city').value.trim(),cat:$('cat').value.trim(),site:$('site').value.trim()};
   if(!info.name||!info.city||!info.cat){$('err').textContent='Add your business name, area and what you do.';return}
   $('err').textContent='';
-  const checked=IDS.filter(id=>$(id).checked);
   $('results').classList.add('show');
   $('go').disabled=true;$('go').textContent='Grading…';
   $('rbox').innerHTML='<div class="loading"><div class="spin"></div><span>Asking AI the questions your customers ask about '+esc(info.cat)+' in '+esc(info.city)+', and checking your website… this takes about 20 seconds.</span></div>';
@@ -294,7 +283,7 @@ $('form').addEventListener('submit',async e=>{
     if(r.ok)res=await r.json();
   }catch(err){}
   $('go').disabled=false;$('go').textContent='Get my AEO grade';
-  render(info,checked,res);
+  render(info,res);
   $('results').scrollIntoView({behavior:'smooth',block:'start'});
 });
 
