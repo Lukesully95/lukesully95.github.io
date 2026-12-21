@@ -89,7 +89,7 @@ async function checkSite({ site, city }) {
     checks: {
       https: r.url.startsWith('https://'),
       title: /<title>[^<]{5,}<\/title>/i.test(html),
-      description: [...html.matchAll(/<meta\b[^>]*>/gi)].some(t => /(name|property)\s*=\s*["']?(description|og:description)["'\s>]/i.test(t[0]) && /content\s*=\s*["'][^"']{30,}/i.test(t[0])),
+      description: [...html.matchAll(/<meta\b[^>]*>/gi)].some(t => /(name|property)\s*=\s*["']?(description|og:description)["'\s>]/i.test(t[0]) && /content\s*=\s*("[^"]{30,}"|'[^']{30,}')/i.test(t[0])),
       schema: /"@type"\s*:\s*"[^"]*(LocalBusiness|Restaurant|Organization|Store|Service|Dentist|Physician|Attorney|Hotel)/i.test(ld) || /itemtype=["'][^"']*schema\.org/i.test(html),
       faq: /faqpage/i.test(ld) || /href=["'][^"']*faq/i.test(low) || /frequently asked|\bfaqs?\b/.test(text),
       location: cityWord ? text.includes(cityWord) : true
