@@ -49,23 +49,18 @@ Area: ${city}
 Website: ${site || 'not given'}
 
 1. Write 5 realistic questions a customer in ${city} would ask an AI assistant when looking for a ${cat}. Do not name the business.
-2. Answer each the way a helpful AI assistant would, recommending specific real businesses in order (up to 5).
+2. Answer each the way a helpful AI assistant would from what you know, recommending specific real businesses in order (up to 5).
 3. For each, say whether "${name}" appears in that answer and at what position.
 Be honest: if this business would not normally come up, mentioned is false. Never invent businesses.
 
 Return ONLY JSON, no other text:
 {"prompts":[{"q":"...","top":["..."],"mentioned":false,"position":null}],"sentiment":"positive|neutral|negative|unknown","summary":"two plain sentences on how AI sees this business and its competition"}`;
   const parse = t => { const m = String(t).match(/\{[\s\S]*\}/); if (!m) throw new Error('parse'); const d = JSON.parse(m[0]); if (!Array.isArray(d.prompts) || !d.prompts.length) throw new Error('parse'); return d; };
-  let data, out, searched = true;
-  try {
-    out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }] });
-    data = parse(out.text);
-  } catch (e) {
-    if (e.message === 'no_key' || e.message === 'rate_limited' || /API_KEY/.test(e.message)) throw e;
-    searched = false;
-    out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } });
-    data = parse(out.text);
-  }
+  // Free tier: no Google Search grounding, so ask once in JSON mode (one call per grade).
+  const out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.4 } });
+  let data;
+  try { data = parse(out.text); } catch { const again = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.2 } }); data = parse(again.text); }
+  const searched = false;
   data.prompts = (Array.isArray(data.prompts) ? data.prompts : []).slice(0, 6).map(p => ({
     q: clip(p.q, 200), top: (Array.isArray(p.top) ? p.top : []).slice(0, 5).map(t => clip(t, 80)),
     mentioned: !!p.mentioned, position: Number.isFinite(+p.position) && p.mentioned ? +p.position : null
@@ -94,7 +89,7 @@ async function checkSite({ site, city }) {
     checks: {
       https: r.url.startsWith('https://'),
       title: /<title>[^<]{5,}<\/title>/i.test(html),
-      description: /<meta[^>]+name=["']description["'][^>]+content=["'][^"']{30,}/i.test(html) || /<meta[^>]+content=["'][^"']{30,}["'][^>]+name=["']description/i.test(html),
+      description: [...html.matchAll(/<meta\b[^>]*>/gi)].some(t => /(name|property)\s*=\s*["']?(description|og:description)["'\s>]/i.test(t[0]) && /content\s*=\s*["'][^"']{30,}/i.test(t[0])),
       schema: /"@type"\s*:\s*"[^"]*(LocalBusiness|Restaurant|Organization|Store|Service|Dentist|Physician|Attorney|Hotel)/i.test(ld) || /itemtype=["'][^"']*schema\.org/i.test(html),
       faq: /faqpage/i.test(ld) || /href=["'][^"']*faq/i.test(low) || /frequently asked|\bfaqs?\b/.test(text),
       location: cityWord ? text.includes(cityWord) : true

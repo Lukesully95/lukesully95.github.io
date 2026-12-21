@@ -233,20 +233,20 @@ function render(info,res){
     const low=info.name.toLowerCase();
     ps.forEach(p=>(p.top||[]).forEach(t=>{const s=String(t),l=s.toLowerCase();if(s&&!l.includes(low)&&!low.includes(l)&&!comp.includes(s))comp.push(s)}));
     if(comp.length&&hit.length<n)fixes.unshift(`Close the gap with ${comp.slice(0,3).join(', ')}. AI keeps naming them for searches you should win; get on the same lists and review sites they show up on.`);
-    prompts=`<div class="panel"><h3>What AI said when customers asked</h3>${ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?(p.position?'You\'re #'+esc(p.position):'Mentioned'):'Not mentioned'}</span><div class="who">AI named: ${esc((p.top||[]).join(', ')||'no specific businesses')}</div></div>`).join('')}${ai.summary?`<p class="note">${esc(ai.summary)}</p>`:''}${srcs(ai.sources)}<p class="note">Answers from Google's Gemini${ai.searched?', using Google Search':''}, at the time of your check.</p></div>`;
+    prompts=`<div class="panel"><h3>What AI said when customers asked</h3>${ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?(p.position?'You\'re #'+esc(p.position):'Mentioned'):'Not mentioned'}</span><div class="who">AI named: ${esc((p.top||[]).join(', ')||'no specific businesses')}</div></div>`).join('')}${ai.summary?`<p class="note">${esc(ai.summary)}</p>`:''}${srcs(ai.sources)}<p class="note">Answers from Google's Gemini at the time of your check. Other assistants may answer differently.</p></div>`;
   }else{
-    score=Math.round(webPts*4);EXTRA.forEach(id=>fixes.push(ASK[id]));
-    const why=res&&res.ai&&res.ai.error==='rate_limited'?'The live AI check is busy right now (too many checks today), so this score is from your website only. Try again later for the full grade.':'The live AI check couldn\'t run, so this score is from your website only.';
-    bars=bar('Your website',webPts,25)+webNote+`<p class="note">${esc(why)}</p>`;
+    score=null;EXTRA.forEach(id=>fixes.push(ASK[id]));
+    const busy=res&&res.ai&&res.ai.error==='rate_limited';
+    bars=bar('Your website',webPts,25)+webNote+`<p class="note">${busy?'Our AI check has hit its limit for now, so we can\'t grade how AI sees you yet. Try again in a few minutes.':'Our AI check couldn\'t run, so we can\'t grade how AI sees you yet. Try again in a few minutes.'}</p>`;
   }
   if(!fixes.length)fixes.push('Keep it up: refresh reviews monthly, keep hours and photos current, and track your AI visibility over time so you notice if it slips.');
-  const g=gradeOf(score);
-  $('rbox').innerHTML=`<div class="rtop">${ring(score)}<div><span class="grade">Grade ${g}</span><h2>${esc(info.name)}: ${esc(verdict(score))}</h2><p>${esc(info.cat)} in ${esc(info.city)}. ${ai?'Based on '+ai.prompts.length+' customer-style questions asked to AI and a check of your website.':'Based on a check of your website.'}</p></div></div>
+  const g=score==null?'?':gradeOf(score);
+  $('rbox').innerHTML=`<div class="rtop">${score==null?'':ring(score)}<div>${score==null?'':`<span class="grade">Grade ${g}</span>`}<h2>${esc(info.name)}: ${esc(score==null?'here\'s your website check. Your AI grade needs one more try.':verdict(score))}</h2><p>${esc(info.cat)} in ${esc(info.city)}. ${ai?'Based on '+ai.prompts.length+' customer-style questions asked to AI and a check of your website.':'Based on a check of your website.'}</p></div></div>
   <div class="cols"><div class="panel"><h3>Score breakdown</h3>${bars}</div><div class="panel" id="fixPanel"></div></div>
   ${prompts?`<div class="cols" style="grid-template-columns:minmax(0,1fr)">${prompts}</div>`:''}`;
   last={info,score,g,fixes:fixes.slice(0,6)};
   drawFixes();
-  $('mailBtn').href=`mailto:${EMAIL}?subject=${encodeURIComponent(`AEO Grader: ${info.name} scored ${score} (${g})`)}`;
+  $('mailBtn').href=`mailto:${EMAIL}?subject=${encodeURIComponent(score==null?`AEO Grader: ${info.name}`:`AEO Grader: ${info.name} scored ${score} (${g})`)}`;
 }
 
 function drawFixes(){
@@ -261,7 +261,7 @@ function drawFixes(){
     const em=$('lemail').value.trim();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){$('gerr').textContent='Enter a valid email.';return}
     const b=P.querySelector('button');b.disabled=true;b.textContent='Unlocking…';
-    const body=new URLSearchParams({'form-name':'aeo-leads',email:em,business:last.info.name,area:last.info.city,category:last.info.cat,website:last.info.site,score:String(last.score),grade:last.g});
+    const body=new URLSearchParams({'form-name':'aeo-leads',email:em,business:last.info.name,area:last.info.city,category:last.info.cat,website:last.info.site,score:last.score==null?'n/a':String(last.score),grade:last.g});
     try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()})}catch(err){}
     unlocked=true;try{localStorage.setItem('aeo-unlocked','1')}catch(err){}
     drawFixes();
