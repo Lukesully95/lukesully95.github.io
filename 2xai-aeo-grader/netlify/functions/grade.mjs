@@ -1,0 +1,89 @@
+// 2x AI AEO Grader: live check. Asks Gemini customer-style questions and checks the business's website.
+// Needs env var GEMINI_API_KEY (free key from aistudio.google.com). Optional GEMINI_MODEL.
+const clip = (v, n) => String(v ?? '').trim().slice(0, n);
+const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json' } });
+
+export default async (req) => {
+  if (req.method !== 'POST') return json({ error: 'method' }, 405);
+  let b; try { b = await req.json(); } catch { return json({ error: 'bad_request' }, 400); }
+  const info = { name: clip(b.name, 80), city: clip(b.city, 80), cat: clip(b.cat, 80), site: clip(b.site, 200) };
+  if (!info.name || !info.city || !info.cat) return json({ error: 'missing' }, 400);
+  const [ai, web] = await Promise.all([askAI(info).catch(e => ({ error: String(e.message || e) })), checkSite(info).catch(() => null)]);
+  return json({ ai, web });
+};
+
+async function gemini(body) {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error('no_key');
+  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash-lite';
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
+    signal: AbortSignal.timeout(22000)
+  });
+  if (!r.ok) throw new Error(r.status === 429 ? 'rate_limited' : 'ai_error_' + r.status);
+  const d = await r.json();
+  const text = (d.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+  const sources = (d.candidates?.[0]?.groundingMetadata?.groundingChunks || []).map(c => c.web).filter(Boolean).map(w => ({ title: w.title, url: w.uri }));
+  return { text, sources };
+}
+
+async function askAI({ name, city, cat, site }) {
+  const prompt = `You are auditing how AI assistants (ChatGPT, Gemini, Perplexity) answer local customers.
+Business: ${name}
+Category: ${cat}
+Area: ${city}
+Website: ${site || 'not given'}
+
+1. Write 5 realistic questions a customer in ${city} would ask an AI assistant when looking for a ${cat}. Do not name the business.
+2. Answer each the way a helpful AI assistant would, recommending specific real businesses in order (up to 5).
+3. For each, say whether "${name}" appears in that answer and at what position.
+Be honest: if this business would not normally come up, mentioned is false. Never invent businesses.
+
+Return ONLY JSON, no other text:
+{"prompts":[{"q":"...","top":["..."],"mentioned":false,"position":null}],"sentiment":"positive|neutral|negative|unknown","summary":"two plain sentences on how AI sees this business and its competition"}`;
+  let out, searched = true;
+  try {
+    out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }] });
+  } catch (e) {
+    if (e.message === 'no_key') throw e;
+    searched = false;
+    out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } });
+  }
+  const m = out.text.match(/\{[\s\S]*\}/);
+  if (!m) throw new Error('parse');
+  const data = JSON.parse(m[0]);
+  data.prompts = (Array.isArray(data.prompts) ? data.prompts : []).slice(0, 6).map(p => ({
+    q: clip(p.q, 200), top: (Array.isArray(p.top) ? p.top : []).slice(0, 5).map(t => clip(t, 80)),
+    mentioned: !!p.mentioned, position: Number.isFinite(+p.position) && p.mentioned ? +p.position : null
+  }));
+  data.sources = out.sources.slice(0, 6);
+  data.searched = searched && out.sources.length > 0;
+  return data;
+}
+
+async function checkSite({ site, city }) {
+  if (!site) return null;
+  let url = site.startsWith('http') ? site : 'https://' + site;
+  let u; try { u = new URL(url); } catch { return { ok: false, reason: 'bad_url' }; }
+  if (!/^https?:$/.test(u.protocol) || /^(localhost|127\.|10\.|192\.168\.|169\.254\.|0\.)/.test(u.hostname) || !u.hostname.includes('.')) return { ok: false, reason: 'bad_url' };
+  let r;
+  try { r = await fetch(u, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0 (2x AI AEO Grader)' }, signal: AbortSignal.timeout(9000) }); }
+  catch { return { ok: false, reason: 'unreachable' }; }
+  if (!r.ok) return { ok: false, reason: 'status_' + r.status };
+  const html = (await r.text()).slice(0, 1500000);
+  const low = html.toLowerCase();
+  const text = low.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ');
+  const ld = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(x => x[1]).join(' ');
+  const cityWord = (city || '').toLowerCase().split(/[,\s]+/).find(w => w.length > 3);
+  return {
+    ok: true,
+    checks: {
+      https: r.url.startsWith('https://'),
+      title: /<title>[^<]{5,}<\/title>/i.test(html),
+      description: /<meta[^>]+name=["']description["'][^>]+content=["'][^"']{30,}/i.test(html) || /<meta[^>]+content=["'][^"']{30,}["'][^>]+name=["']description/i.test(html),
+      schema: /"@type"\s*:\s*"[^"]*(LocalBusiness|Restaurant|Organization|Store|Service|Dentist|Physician|Attorney|Hotel)/i.test(ld) || /itemtype=["'][^"']*schema\.org/i.test(html),
+      faq: /faqpage/i.test(ld) || /href=["'][^"']*faq/i.test(low) || /frequently asked|\bfaqs?\b/.test(text),
+      location: cityWord ? text.includes(cityWord) : true
+    }
+  };
+}

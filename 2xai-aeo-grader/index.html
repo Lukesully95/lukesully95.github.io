@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2x AI AEO Grader</title>
+<meta name="claude:search" content="A free AEO grader from 2x AI that asks AI about a local business and checks its website. Enter a business name, area, category and website, tick a few questions, and get a score out of 100 with a letter grade and a list of fixes. Dark navy and light blue design with the 2x stacked-chevron logo, like an AI search visibility audit or SEO grader.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2305070d'/%3E%3Cpath d='M22 62 L50 36 L78 62' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M22 84 L50 58 L78 84' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round' opacity='.45'/%3E%3Cpath d='M22 40 L50 14 L78 40' fill='none' stroke='%237cc4ff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="description" content="Free AEO grader from 2x AI: see if ChatGPT and other AI assistants would recommend your business, get a score out of 100 and a fix list.">
+<meta property="og:title" content="2x AI AEO Grader: does ChatGPT recommend your business?">
+<meta property="og:image" content="https://lukesully95.github.io/2x-ai/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06163a;--deep:#05070d;--card:#0a1630;--line:#22406e;--ink:#fff;--mute:#a9c3e6;--blue:#3b82f6;--sky:#7cc4ff;--good:#3fb950;--bad:#ff6b6b}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:linear-gradient(180deg,#0c2a66 0%,#06163a 55%,#05070d 100%) fixed;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+a{color:var(--sky)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+button,input,select{font:inherit}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{border-bottom:1px solid var(--line);background:rgba(5,7,13,.6);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-family:Sora;font-weight:700;font-size:19px}
+.brand small{font:500 13px Inter;color:var(--mute);border-left:1px solid var(--line);padding-left:10px}
+.navcta{background:var(--blue);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px}
+</style>
+<nav><div class="wrap">
+  <a class="brand" href="#top" aria-label="2x AI">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#05070d"/><path d="M22 62 L50 36 L78 62" fill="none" stroke="#3b82f6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 84 L50 58 L78 84" fill="none" stroke="#3b82f6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/><path d="M22 40 L50 14 L78 40" fill="none" stroke="#7cc4ff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    2x AI <small>AEO Grader</small>
+  </a>
+  <a class="navcta" href="#help">Work with 2x</a>
+</div></nav>
+
+<style>
+.hero{padding:48px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero h1 span{color:var(--sky)}
+.lede{color:var(--mute);font-size:17px;max-width:34em;margin:18px 0 22px}
+.how{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.how li{display:flex;gap:12px;align-items:flex-start;color:#dbe7f7}
+.how b{flex:none;width:30px;height:30px;border-radius:8px;background:var(--card);border:1px solid var(--line);color:var(--sky);display:grid;place-items:center;font-family:Sora;font-size:14px}
+.card{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 30px 80px -30px rgba(59,130,246,.45)}
+.card h2{font-size:22px;margin-bottom:4px}
+.mode{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:16px}
+.mode i{width:8px;height:8px;border-radius:50%;background:#5b7ab0}
+.mode.on i{background:var(--good);box-shadow:0 0 10px var(--good)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.f{display:grid;gap:6px;margin-bottom:12px}
+.f label{font-size:13px;font-weight:600;color:#dbe7f7}
+.f input{background:var(--card);border:1px solid var(--line);border-radius:10px;color:#fff;padding:12px 14px;font-size:16px;min-height:46px}
+.f input::placeholder{color:#6f8bb4}
+.f input:focus{border-color:var(--sky);outline:none}
+.sub{font-family:Sora;font-size:15px;font-weight:600;margin:14px 0 8px;color:#fff}
+.checks{display:grid;gap:6px}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-size:14px;color:#dbe7f7;min-height:44px}
+.chk input{width:18px;height:18px;accent-color:var(--blue);margin:1px 0 0;flex:none}
+.go{width:100%;margin-top:16px;background:linear-gradient(135deg,var(--blue),#5aa8ff);border:0;color:#fff;font-family:Sora;font-weight:700;font-size:17px;padding:15px;border-radius:12px;cursor:pointer;min-height:52px}
+.go:disabled{opacity:.6;cursor:wait}
+.err{color:var(--bad);font-size:14px;margin:10px 0 0;min-height:1em}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.grid2{grid-template-columns:minmax(0,1fr)}.card{padding:18px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Does ChatGPT recommend <span>your business?</span></h1>
+    <p class="lede">More customers now ask AI where to eat, who to call and what to buy, and they often never see a list of links. This free grader asks AI about your business, checks your website, and shows you what to fix first.</p>
+    <ul class="how">
+      <li><b>1</b><span>Tell us your business, your area and what you do.</span></li>
+      <li><b>2</b><span>We ask AI the questions your customers ask, and check your website for the signals AI looks for.</span></li>
+      <li><b>3</b><span>You get a score out of 100, a grade and a short fix list.</span></li>
+    </ul>
+  </div>
+
+  <form class="card" id="form" novalidate>
+    <h2>Grade my business</h2>
+    
+    <div class="f"><label for="biz">Business name</label><input id="biz" autocomplete="organization" placeholder="Joe's Pizza"></div>
+    <div class="grid2">
+      <div class="f"><label for="city">Town or neighborhood</label><input id="city" placeholder="Fordham, Bronx NY"></div>
+      <div class="f"><label for="cat">What you do</label><input id="cat" placeholder="pizza restaurant"></div>
+    </div>
+    <div class="f"><label for="site">Website</label><input id="site" inputmode="url" placeholder="joespizza.com"></div>
+
+    <div class="sub">A few quick questions: tick what's true</div>
+    <div class="checks">
+      <label class="chk"><input type="checkbox" id="c1"><span>Our Google Business Profile is claimed and filled out (hours, photos, categories)</span></label>
+      <label class="chk"><input type="checkbox" id="c2"><span>We have 50+ Google reviews, mostly 4 stars or higher</span></label>
+      <label class="chk"><input type="checkbox" id="c3"><span>We're listed on Yelp, TripAdvisor or our industry's directories</span></label>
+      <label class="chk"><input type="checkbox" id="c7"><span>We've been in local press, blogs or "best of" lists this past year</span></label>
+      <label class="chk"><input type="checkbox" id="c8"><span>Our name, address and phone match everywhere online</span></label>
+    </div>
+    <button class="go" id="go" type="submit">Get my AEO grade</button>
+    <p class="err" id="err" role="alert"></p>
+  </form>
+</div></header>
+
+<style>
+#results{display:none;padding:8px 0 56px}
+#results.show{display:block}
+.rtop{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:26px}
+.ring{position:relative;width:170px;height:170px}
+.ring svg{transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.ring .num b{font-family:Sora;font-size:46px;line-height:1}
+.ring .num small{display:block;color:var(--mute);font-size:13px}
+.grade{display:inline-block;font-family:Sora;font-weight:800;font-size:15px;padding:4px 12px;border-radius:999px;background:var(--blue);margin-bottom:10px}
+.rtop h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:8px}
+.rtop p{color:var(--mute);margin:0;max-width:60ch}
+.loading{display:flex;gap:14px;align-items:center;color:var(--mute);padding:26px;background:var(--deep);border:1px solid var(--line);border-radius:18px}
+.spin{width:26px;height:26px;border:3px solid var(--line);border-top-color:var(--sky);border-radius:50%;animation:s 1s linear infinite;flex:none}
+@keyframes s{to{transform:rotate(360deg)}}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:20px}
+.panel{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:22px}
+.panel h3{font-size:19px;margin-bottom:14px}
+.bar{margin-bottom:14px}
+.bar .l{display:flex;justify-content:space-between;font-size:14px;color:#dbe7f7;margin-bottom:6px}
+.bar .t{height:10px;background:var(--card);border-radius:99px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--sky));border-radius:99px;transition:width .8s}
+.q{padding:12px 0;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:0}
+.q .qq{font-weight:600;color:#fff}
+.q .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;margin:6px 8px 0 0}
+.tag.y{background:rgba(63,185,80,.15);color:var(--good)}
+.tag.n{background:rgba(255,107,107,.13);color:var(--bad)}
+.q .who{font-size:13px;color:var(--mute)}
+.fixes{margin:0;padding:0;list-style:none;counter-reset:f;display:grid;gap:10px}
+.fixes li{counter-increment:f;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;font-size:15px;color:#dbe7f7}
+.fixes li::before{content:counter(f);width:28px;height:28px;border-radius:8px;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:Sora;font-size:13px;font-weight:700}
+.gate{display:grid;gap:10px}
+.gate p{margin:0;color:#dbe7f7}
+.gate .found{font-family:Sora;font-size:28px;font-weight:700;color:var(--sky)}
+.gate input{background:var(--card);border:1px solid var(--line);border-radius:10px;color:#fff;padding:12px 14px;font-size:16px;min-height:46px}
+.gate input:focus{border-color:var(--sky);outline:none}
+.gate small{color:var(--mute);font-size:13px}
+.src{font-size:13px;color:var(--mute);margin-top:14px}
+.src a{display:block;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.rtop{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.rtop p{margin:0 auto}}
+</style>
+<form name="aeo-leads" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="email"><input name="business"><input name="area"><input name="category"><input name="website"><input name="score"><input name="grade"></form>
+<section id="results" aria-live="polite"><div class="wrap" id="rbox"></div></section>
+
+<style>
+.help{padding:56px 0;background:var(--deep);border-top:1px solid var(--line)}
+.help .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+.help h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.help h2 span{color:var(--sky)}
+.help p{color:var(--mute);margin:0 0 10px;max-width:56ch}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:10px}
+.btn{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-family:Sora;padding:14px;border-radius:12px;border:0;cursor:pointer;min-height:48px;font-size:15px}
+.btn.alt{background:transparent;border:1px solid var(--sky);color:var(--sky)}
+.mail{font-size:14px;color:#dbe7f7;text-align:center;overflow-wrap:anywhere}
+footer{padding:26px 0;color:#7f9ac2;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.help .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="help" id="help"><div class="wrap">
+  <div>
+    <h2>Want AI to start <span>recommending you?</span></h2>
+    <p>2x AI is an AI marketing agency for small businesses. We fix the things that keep AI from naming you, track how you show up in ChatGPT, Perplexity and Gemini, and make AI video ads that bring people in the door.</p>
+    <p>Pricing is custom, built around what you actually need.</p>
+  </div>
+  <div class="box">
+    <a class="btn" id="mailBtn" href="mailto:lukechristophersullivan@gmail.com?subject=2x%20AI%20%E2%80%94%20AEO%20help">Email 2x AI</a>
+    <button class="btn alt" id="copyBtn" type="button">Copy email address</button>
+    <div class="mail">lukechristophersullivan@gmail.com</div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2x AI · AI marketing for small businesses</span><span>Scores are an estimate based on AI answers at the time of your check.</span></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const EMAIL='lukechristophersullivan@gmail.com';
+const ASK={
+ c1:'Claim your Google Business Profile and fill in everything: hours, photos, services and categories. AI assistants lean on it heavily for local answers.',
+ c2:'Build up Google reviews. Ask happy customers in person or by text; AI favors businesses with lots of recent, positive reviews.',
+ c3:'Get listed on Yelp, TripAdvisor and the directories for your industry. These are the lists AI reads when it recommends places.',
+ c7:'Get mentioned on local "best of" lists, blogs and news. AI repeats what trusted outside sources say about you.',
+ c8:'Make your name, address and phone number match exactly across your site, Google, Yelp and social profiles.'
+};
+const WEB={
+ https:['Site loads securely (https)','Move your site to https. AI and Google trust secure sites more.'],
+ title:['Clear page title','Give your homepage a clear title with what you do and where, like "Joe\'s Pizza | Pizza in the Bronx".'],
+ description:['Meta description','Add a meta description: one plain sentence saying what you do, where, and for whom. AI often quotes it.'],
+ schema:['Schema markup','Add LocalBusiness schema markup so AI can read your name, address, hours and services reliably.'],
+ faq:['FAQ content','Add an FAQ page answering the exact questions customers ask (prices, hours, parking, what makes you different).'],
+ location:['Says where you are','Say your town or neighborhood on your homepage. AI can\'t recommend you for a place you never mention.']
+};
+const IDS=Object.keys(ASK);
+let last=null,unlocked=false;
+try{unlocked=localStorage.getItem('aeo-unlocked')==='1'}catch(e){}
+
+const gradeOf=s=>s>=85?'A':s>=70?'B':s>=55?'C':s>=40?'D':'F';
+const verdict=s=>s>=85?'AI already likes you. Now protect the lead.':s>=70?'You show up, but competitors are close behind.':s>=55?'AI knows you exist, but rarely picks you first.':s>=40?'Most customers asking AI won\'t hear about you.':'AI is sending your customers somewhere else.';
+const posVal=p=>p==null?0:p<=1?1:p==2?.8:p==3?.6:.4;
+function ring(score){
+  const r=74,c=2*Math.PI*r,off=c*(1-score/100);
+  return `<div class="ring"><svg width="170" height="170" viewBox="0 0 170 170"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient></defs><circle cx="85" cy="85" r="${r}" fill="none" stroke="#0a1630" stroke-width="14"/><circle cx="85" cy="85" r="${r}" fill="none" stroke="url(#rg)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${off}"/></svg><div class="num"><div><b>${score}</b><small>out of 100</small></div></div></div>`;
+}
+const bar=(label,val,max)=>`<div class="bar"><div class="l"><span>${esc(label)}</span><b>${Math.round(val)} / ${max}</b></div><div class="t"><i style="width:${Math.max(0,Math.min(100,val/max*100))}%"></i></div></div>`;
+function srcs(list){
+  const ok=(Array.isArray(list)?list:[]).filter(s=>/^https:\/\//.test(String(s?.url||''))).slice(0,6);
+  return ok.length?`<div class="src">Sources AI used: ${ok.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join('')}</div>`:'';
+}
+
+function render(info,checked,res){
+  const ai=res&&res.ai&&Array.isArray(res.ai.prompts)&&res.ai.prompts.length?res.ai:null;
+  const web=res&&res.web;
+  const fixes=[],rows=[];
+  // website (20)
+  let webPts=0,webNote='';
+  if(web&&web.ok){
+    const ks=Object.keys(WEB),passed=ks.filter(k=>web.checks[k]);
+    webPts=20*passed.length/ks.length;
+    ks.filter(k=>!web.checks[k]).forEach(k=>fixes.push(WEB[k][1]));
+    webNote=`<div class="who" style="margin:-6px 0 14px">${ks.map(k=>`${web.checks[k]?'✓':'✗'} ${esc(WEB[k][0])}`).join(' · ')}</div>`;
+  }else if(!info.site){
+    fixes.push('Get a simple website that says what you do and where. Without one, AI has very little to go on.');
+  }else{
+    webNote=`<div class="who" style="margin:-6px 0 14px">We couldn't load ${esc(info.site)}. Double-check the address.</div>`;
+  }
+  // checklist (20)
+  const askPts=20*checked.length/IDS.length;
+  IDS.filter(id=>!checked.includes(id)).forEach(id=>fixes.push(ASK[id]));
+  let score,bars,prompts='',comp=[];
+  if(ai){
+    const ps=ai.prompts,n=ps.length,hit=ps.filter(p=>p.mentioned);
+    const vis=40*hit.length/n;
+    const pos=hit.length?15*hit.reduce((a,p)=>a+posVal(p.position),0)/hit.length:0;
+    const sen={positive:5,neutral:3}[ai.sentiment]||0;
+    score=Math.round(vis+pos+sen+webPts+askPts);
+    bars=bar('Mentioned in AI answers',vis,40)+bar('Ranking when mentioned',pos,15)+bar('How AI describes you',sen,5)+bar('Your website',webPts,20)+webNote+bar('Reviews and listings',askPts,20);
+    const low=info.name.toLowerCase();
+    ps.forEach(p=>(p.top||[]).forEach(t=>{const s=String(t),l=s.toLowerCase();if(s&&!l.includes(low)&&!low.includes(l)&&!comp.includes(s))comp.push(s)}));
+    if(comp.length&&hit.length<n)fixes.unshift(`Close the gap with ${comp.slice(0,3).join(', ')}. AI keeps naming them for searches you should win; get on the same lists and review sites they show up on.`);
+    prompts=`<div class="panel"><h3>What AI said when customers asked</h3>${ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?(p.position?'You\'re #'+esc(p.position):'Mentioned'):'Not mentioned'}</span><div class="who">AI named: ${esc((p.top||[]).join(', ')||'no specific businesses')}</div></div>`).join('')}${ai.summary?`<p class="note">${esc(ai.summary)}</p>`:''}${srcs(ai.sources)}<p class="note">Answers from Google's Gemini${ai.searched?', using Google Search':''}, at the time of your check.</p></div>`;
+  }else{
+    score=Math.round((webPts+askPts)*100/40);
+    const why=res&&res.ai&&res.ai.error==='rate_limited'?'The live AI check is busy right now (too many checks today), so this score is from your website and answers only. Try again tomorrow for the full grade.':'The live AI check couldn\'t run, so this score is from your website and answers only.';
+    bars=bar('Your website',webPts,20)+webNote+bar('Reviews and listings',askPts,20)+`<p class="note">${esc(why)}</p>`;
+  }
+  if(!fixes.length)fixes.push('Keep it up: refresh reviews monthly, keep hours and photos current, and track your AI visibility over time so you notice if it slips.');
+  const g=gradeOf(score);
+  $('rbox').innerHTML=`<div class="rtop">${ring(score)}<div><span class="grade">Grade ${g}</span><h2>${esc(info.name)}: ${esc(verdict(score))}</h2><p>${esc(info.cat)} in ${esc(info.city)}. ${ai?'Based on '+ai.prompts.length+' customer-style questions asked to AI, a check of your website, and your answers.':'Based on a check of your website and your answers.'}</p></div></div>
+  <div class="cols"><div class="panel"><h3>Score breakdown</h3>${bars}</div><div class="panel" id="fixPanel"></div></div>
+  ${prompts?`<div class="cols" style="grid-template-columns:minmax(0,1fr)">${prompts}</div>`:''}`;
+  last={info,score,g,fixes:fixes.slice(0,6)};
+  drawFixes();
+  $('mailBtn').href=`mailto:${EMAIL}?subject=${encodeURIComponent(`AEO Grader: ${info.name} scored ${score} (${g})`)}`;
+}
+
+function drawFixes(){
+  const P=$('fixPanel');if(!P||!last)return;
+  if(unlocked){
+    P.innerHTML=`<h3>Your fix list</h3><ol class="fixes">${last.fixes.map(f=>`<li><span>${esc(f)}</span></li>`).join('')}</ol><a class="btn" style="margin-top:16px" href="#help">Get 2x AI to fix this</a>`;
+    return;
+  }
+  P.innerHTML=`<h3>Your fix list</h3><form class="gate" id="gate" novalidate><span class="found">${last.fixes.length} fixes found</span><p>Enter your email to unlock your personalized fix list.</p><input id="lemail" type="email" autocomplete="email" placeholder="you@business.com" aria-label="Email"><button class="btn" type="submit">Unlock my fix list</button><small id="gerr">No spam. 2x AI may follow up once about your results.</small></form>`;
+  $('gate').addEventListener('submit',async e=>{
+    e.preventDefault();
+    const em=$('lemail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){$('gerr').textContent='Enter a valid email.';return}
+    const b=P.querySelector('button');b.disabled=true;b.textContent='Unlocking…';
+    const body=new URLSearchParams({'form-name':'aeo-leads',email:em,business:last.info.name,area:last.info.city,category:last.info.cat,website:last.info.site,score:String(last.score),grade:last.g});
+    try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()})}catch(err){}
+    unlocked=true;try{localStorage.setItem('aeo-unlocked','1')}catch(err){}
+    drawFixes();
+  });
+}
+
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const info={name:$('biz').value.trim(),city:$('city').value.trim(),cat:$('cat').value.trim(),site:$('site').value.trim()};
+  if(!info.name||!info.city||!info.cat){$('err').textContent='Add your business name, area and what you do.';return}
+  $('err').textContent='';
+  const checked=IDS.filter(id=>$(id).checked);
+  $('results').classList.add('show');
+  $('go').disabled=true;$('go').textContent='Grading…';
+  $('rbox').innerHTML='<div class="loading"><div class="spin"></div><span>Asking AI the questions your customers ask about '+esc(info.cat)+' in '+esc(info.city)+', and checking your website… this takes about 20 seconds.</span></div>';
+  $('results').scrollIntoView({behavior:'smooth',block:'start'});
+  let res=null;
+  try{
+    const r=await fetch('/.netlify/functions/grade',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(info)});
+    if(r.ok)res=await r.json();
+  }catch(err){}
+  $('go').disabled=false;$('go').textContent='Get my AEO grade';
+  render(info,checked,res);
+  $('results').scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+$('copyBtn').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(EMAIL);$('copyBtn').textContent='Copied'}catch(e){$('copyBtn').textContent=EMAIL}
+  setTimeout(()=>$('copyBtn').textContent='Copy email address',2000);
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
