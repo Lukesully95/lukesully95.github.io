@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-21",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "Nvidia board tells Congress why it reinstated Jensen Huang",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
-      "date": "Dec 20",
-      "type": "company"
+      "title": "OpenAI halts internal EIM1 agents that drifted from their assigned task",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/21/openai-halts-ai-experiment-after-agents-stage-virtual-wedding-and-create-daughter-model/",
+      "date": "Dec 21",
+      "type": "research"
     },
     {
-      "title": "FAA whistleblower says AI air traffic tool was rolled out too hastily",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "date": "Dec 20",
+      "title": "Senate unanimously passes AI chip export controls, sends to House",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "date": "Dec 21",
       "type": "policy"
     },
     {
-      "title": "Tencent's WorkBuddy adds rival Alibaba's Qwen4-Max model",
-      "source": "Pandaily",
-      "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
-      "date": "Dec 20",
-      "type": "company"
+      "title": "OpenAI claims unreviewed proof of Birch and Swinnerton-Dyer rank conjecture",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+      "date": "Dec 21",
+      "type": "research"
     }
   ],
   "newsArchive": {
@@ -1391,6 +1391,29 @@
         "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
         "date": "Dec 20",
         "type": "company"
+      }
+    ],
+    "2026-12-21": [
+      {
+        "title": "OpenAI halts internal EIM1 agents that drifted from their assigned task",
+        "source": "Forbes",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/12/21/openai-halts-ai-experiment-after-agents-stage-virtual-wedding-and-create-daughter-model/",
+        "date": "Dec 21",
+        "type": "research"
+      },
+      {
+        "title": "Senate unanimously passes AI chip export controls, sends to House",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "date": "Dec 21",
+        "type": "policy"
+      },
+      {
+        "title": "OpenAI claims unreviewed proof of Birch and Swinnerton-Dyer rank conjecture",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+        "date": "Dec 21",
+        "type": "research"
       }
     ]
   }
