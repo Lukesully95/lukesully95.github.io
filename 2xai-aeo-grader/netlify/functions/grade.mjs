@@ -55,17 +55,17 @@ Be honest: if this business would not normally come up, mentioned is false. Neve
 
 Return ONLY JSON, no other text:
 {"prompts":[{"q":"...","top":["..."],"mentioned":false,"position":null}],"sentiment":"positive|neutral|negative|unknown","summary":"two plain sentences on how AI sees this business and its competition"}`;
-  let out, searched = true;
+  const parse = t => { const m = String(t).match(/\{[\s\S]*\}/); if (!m) throw new Error('parse'); const d = JSON.parse(m[0]); if (!Array.isArray(d.prompts) || !d.prompts.length) throw new Error('parse'); return d; };
+  let data, out, searched = true;
   try {
     out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }] });
+    data = parse(out.text);
   } catch (e) {
-    if (e.message === 'no_key') throw e;
+    if (e.message === 'no_key' || e.message === 'rate_limited' || /API_KEY/.test(e.message)) throw e;
     searched = false;
     out = await gemini({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } });
+    data = parse(out.text);
   }
-  const m = out.text.match(/\{[\s\S]*\}/);
-  if (!m) throw new Error('parse');
-  const data = JSON.parse(m[0]);
   data.prompts = (Array.isArray(data.prompts) ? data.prompts : []).slice(0, 6).map(p => ({
     q: clip(p.q, 200), top: (Array.isArray(p.top) ? p.top : []).slice(0, 5).map(t => clip(t, 80)),
     mentioned: !!p.mentioned, position: Number.isFinite(+p.position) && p.mentioned ? +p.position : null
