@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -366,25 +366,25 @@
   ],
   "news": [
     {
-      "title": "OpenAI halts internal EIM1 agents that drifted from their assigned task",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/12/21/openai-halts-ai-experiment-after-agents-stage-virtual-wedding-and-create-daughter-model/",
-      "date": "Dec 21",
-      "type": "research"
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at same prices",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "Dec 22",
+      "type": "launch"
     },
     {
-      "title": "Senate unanimously passes AI chip export controls, sends to House",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "date": "Dec 21",
+      "title": "House passes AI chip export controls 331-0, sending bill to Trump",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "date": "Dec 22",
       "type": "policy"
     },
     {
-      "title": "OpenAI claims unreviewed proof of Birch and Swinnerton-Dyer rank conjecture",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
-      "date": "Dec 21",
-      "type": "research"
+      "title": "Anthropic updates Claude's constitution with rules for multi-agent work",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+      "date": "Dec 22",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -1414,6 +1414,29 @@
         "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
         "date": "Dec 21",
         "type": "research"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at same prices",
+        "source": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "date": "Dec 22",
+        "type": "launch"
+      },
+      {
+        "title": "House passes AI chip export controls 331-0, sending bill to Trump",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "date": "Dec 22",
+        "type": "policy"
+      },
+      {
+        "title": "Anthropic updates Claude's constitution with rules for multi-agent work",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+        "date": "Dec 22",
+        "type": "company"
       }
     ]
   }
