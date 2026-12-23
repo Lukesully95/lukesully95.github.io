@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T04:08:38+00:00",
+"updated": "2026-12-23T04:14:25+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-05-07",
@@ -11008,6 +11008,15 @@
 },
 {
 "date": "2027-01-04",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270104T145500Z"
+},
+{
+"date": "2027-01-04",
 "time": "10:00",
 "endTime": "11:00",
 "title": "Gym",
@@ -11053,6 +11062,15 @@
 },
 {
 "date": "2027-01-05",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270105T145500Z"
+},
+{
+"date": "2027-01-05",
 "time": "10:00",
 "endTime": "11:00",
 "title": "Gym",
@@ -11080,6 +11098,15 @@
 },
 {
 "date": "2027-01-06",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270106T145500Z"
+},
+{
+"date": "2027-01-06",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -11095,6 +11122,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270107T010000Z"
+},
+{
+"date": "2027-01-07",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270107T145500Z"
 },
 {
 "date": "2027-01-07",
@@ -11122,6 +11158,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270108T010000Z"
+},
+{
+"date": "2027-01-08",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270108T145500Z"
 },
 {
 "date": "2027-01-08",
@@ -11158,6 +11203,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270109T010000Z"
+},
+{
+"date": "2027-01-09",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270109T145500Z"
 },
 {
 "date": "2027-01-09",
@@ -11203,6 +11257,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270109T200000Z"
+},
+{
+"date": "2027-01-10",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270110T145500Z"
 },
 {
 "date": "2027-01-10",
@@ -11269,6 +11332,15 @@
 },
 {
 "date": "2027-01-11",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270111T145500Z"
+},
+{
+"date": "2027-01-11",
 "time": "10:00",
 "endTime": "11:00",
 "title": "Gym",
@@ -11314,6 +11386,15 @@
 },
 {
 "date": "2027-01-12",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270112T145500Z"
+},
+{
+"date": "2027-01-12",
 "time": "10:00",
 "endTime": "11:00",
 "title": "Gym",
@@ -11341,6 +11422,15 @@
 },
 {
 "date": "2027-01-13",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270113T145500Z"
+},
+{
+"date": "2027-01-13",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -11356,6 +11446,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270114T010000Z"
+},
+{
+"date": "2027-01-14",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270114T145500Z"
 },
 {
 "date": "2027-01-14",
@@ -11383,6 +11482,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270115T010000Z"
+},
+{
+"date": "2027-01-15",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270115T145500Z"
 },
 {
 "date": "2027-01-15",
@@ -11419,6 +11527,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270116T010000Z"
+},
+{
+"date": "2027-01-16",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270116T145500Z"
 },
 {
 "date": "2027-01-16",
@@ -11464,6 +11581,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270116T200000Z"
+},
+{
+"date": "2027-01-17",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270117T145500Z"
 },
 {
 "date": "2027-01-17",
@@ -11540,6 +11666,15 @@
 },
 {
 "date": "2027-01-18",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270118T145500Z"
+},
+{
+"date": "2027-01-18",
 "time": "10:00",
 "endTime": "11:00",
 "title": "Gym",
@@ -11582,6 +11717,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270119T010000Z"
+},
+{
+"date": "2027-01-19",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270119T145500Z"
 },
 {
 "date": "2027-01-19",
@@ -11641,6 +11785,15 @@
 },
 {
 "date": "2027-01-20",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270120T145500Z"
+},
+{
+"date": "2027-01-20",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -11656,6 +11809,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270121T010000Z"
+},
+{
+"date": "2027-01-21",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270121T145500Z"
 },
 {
 "date": "2027-01-21",
@@ -11703,6 +11865,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270122T020000Z"
+},
+{
+"date": "2027-01-22",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270122T145500Z"
 },
 {
 "date": "2027-01-22",
@@ -11762,6 +11933,15 @@
 },
 {
 "date": "2027-01-23",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270123T145500Z"
+},
+{
+"date": "2027-01-23",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -11804,6 +11984,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270123T200000Z"
+},
+{
+"date": "2027-01-24",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270124T145500Z"
 },
 {
 "date": "2027-01-24",
@@ -11870,6 +12059,15 @@
 },
 {
 "date": "2027-01-25",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270125T145500Z"
+},
+{
+"date": "2027-01-25",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -11925,6 +12123,15 @@
 },
 {
 "date": "2027-01-26",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270126T145500Z"
+},
+{
+"date": "2027-01-26",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -11972,6 +12179,15 @@
 },
 {
 "date": "2027-01-27",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270127T145500Z"
+},
+{
+"date": "2027-01-27",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -11987,6 +12203,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270128T010000Z"
+},
+{
+"date": "2027-01-28",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270128T145500Z"
 },
 {
 "date": "2027-01-28",
@@ -12034,6 +12259,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270129T020000Z"
+},
+{
+"date": "2027-01-29",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270129T145500Z"
 },
 {
 "date": "2027-01-29",
@@ -12093,6 +12327,15 @@
 },
 {
 "date": "2027-01-30",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270130T145500Z"
+},
+{
+"date": "2027-01-30",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12135,6 +12378,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270130T200000Z"
+},
+{
+"date": "2027-01-31",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270131T145500Z"
 },
 {
 "date": "2027-01-31",
@@ -12201,6 +12453,15 @@
 },
 {
 "date": "2027-02-01",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270201T145500Z"
+},
+{
+"date": "2027-02-01",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12256,6 +12517,15 @@
 },
 {
 "date": "2027-02-02",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270202T145500Z"
+},
+{
+"date": "2027-02-02",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12303,6 +12573,15 @@
 },
 {
 "date": "2027-02-03",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270203T145500Z"
+},
+{
+"date": "2027-02-03",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -12318,6 +12597,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270204T010000Z"
+},
+{
+"date": "2027-02-04",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270204T145500Z"
 },
 {
 "date": "2027-02-04",
@@ -12365,6 +12653,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270205T020000Z"
+},
+{
+"date": "2027-02-05",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270205T145500Z"
 },
 {
 "date": "2027-02-05",
@@ -12424,6 +12721,15 @@
 },
 {
 "date": "2027-02-06",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270206T145500Z"
+},
+{
+"date": "2027-02-06",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12466,6 +12772,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270206T200000Z"
+},
+{
+"date": "2027-02-07",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270207T145500Z"
 },
 {
 "date": "2027-02-07",
@@ -12532,6 +12847,15 @@
 },
 {
 "date": "2027-02-08",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270208T145500Z"
+},
+{
+"date": "2027-02-08",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12587,6 +12911,15 @@
 },
 {
 "date": "2027-02-09",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270209T145500Z"
+},
+{
+"date": "2027-02-09",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12634,6 +12967,15 @@
 },
 {
 "date": "2027-02-10",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270210T145500Z"
+},
+{
+"date": "2027-02-10",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -12649,6 +12991,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270211T010000Z"
+},
+{
+"date": "2027-02-11",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270211T145500Z"
 },
 {
 "date": "2027-02-11",
@@ -12696,6 +13047,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270212T020000Z"
+},
+{
+"date": "2027-02-12",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270212T145500Z"
 },
 {
 "date": "2027-02-12",
@@ -12755,6 +13115,15 @@
 },
 {
 "date": "2027-02-13",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270213T145500Z"
+},
+{
+"date": "2027-02-13",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12797,6 +13166,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270213T200000Z"
+},
+{
+"date": "2027-02-14",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270214T145500Z"
 },
 {
 "date": "2027-02-14",
@@ -12863,6 +13241,15 @@
 },
 {
 "date": "2027-02-15",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270215T145500Z"
+},
+{
+"date": "2027-02-15",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12908,6 +13295,15 @@
 },
 {
 "date": "2027-02-16",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270216T145500Z"
+},
+{
+"date": "2027-02-16",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -12945,6 +13341,15 @@
 },
 {
 "date": "2027-02-17",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270217T145500Z"
+},
+{
+"date": "2027-02-17",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -12960,6 +13365,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270218T010000Z"
+},
+{
+"date": "2027-02-18",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270218T145500Z"
 },
 {
 "date": "2027-02-18",
@@ -13007,6 +13421,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270219T020000Z"
+},
+{
+"date": "2027-02-19",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270219T145500Z"
 },
 {
 "date": "2027-02-19",
@@ -13066,6 +13489,15 @@
 },
 {
 "date": "2027-02-20",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270220T145500Z"
+},
+{
+"date": "2027-02-20",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13108,6 +13540,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270220T200000Z"
+},
+{
+"date": "2027-02-21",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270221T145500Z"
 },
 {
 "date": "2027-02-21",
@@ -13174,6 +13615,15 @@
 },
 {
 "date": "2027-02-22",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270222T145500Z"
+},
+{
+"date": "2027-02-22",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13229,6 +13679,15 @@
 },
 {
 "date": "2027-02-23",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270223T145500Z"
+},
+{
+"date": "2027-02-23",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13276,6 +13735,15 @@
 },
 {
 "date": "2027-02-24",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270224T145500Z"
+},
+{
+"date": "2027-02-24",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -13291,6 +13759,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270225T010000Z"
+},
+{
+"date": "2027-02-25",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270225T145500Z"
 },
 {
 "date": "2027-02-25",
@@ -13338,6 +13815,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270226T020000Z"
+},
+{
+"date": "2027-02-26",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270226T145500Z"
 },
 {
 "date": "2027-02-26",
@@ -13397,6 +13883,15 @@
 },
 {
 "date": "2027-02-27",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270227T145500Z"
+},
+{
+"date": "2027-02-27",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13439,6 +13934,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270227T200000Z"
+},
+{
+"date": "2027-02-28",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270228T145500Z"
 },
 {
 "date": "2027-02-28",
@@ -13505,6 +14009,15 @@
 },
 {
 "date": "2027-03-01",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270301T145500Z"
+},
+{
+"date": "2027-03-01",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13560,6 +14073,15 @@
 },
 {
 "date": "2027-03-02",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270302T145500Z"
+},
+{
+"date": "2027-03-02",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13607,6 +14129,15 @@
 },
 {
 "date": "2027-03-03",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270303T145500Z"
+},
+{
+"date": "2027-03-03",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -13622,6 +14153,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270304T010000Z"
+},
+{
+"date": "2027-03-04",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270304T145500Z"
 },
 {
 "date": "2027-03-04",
@@ -13669,6 +14209,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270305T020000Z"
+},
+{
+"date": "2027-03-05",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270305T145500Z"
 },
 {
 "date": "2027-03-05",
@@ -13728,6 +14277,15 @@
 },
 {
 "date": "2027-03-06",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270306T145500Z"
+},
+{
+"date": "2027-03-06",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13770,6 +14328,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270306T200000Z"
+},
+{
+"date": "2027-03-07",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270307T145500Z"
 },
 {
 "date": "2027-03-07",
@@ -13836,6 +14403,15 @@
 },
 {
 "date": "2027-03-08",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270308T145500Z"
+},
+{
+"date": "2027-03-08",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13891,6 +14467,15 @@
 },
 {
 "date": "2027-03-09",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270309T145500Z"
+},
+{
+"date": "2027-03-09",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -13938,6 +14523,15 @@
 },
 {
 "date": "2027-03-10",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270310T145500Z"
+},
+{
+"date": "2027-03-10",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -13953,6 +14547,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270311T010000Z"
+},
+{
+"date": "2027-03-11",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270311T145500Z"
 },
 {
 "date": "2027-03-11",
@@ -14000,6 +14603,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270312T020000Z"
+},
+{
+"date": "2027-03-12",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270312T145500Z"
 },
 {
 "date": "2027-03-12",
@@ -14059,6 +14671,15 @@
 },
 {
 "date": "2027-03-13",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270313T145500Z"
+},
+{
+"date": "2027-03-13",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -14101,6 +14722,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270313T200000Z"
+},
+{
+"date": "2027-03-14",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270314T135500Z"
 },
 {
 "date": "2027-03-14",
@@ -14167,6 +14797,15 @@
 },
 {
 "date": "2027-03-15",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270315T135500Z"
+},
+{
+"date": "2027-03-15",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -14222,6 +14861,15 @@
 },
 {
 "date": "2027-03-16",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270316T135500Z"
+},
+{
+"date": "2027-03-16",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -14266,6 +14914,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270317T000000Z"
+},
+{
+"date": "2027-03-17",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270317T135500Z"
 },
 {
 "date": "2027-03-17",
@@ -14872,6 +15529,15 @@
 },
 {
 "date": "2027-03-30",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270330T135500Z"
+},
+{
+"date": "2027-03-30",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -14919,6 +15585,15 @@
 },
 {
 "date": "2027-03-31",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270331T135500Z"
+},
+{
+"date": "2027-03-31",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -14934,6 +15609,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270401T000000Z"
+},
+{
+"date": "2027-04-01",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270401T135500Z"
 },
 {
 "date": "2027-04-01",
@@ -14981,6 +15665,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270402T010000Z"
+},
+{
+"date": "2027-04-02",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270402T135500Z"
 },
 {
 "date": "2027-04-02",
@@ -15040,6 +15733,15 @@
 },
 {
 "date": "2027-04-03",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270403T135500Z"
+},
+{
+"date": "2027-04-03",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15082,6 +15784,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270403T190000Z"
+},
+{
+"date": "2027-04-04",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270404T135500Z"
 },
 {
 "date": "2027-04-04",
@@ -15148,6 +15859,15 @@
 },
 {
 "date": "2027-04-05",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270405T135500Z"
+},
+{
+"date": "2027-04-05",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15203,6 +15923,15 @@
 },
 {
 "date": "2027-04-06",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270406T135500Z"
+},
+{
+"date": "2027-04-06",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15250,6 +15979,15 @@
 },
 {
 "date": "2027-04-07",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270407T135500Z"
+},
+{
+"date": "2027-04-07",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -15265,6 +16003,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270408T000000Z"
+},
+{
+"date": "2027-04-08",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270408T135500Z"
 },
 {
 "date": "2027-04-08",
@@ -15312,6 +16059,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270409T010000Z"
+},
+{
+"date": "2027-04-09",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270409T135500Z"
 },
 {
 "date": "2027-04-09",
@@ -15371,6 +16127,15 @@
 },
 {
 "date": "2027-04-10",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270410T135500Z"
+},
+{
+"date": "2027-04-10",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15413,6 +16178,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270410T190000Z"
+},
+{
+"date": "2027-04-11",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270411T135500Z"
 },
 {
 "date": "2027-04-11",
@@ -15479,6 +16253,15 @@
 },
 {
 "date": "2027-04-12",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270412T135500Z"
+},
+{
+"date": "2027-04-12",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15534,6 +16317,15 @@
 },
 {
 "date": "2027-04-13",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270413T135500Z"
+},
+{
+"date": "2027-04-13",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15581,6 +16373,15 @@
 },
 {
 "date": "2027-04-14",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270414T135500Z"
+},
+{
+"date": "2027-04-14",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -15596,6 +16397,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270415T000000Z"
+},
+{
+"date": "2027-04-15",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270415T135500Z"
 },
 {
 "date": "2027-04-15",
@@ -15643,6 +16453,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270416T010000Z"
+},
+{
+"date": "2027-04-16",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270416T135500Z"
 },
 {
 "date": "2027-04-16",
@@ -15702,6 +16521,15 @@
 },
 {
 "date": "2027-04-17",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270417T135500Z"
+},
+{
+"date": "2027-04-17",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15744,6 +16572,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270417T190000Z"
+},
+{
+"date": "2027-04-18",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270418T135500Z"
 },
 {
 "date": "2027-04-18",
@@ -15810,6 +16647,15 @@
 },
 {
 "date": "2027-04-19",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270419T135500Z"
+},
+{
+"date": "2027-04-19",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15865,6 +16711,15 @@
 },
 {
 "date": "2027-04-20",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270420T135500Z"
+},
+{
+"date": "2027-04-20",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -15912,6 +16767,15 @@
 },
 {
 "date": "2027-04-21",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270421T135500Z"
+},
+{
+"date": "2027-04-21",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -15927,6 +16791,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270422T000000Z"
+},
+{
+"date": "2027-04-22",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270422T135500Z"
 },
 {
 "date": "2027-04-22",
@@ -15974,6 +16847,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270423T010000Z"
+},
+{
+"date": "2027-04-23",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270423T135500Z"
 },
 {
 "date": "2027-04-23",
@@ -16033,6 +16915,15 @@
 },
 {
 "date": "2027-04-24",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270424T135500Z"
+},
+{
+"date": "2027-04-24",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -16075,6 +16966,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270424T190000Z"
+},
+{
+"date": "2027-04-25",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270425T135500Z"
 },
 {
 "date": "2027-04-25",
@@ -16141,6 +17041,15 @@
 },
 {
 "date": "2027-04-26",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270426T135500Z"
+},
+{
+"date": "2027-04-26",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -16196,6 +17105,15 @@
 },
 {
 "date": "2027-04-27",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270427T135500Z"
+},
+{
+"date": "2027-04-27",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -16243,6 +17161,15 @@
 },
 {
 "date": "2027-04-28",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270428T135500Z"
+},
+{
+"date": "2027-04-28",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -16258,6 +17185,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270429T000000Z"
+},
+{
+"date": "2027-04-29",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270429T135500Z"
 },
 {
 "date": "2027-04-29",
@@ -16305,6 +17241,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270430T010000Z"
+},
+{
+"date": "2027-04-30",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270430T135500Z"
 },
 {
 "date": "2027-04-30",
@@ -16364,6 +17309,15 @@
 },
 {
 "date": "2027-05-01",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270501T135500Z"
+},
+{
+"date": "2027-05-01",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -16406,6 +17360,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270501T190000Z"
+},
+{
+"date": "2027-05-02",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270502T135500Z"
 },
 {
 "date": "2027-05-02",
@@ -16472,6 +17435,15 @@
 },
 {
 "date": "2027-05-03",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270503T135500Z"
+},
+{
+"date": "2027-05-03",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -16527,6 +17499,15 @@
 },
 {
 "date": "2027-05-04",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270504T135500Z"
+},
+{
+"date": "2027-05-04",
 "time": "10:00",
 "endTime": "10:45",
 "title": "Gym",
@@ -16574,6 +17555,15 @@
 },
 {
 "date": "2027-05-05",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270505T135500Z"
+},
+{
+"date": "2027-05-05",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -16601,6 +17591,15 @@
 },
 {
 "date": "2027-05-06",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270506T135500Z"
+},
+{
+"date": "2027-05-06",
 "time": "10:00",
 "endTime": "11:00",
 "title": "Gym",
@@ -16625,6 +17624,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270507T000000Z"
+},
+{
+"date": "2027-05-07",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270507T135500Z"
 },
 {
 "date": "2027-05-07",
