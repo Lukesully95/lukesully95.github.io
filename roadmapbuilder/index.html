@@ -105,7 +105,7 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const whole=(s,n)=>{s=clip(s,2000);if(s.length<=n)return s;const c=s.slice(0,n),i=c.lastIndexOf('. ');return i>40?c.slice(0,i+1):c.replace(/\s\S*$/,'')+'...'};
 const clip=(s,n)=>String(s??'').trim().slice(0,n),arr=(a,n)=>Array.isArray(a)?a.slice(0,n):[],strs=(a,n,m)=>arr(a,n).map(x=>clip(x,m)).filter(Boolean);
 const ls={get:k=>{try{return JSON.parse(localStorage.getItem('2xr:'+k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem('2xr:'+k,JSON.stringify(v))}catch(e){}}};
-const API='https://2xai-aeo-grader.netlify.app/api/roadmap';
+const API=location.hostname.endsWith('.netlify.app')?'https://2xai-aeo-grader.netlify.app/api/roadmap':'/api/roadmap';
 const HINT={job:['Which job, and where?','Product marketer at a fast-growing startup in NYC'],school:['Which school or program?','NYU Stern, full-time MBA'],club:['Which club or group, and where?','The investment club at my college'],other:['What do you want to get into?','Techstars New York, a Fulbright, a club soccer team']};
 const BAND={long:['Long shot',10],reach:['Reach',30],possible:['Possible',52],strong:['Strong chance',76]},ORDER=Object.keys(BAND);
 const ST={have:['You have it','--good'],part:['Partly there','--part'],missing:['Missing','--miss']};
