@@ -173,7 +173,32 @@
       "asOf": "Aug 2026 (estimate)",
       "source": "Datarefs",
       "sourceUrl": "https://www.datarefs.com/insights/market-size/most-used-ai-chatbot/",
-      "history": [],
+      "history": [
+        {
+          "date": "2025-09",
+          "users": 39200000
+        },
+        {
+          "date": "2026-01",
+          "users": 68900000
+        },
+        {
+          "date": "2026-02",
+          "users": 94300000
+        },
+        {
+          "date": "2026-03",
+          "users": 131600000
+        },
+        {
+          "date": "2026-04",
+          "users": 172400000
+        },
+        {
+          "date": "2026-08",
+          "users": 271300000
+        }
+      ],
       "color2": "#c15f3c",
       "colors": [
         "#d97757",
@@ -293,7 +318,16 @@
       "asOf": "Mar 2026",
       "source": "SpaceX IPO filing",
       "sourceUrl": "https://rctrl.com/blog/grok-statistics-2026",
-      "history": [],
+      "history": [
+        {
+          "date": "2025-12",
+          "users": 35000000
+        },
+        {
+          "date": "2026-03",
+          "users": 117000000
+        }
+      ],
       "color2": "#4a4a4a",
       "colors": [
         "#0d0d0d",
@@ -361,13 +395,22 @@
       "maker": "Character.AI",
       "color": "#1f2937",
       "metric": "Monthly",
-      "users": 20000000,
+      "users": 12000000,
       "prevUsers": 20000000,
       "prevRank": 17,
-      "asOf": "2024 (latest reported)",
-      "source": "Sacra",
-      "sourceUrl": "https://sqmagazine.co.uk/character-ai-statistics.md",
-      "history": [],
+      "asOf": "Oct 2026",
+      "source": "Tech Insider (company figure, via NPR)",
+      "sourceUrl": "https://tech-insider.org/character-ai-bankruptcy-disney-20-million-2026/",
+      "history": [
+        {
+          "date": "2024-10",
+          "users": 20000000
+        },
+        {
+          "date": "2026-10",
+          "users": 12000000
+        }
+      ],
       "color2": "#6b7280",
       "colors": [
         "#1f2937",
@@ -419,6 +462,10 @@
       ],
       "history": [
         {
+          "date": "2026-05",
+          "users": 77810000
+        },
+        {
           "date": "2026-06",
           "users": 79360000
         }
@@ -443,6 +490,10 @@
         "#2dd4bf"
       ],
       "history": [
+        {
+          "date": "2026-05",
+          "users": 62270000
+        },
         {
           "date": "2026-06",
           "users": 59090000
@@ -469,6 +520,10 @@
       ],
       "history": [
         {
+          "date": "2026-05",
+          "users": 25900000
+        },
+        {
           "date": "2026-06",
           "users": 22690000
         }
@@ -493,6 +548,10 @@
         "#34d399"
       ],
       "history": [
+        {
+          "date": "2026-05",
+          "users": 19460000
+        },
         {
           "date": "2026-06",
           "users": 18750000
@@ -519,6 +578,10 @@
       ],
       "history": [
         {
+          "date": "2026-05",
+          "users": 14110000
+        },
+        {
           "date": "2026-06",
           "users": 14890000
         }
@@ -543,6 +606,10 @@
         "#86efac"
       ],
       "history": [
+        {
+          "date": "2026-05",
+          "users": 14660000
+        },
         {
           "date": "2026-06",
           "users": 14110000
@@ -569,6 +636,10 @@
       ],
       "history": [
         {
+          "date": "2026-05",
+          "users": 13270000
+        },
+        {
           "date": "2026-06",
           "users": 13990000
         }
@@ -593,6 +664,10 @@
         "#a5b4fc"
       ],
       "history": [
+        {
+          "date": "2026-05",
+          "users": 12720000
+        },
         {
           "date": "2026-06",
           "users": 11560000
@@ -644,6 +719,10 @@
       ],
       "history": [
         {
+          "date": "2026-05",
+          "users": 8610000
+        },
+        {
           "date": "2026-06",
           "users": 8110000
         }
@@ -668,6 +747,10 @@
         "#e879f9"
       ],
       "history": [
+        {
+          "date": "2026-05",
+          "users": 7780000
+        },
         {
           "date": "2026-06",
           "users": 7970000
@@ -2810,7 +2893,7 @@
       "id": "image",
       "tab": "Image",
       "title": "Top AI image apps",
-      "note": "Ranked by monthly users. Midjourney does not publish monthly users, so its estimated sign-ups are listed separately.",
+      "note": "Ranked by monthly users. Adobe only shares one number for all its free creative apps, Firefly included. Midjourney does not publish monthly users, so its estimated sign-ups are listed separately.",
       "groups": [
         {
           "label": "By monthly users",
@@ -2862,9 +2945,9 @@
               "maker": "AI photo editor",
               "users": 150000000,
               "metric": "Monthly",
-              "asOf": "2024 (latest reported)",
-              "source": "TechCrunch, via Wikipedia",
-              "sourceUrl": "https://en.wikipedia.org/wiki/Picsart",
+              "asOf": "Apr 2026 (company claim)",
+              "source": "ImgEzy",
+              "sourceUrl": "https://www.imgezy.com/posts/product-reviews/picsart-alternatives-2026",
               "color": "#c026d3",
               "colors": [
                 "#c026d3",
@@ -2873,8 +2956,33 @@
               "url": "https://picsart.com/",
               "history": [
                 {
-                  "date": "2024-12",
+                  "date": "2026-04",
                   "users": 150000000
+                }
+              ]
+            },
+            {
+              "name": "Adobe Firefly and Express",
+              "maker": "Adobe free creative apps",
+              "users": 140000000,
+              "metric": "Monthly",
+              "asOf": "Dec 2026 (over 140M)",
+              "source": "Futurum, from Adobe Q4 results",
+              "sourceUrl": "https://futurumgroup.com/insights/adobe-q4-fy-2026-ai-adoption-rises-as-monetization-challenges-persist/",
+              "color": "#dc2626",
+              "colors": [
+                "#dc2626",
+                "#f59e0b"
+              ],
+              "url": "https://firefly.adobe.com/",
+              "history": [
+                {
+                  "date": "2025-12",
+                  "users": 82000000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 140000000
                 }
               ]
             },
@@ -3060,6 +3168,451 @@
       "checkedAt": "2026-12-23"
     },
     {
+      "id": "music",
+      "tab": "Music",
+      "title": "Top AI music tools",
+      "note": "Few AI music tools share a number, so this list is short. Suno shares total sign-ups, and outside trackers estimate its monthly app users, so it is in both groups.",
+      "groups": [
+        {
+          "label": "By total sign-ups",
+          "items": [
+            {
+              "name": "Suno",
+              "maker": "AI song maker",
+              "users": 100000000,
+              "metric": "Total",
+              "asOf": "Feb 2026 (over 100M)",
+              "source": "Sacra",
+              "sourceUrl": "https://sacra.com/c/suno/",
+              "color": "#ea580c",
+              "colors": [
+                "#ea580c",
+                "#ec4899"
+              ],
+              "url": "https://suno.com/",
+              "history": [
+                {
+                  "date": "2026-02",
+                  "users": 100000000
+                }
+              ]
+            },
+            {
+              "name": "BandLab",
+              "maker": "Music studio with AI",
+              "users": 100000000,
+              "metric": "Total",
+              "asOf": "Mar 2024 (over 100M)",
+              "source": "Music Business Worldwide",
+              "sourceUrl": "https://musicbusinessworldwide.com/music-making-app-bandlab-surpasses-100-million-users",
+              "color": "#dc2626",
+              "colors": [
+                "#dc2626",
+                "#f87171"
+              ],
+              "url": "https://www.bandlab.com/",
+              "history": [
+                {
+                  "date": "2023-01",
+                  "users": 60000000
+                },
+                {
+                  "date": "2024-03",
+                  "users": 100000000
+                }
+              ]
+            },
+            {
+              "name": "Moises",
+              "maker": "AI for musicians",
+              "users": 70000000,
+              "metric": "Total",
+              "asOf": "Nov 2026 (over 70M)",
+              "source": "Ai Miracle",
+              "sourceUrl": "https://www.aimiracle.ai/ai-tool-review/moises-app-review",
+              "color": "#0e7490",
+              "colors": [
+                "#0e7490",
+                "#22d3ee"
+              ],
+              "url": "https://moises.ai/",
+              "history": [
+                {
+                  "date": "2023-04",
+                  "users": 30000000
+                },
+                {
+                  "date": "2026-11",
+                  "users": 70000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "By monthly app users",
+          "items": [
+            {
+              "name": "Suno",
+              "maker": "AI song maker",
+              "users": 18510000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#ea580c",
+              "colors": [
+                "#ea580c",
+                "#ec4899"
+              ],
+              "url": "https://suno.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 18800000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 18510000
+                }
+              ]
+            },
+            {
+              "name": "Donna AI",
+              "maker": "AI song maker",
+              "users": 12110000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#7c3aed",
+              "colors": [
+                "#7c3aed",
+                "#f0abfc"
+              ],
+              "url": "https://apps.apple.com/app/id6482289804",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 11090000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 12110000
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "voice",
+      "tab": "Voice",
+      "title": "Top AI voice tools",
+      "note": "Reading aloud, voice making and meeting notes. These companies share total users, not monthly users.",
+      "groups": [
+        {
+          "label": "By total users",
+          "items": [
+            {
+              "name": "Speechify",
+              "maker": "Reads text aloud",
+              "users": 55000000,
+              "metric": "Total",
+              "asOf": "2026 (over 55M)",
+              "source": "eesel",
+              "sourceUrl": "https://www.eesel.ai/blog/elevenlabs-alternatives",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#818cf8"
+              ],
+              "url": "https://speechify.com/",
+              "history": [
+                {
+                  "date": "2026-04",
+                  "users": 55000000
+                }
+              ]
+            },
+            {
+              "name": "Otter",
+              "maker": "AI meeting notes",
+              "users": 40000000,
+              "metric": "Total",
+              "asOf": "Oct 2026 (over 40M)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/ai-note-taker-top-revenue",
+              "color": "#0284c7",
+              "colors": [
+                "#0284c7",
+                "#38bdf8"
+              ],
+              "url": "https://otter.ai/",
+              "history": [
+                {
+                  "date": "2025-03",
+                  "users": 25000000
+                },
+                {
+                  "date": "2026-04",
+                  "users": 35000000
+                },
+                {
+                  "date": "2026-10",
+                  "users": 40000000
+                }
+              ]
+            },
+            {
+              "name": "ElevenLabs",
+              "maker": "AI voice maker",
+              "users": 33000000,
+              "metric": "Total",
+              "asOf": "Nov 2024 (latest found)",
+              "source": "36Kr",
+              "sourceUrl": "https://eu.36kr.com/en/p/3670418493924231",
+              "color": "#18181b",
+              "colors": [
+                "#18181b",
+                "#a1a1aa"
+              ],
+              "url": "https://elevenlabs.io/",
+              "history": [
+                {
+                  "date": "2023-06",
+                  "users": 1000000
+                },
+                {
+                  "date": "2024-11",
+                  "users": 33000000
+                }
+              ]
+            },
+            {
+              "name": "Fireflies",
+              "maker": "AI meeting notes",
+              "users": 20000000,
+              "metric": "Total",
+              "asOf": "2026 (over 20M)",
+              "source": "Neuronad",
+              "sourceUrl": "https://neuronad.com/fireflies-vs-otter/",
+              "color": "#7e22ce",
+              "colors": [
+                "#7e22ce",
+                "#e879f9"
+              ],
+              "url": "https://fireflies.ai/",
+              "history": [
+                {
+                  "date": "2026-04",
+                  "users": 20000000
+                }
+              ]
+            },
+            {
+              "name": "Murf",
+              "maker": "AI voiceovers",
+              "users": 10000000,
+              "metric": "Total",
+              "asOf": "Dec 2026 (over 10M)",
+              "source": "eesel",
+              "sourceUrl": "https://www.eesel.ai/blog/elevenlabs-alternatives",
+              "color": "#9333ea",
+              "colors": [
+                "#9333ea",
+                "#fb923c"
+              ],
+              "url": "https://murf.ai/",
+              "history": [
+                {
+                  "date": "2026-12",
+                  "users": 10000000
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "writing",
+      "tab": "Writing",
+      "title": "Top AI writing tools",
+      "note": "Some tools share active users and others only share total sign-ups, so they are ranked in two groups.",
+      "groups": [
+        {
+          "label": "By total sign-ups",
+          "items": [
+            {
+              "name": "Notion",
+              "maker": "Notes and docs with AI",
+              "users": 100000000,
+              "metric": "Total",
+              "asOf": "Dec 2026 (over 100M)",
+              "source": "Mean CEO",
+              "sourceUrl": "https://blog.mean.ceo/notion-usage-statistics/",
+              "color": "#27272a",
+              "colors": [
+                "#27272a",
+                "#a1a1aa"
+              ],
+              "url": "https://www.notion.com/",
+              "history": [
+                {
+                  "date": "2024-08",
+                  "users": 100000000
+                }
+              ]
+            },
+            {
+              "name": "QuillBot",
+              "maker": "Rewriting and grammar",
+              "users": 35000000,
+              "metric": "Total",
+              "asOf": "2026 (over 35M)",
+              "source": "EyeSift",
+              "sourceUrl": "https://www.eyesift.com/blog/grammarly-vs-quillbot/",
+              "color": "#15803d",
+              "colors": [
+                "#15803d",
+                "#4ade80"
+              ],
+              "url": "https://quillbot.com/",
+              "history": [
+                {
+                  "date": "2026-04",
+                  "users": 35000000
+                }
+              ]
+            },
+            {
+              "name": "Copy.ai",
+              "maker": "Sales and marketing copy",
+              "users": 17000000,
+              "metric": "Total",
+              "asOf": "Jul 2026 (company claim)",
+              "source": "CheckThat",
+              "sourceUrl": "https://checkthat.ai/answers/what-are-the-best-ai-writing-assistants",
+              "color": "#4338ca",
+              "colors": [
+                "#4338ca",
+                "#a78bfa"
+              ],
+              "url": "https://www.copy.ai/",
+              "history": [
+                {
+                  "date": "2026-07",
+                  "users": 17000000
+                }
+              ]
+            },
+            {
+              "name": "Wordtune",
+              "maker": "AI rewriting",
+              "users": 10000000,
+              "metric": "Total",
+              "asOf": "2023 (latest reported)",
+              "source": "AI Tool Reviews",
+              "sourceUrl": "https://aitoolreviews.co/stats/ai-writing-tools-statistics-2026/",
+              "color": "#6d28d9",
+              "colors": [
+                "#6d28d9",
+                "#f0abfc"
+              ],
+              "url": "https://www.wordtune.com/",
+              "history": [
+                {
+                  "date": "2023-12",
+                  "users": 10000000
+                }
+              ]
+            },
+            {
+              "name": "Rytr",
+              "maker": "Low-cost AI writer",
+              "users": 8000000,
+              "metric": "Total",
+              "asOf": "2026 (over 8M)",
+              "source": "Artificedia",
+              "sourceUrl": "https://artificedia.com/ai-tools/ai-writing-tools/",
+              "color": "#0f766e",
+              "colors": [
+                "#0f766e",
+                "#fbbf24"
+              ],
+              "url": "https://rytr.me/",
+              "history": [
+                {
+                  "date": "2026-12",
+                  "users": 8000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "By active users",
+          "items": [
+            {
+              "name": "Grammarly",
+              "maker": "Superhuman · writing help",
+              "users": 40000000,
+              "metric": "Daily",
+              "asOf": "2026 (over 40M)",
+              "source": "Master Blogging",
+              "sourceUrl": "https://masterblogging.com/grammarly-statistics/",
+              "color": "#047857",
+              "colors": [
+                "#047857",
+                "#34d399"
+              ],
+              "url": "https://www.grammarly.com/",
+              "history": [
+                {
+                  "date": "2024-12",
+                  "users": 30000000
+                },
+                {
+                  "date": "2026-03",
+                  "users": 40000000
+                }
+              ]
+            },
+            {
+              "name": "DeepL",
+              "maker": "Translation and writing",
+              "users": 9280000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#1e3a8a",
+              "colors": [
+                "#1e3a8a",
+                "#60a5fa"
+              ],
+              "url": "https://www.deepl.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 9500000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 9280000
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
       "id": "coding",
       "tab": "Coding",
       "title": "Top AI coding tools",
@@ -3083,6 +3636,10 @@
               ],
               "url": "https://chatgpt.com/codex/",
               "history": [
+                {
+                  "date": "2026-03",
+                  "users": 2000000
+                },
                 {
                   "date": "2026-06-02",
                   "users": 5000000
@@ -3119,8 +3676,8 @@
               ]
             },
             {
-              "name": "Cursor",
-              "maker": "Anysphere",
+              "name": "Grok Build",
+              "maker": "SpaceX · formerly Cursor",
               "users": 1000000,
               "metric": "Daily",
               "asOf": "Mar 2026 (over 1M)",
@@ -3131,7 +3688,7 @@
                 "#334155",
                 "#94a3b8"
               ],
-              "url": "https://cursor.com/",
+              "url": "https://grok.com/product/build",
               "history": [
                 {
                   "date": "2026-03",
@@ -3289,6 +3846,48 @@
           "label": "By customers",
           "items": [
             {
+              "name": "Mailchimp",
+              "maker": "Email marketing",
+              "users": 800000,
+              "metric": "Customers",
+              "asOf": "2021 (last official count of paying customers)",
+              "source": "Expanded Ramblings",
+              "sourceUrl": "https://expandedramblings.com/index.php/mailchimp-statistics/",
+              "color": "#ca8a04",
+              "colors": [
+                "#ca8a04",
+                "#fde047"
+              ],
+              "url": "https://mailchimp.com/",
+              "history": [
+                {
+                  "date": "2021-09",
+                  "users": 800000
+                }
+              ]
+            },
+            {
+              "name": "MailerLite",
+              "maker": "Email marketing",
+              "users": 645000,
+              "metric": "Customers",
+              "asOf": "Oct 2026 (over 645K)",
+              "source": "Jotform",
+              "sourceUrl": "https://www.jotform.com/blog/best-email-marketing-services/",
+              "color": "#16a34a",
+              "colors": [
+                "#16a34a",
+                "#86efac"
+              ],
+              "url": "https://www.mailerlite.com/",
+              "history": [
+                {
+                  "date": "2026-10",
+                  "users": 645000
+                }
+              ]
+            },
+            {
               "name": "Brevo",
               "maker": "Email and SMS",
               "users": 600000,
@@ -3306,6 +3905,48 @@
                 {
                   "date": "2026-10",
                   "users": 600000
+                }
+              ]
+            },
+            {
+              "name": "Constant Contact",
+              "maker": "Small business marketing",
+              "users": 460000,
+              "metric": "Customers",
+              "asOf": "2026 (company claim, over 460K)",
+              "source": "Constant Contact",
+              "sourceUrl": "https://www.constantcontact.com/",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#fbbf24"
+              ],
+              "url": "https://www.constantcontact.com/",
+              "history": [
+                {
+                  "date": "2026-12",
+                  "users": 460000
+                }
+              ]
+            },
+            {
+              "name": "GetResponse",
+              "maker": "Email and webinars",
+              "users": 350000,
+              "metric": "Customers",
+              "asOf": "Oct 2026",
+              "source": "EmailTooltester",
+              "sourceUrl": "https://www.emailtooltester.com/en/email-marketing-services/",
+              "color": "#0284c7",
+              "colors": [
+                "#0284c7",
+                "#67e8f9"
+              ],
+              "url": "https://www.getresponse.com/",
+              "history": [
+                {
+                  "date": "2026-10",
+                  "users": 350000
                 }
               ]
             },
@@ -3428,6 +4069,27 @@
                   "users": 116000
                 }
               ]
+            },
+            {
+              "name": "Jasper",
+              "maker": "AI marketing writer",
+              "users": 100000,
+              "metric": "Customers",
+              "asOf": "2026 (company claim, over 100K)",
+              "source": "Neura Market",
+              "sourceUrl": "https://www.neura.market/blog/jasper-vs-copy-ai-2026-the-automation-first-comparison",
+              "color": "#be185d",
+              "colors": [
+                "#be185d",
+                "#fb923c"
+              ],
+              "url": "https://www.jasper.ai/",
+              "history": [
+                {
+                  "date": "2026-10",
+                  "users": 100000
+                }
+              ]
             }
           ]
         }
@@ -3438,7 +4100,7 @@
       "id": "crm",
       "tab": "CRM",
       "title": "Top AI CRMs",
-      "note": "These are customer-management platforms with AI built in, ranked by customers. Zoho and monday.com only share one number for all of their products.",
+      "note": "These are customer-management platforms with AI built in, ranked by customers. Zoho, Salesforce and monday.com only share one number for all of their products.",
       "groups": [
         {
           "label": "By customers",
@@ -3460,6 +4122,27 @@
               "history": [
                 {
                   "date": "2026-02",
+                  "users": 1000000
+                }
+              ]
+            },
+            {
+              "name": "Salesforce",
+              "maker": "All Salesforce products",
+              "users": 1000000,
+              "metric": "Customers",
+              "asOf": "2026 (company claim, over 1M)",
+              "source": "Enway, from Salesforce",
+              "sourceUrl": "https://enway.com/journal/salesforce-consultants/salesforce-statistics-all-the-facts-you-need-to-know/",
+              "color": "#0284c7",
+              "colors": [
+                "#0284c7",
+                "#7dd3fc"
+              ],
+              "url": "https://www.salesforce.com/",
+              "history": [
+                {
+                  "date": "2026-12",
                   "users": 1000000
                 }
               ]
@@ -3527,23 +4210,23 @@
               ]
             },
             {
-              "name": "Salesforce",
-              "maker": "Agentforce AI",
-              "users": 150000,
+              "name": "HighLevel",
+              "maker": "CRM for agencies",
+              "users": 120000,
               "metric": "Customers",
-              "asOf": "2026 (over 150K)",
-              "source": "Taskade",
-              "sourceUrl": "https://www.taskade.com/blog/best-ai-crm-software",
-              "color": "#0284c7",
+              "asOf": "Mar 2026 (over 120K)",
+              "source": "Victory Sales Agency",
+              "sourceUrl": "https://victorysalesagency.com/blog/gohighlevel-statistics",
+              "color": "#0369a1",
               "colors": [
-                "#0284c7",
-                "#7dd3fc"
+                "#0369a1",
+                "#facc15"
               ],
-              "url": "https://www.salesforce.com/",
+              "url": "https://www.gohighlevel.com/",
               "history": [
                 {
-                  "date": "2026-01",
-                  "users": 150000
+                  "date": "2026-03",
+                  "users": 120000
                 }
               ]
             },
@@ -3569,6 +4252,48 @@
               ]
             },
             {
+              "name": "Attio",
+              "maker": "AI-native CRM",
+              "users": 30000,
+              "metric": "Customers",
+              "asOf": "Aug 2026 (over 30K)",
+              "source": "YesPress",
+              "sourceUrl": "https://yespress.io/attio",
+              "color": "#18181b",
+              "colors": [
+                "#18181b",
+                "#a1a1aa"
+              ],
+              "url": "https://attio.com/",
+              "history": [
+                {
+                  "date": "2026-08",
+                  "users": 30000
+                }
+              ]
+            },
+            {
+              "name": "Copper",
+              "maker": "CRM for Google Workspace",
+              "users": 30000,
+              "metric": "Customers",
+              "asOf": "2026 (over 30K)",
+              "source": "YesPress",
+              "sourceUrl": "https://yespress.io/copper-crm",
+              "color": "#be123c",
+              "colors": [
+                "#be123c",
+                "#fda4af"
+              ],
+              "url": "https://www.copper.com/",
+              "history": [
+                {
+                  "date": "2026-08",
+                  "users": 30000
+                }
+              ]
+            },
+            {
               "name": "Freshworks",
               "maker": "Freddy AI",
               "users": 25498,
@@ -3588,6 +4313,27 @@
                   "users": 25498
                 }
               ]
+            },
+            {
+              "name": "Insightly",
+              "maker": "CRM and projects",
+              "users": 25000,
+              "metric": "Customers",
+              "asOf": "2026 (estimate)",
+              "source": "Revnu",
+              "sourceUrl": "https://revnu.partners/blog/top-100-crms",
+              "color": "#c2410c",
+              "colors": [
+                "#c2410c",
+                "#fdba74"
+              ],
+              "url": "https://www.insightly.com/",
+              "history": [
+                {
+                  "date": "2026-08",
+                  "users": 25000
+                }
+              ]
             }
           ]
         }
@@ -3603,6 +4349,27 @@
         {
           "label": "By customers",
           "items": [
+            {
+              "name": "QuickBooks",
+              "maker": "Intuit online products",
+              "users": 8900000,
+              "metric": "Customers",
+              "asOf": "Jul 2026 (includes Mailchimp)",
+              "source": "Zinstall, from Intuit",
+              "sourceUrl": "https://zinstall.com/research/most-used-software-statistics",
+              "color": "#15803d",
+              "colors": [
+                "#15803d",
+                "#86efac"
+              ],
+              "url": "https://quickbooks.intuit.com/",
+              "history": [
+                {
+                  "date": "2026-07",
+                  "users": 8900000
+                }
+              ]
+            },
             {
               "name": "Xero",
               "maker": "Accounting",
@@ -3691,6 +4458,27 @@
               ]
             },
             {
+              "name": "Pleo",
+              "maker": "Company cards",
+              "users": 40000,
+              "metric": "Customers",
+              "asOf": "Dec 2026 (over 40K)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/b2b-payments-top-startups-fundraising",
+              "color": "#be185d",
+              "colors": [
+                "#be185d",
+                "#f9a8d4"
+              ],
+              "url": "https://www.pleo.io/",
+              "history": [
+                {
+                  "date": "2026-12",
+                  "users": 40000
+                }
+              ]
+            },
+            {
               "name": "Brex",
               "maker": "Cards and expenses",
               "users": 25000,
@@ -3756,6 +4544,52 @@
                   "users": 8000
                 }
               ]
+            },
+            {
+              "name": "Tipalti",
+              "maker": "Supplier payments",
+              "users": 6500,
+              "metric": "Customers",
+              "asOf": "Sep 2026 (over 6,500)",
+              "source": "IndustryLens",
+              "sourceUrl": "https://industry-lens.com/reports/mercury-books-payroll-launch-october-2026",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#7dd3fc"
+              ],
+              "url": "https://tipalti.com/",
+              "history": [
+                {
+                  "date": "2026-09",
+                  "users": 6500
+                }
+              ]
+            },
+            {
+              "name": "Payhawk",
+              "maker": "Cards and expenses",
+              "users": 6000,
+              "metric": "Customers",
+              "asOf": "Nov 2026 (over 6,000)",
+              "source": "Accountio",
+              "sourceUrl": "https://accountio.co.uk/vendors/compare/payhawk-vs-pleo/",
+              "color": "#7c3aed",
+              "colors": [
+                "#7c3aed",
+                "#c4b5fd"
+              ],
+              "url": "https://payhawk.com/",
+              "history": [
+                {
+                  "date": "2025-12",
+                  "users": 5000
+                },
+                {
+                  "date": "2026-11",
+                  "users": 6000
+                }
+              ]
             }
           ]
         }
@@ -3766,7 +4600,7 @@
       "id": "legal",
       "tab": "Legal",
       "title": "Top AI legal tools",
-      "note": "Some legal tools count people and others only count law firms, so they are ranked in two groups. CoCounsel also covers tax and accounting.",
+      "note": "Some legal tools count people and others only count companies, so they are ranked in two groups. CoCounsel also covers tax and accounting, and Docusign is used well beyond law.",
       "groups": [
         {
           "label": "By people using it",
@@ -3870,8 +4704,96 @@
           ]
         },
         {
-          "label": "By law firms and legal teams",
+          "label": "By firms and companies",
           "items": [
+            {
+              "name": "Docusign",
+              "maker": "E-signing and contracts",
+              "users": 1900000,
+              "metric": "Customers",
+              "asOf": "Jul 2026 (over 1.9M, all industries)",
+              "source": "Docusign 10-Q",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001261333/000126133326000099/docu-20260731.htm",
+              "color": "#4c1d95",
+              "colors": [
+                "#4c1d95",
+                "#fbbf24"
+              ],
+              "url": "https://www.docusign.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 1800000
+                },
+                {
+                  "date": "2026-07",
+                  "users": 1900000
+                }
+              ]
+            },
+            {
+              "name": "MyCase",
+              "maker": "Law firm software",
+              "users": 19000,
+              "metric": "Customers",
+              "asOf": "2026 (over 19,000)",
+              "source": "CINTELdb",
+              "sourceUrl": "https://legal.rrecktek.com/signals",
+              "color": "#0369a1",
+              "colors": [
+                "#0369a1",
+                "#7dd3fc"
+              ],
+              "url": "https://www.mycase.com/",
+              "history": [
+                {
+                  "date": "2026-11",
+                  "users": 19000
+                }
+              ]
+            },
+            {
+              "name": "Smokeball",
+              "maker": "Law firm software",
+              "users": 7000,
+              "metric": "Customers",
+              "asOf": "Nov 2026 (over 7,000)",
+              "source": "CINTELdb",
+              "sourceUrl": "https://legal.rrecktek.com/signals",
+              "color": "#b91c1c",
+              "colors": [
+                "#b91c1c",
+                "#fca5a5"
+              ],
+              "url": "https://www.smokeball.com/",
+              "history": [
+                {
+                  "date": "2026-11",
+                  "users": 7000
+                }
+              ]
+            },
+            {
+              "name": "Filevine",
+              "maker": "Case management",
+              "users": 6000,
+              "metric": "Customers",
+              "asOf": "May 2026 (nearly 6,000)",
+              "source": "AI Funding Tracker",
+              "sourceUrl": "https://aifundingtracker.com/top-legal-ai-startups/",
+              "color": "#15803d",
+              "colors": [
+                "#15803d",
+                "#bef264"
+              ],
+              "url": "https://www.filevine.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 6000
+                }
+              ]
+            },
             {
               "name": "Spellbook",
               "maker": "Contract drafting",
@@ -3936,6 +4858,239 @@
                 {
                   "date": "2026-12",
                   "users": 2000
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "education",
+      "tab": "Education",
+      "title": "Top AI learning apps",
+      "note": "Learning apps with AI built in. The numbers count everyone using the app, not just its AI features, so they are left out of the overall Top 25.",
+      "overall": false,
+      "groups": [
+        {
+          "label": "By monthly users",
+          "items": [
+            {
+              "name": "Duolingo",
+              "maker": "Language learning",
+              "users": 153100000,
+              "metric": "Monthly",
+              "asOf": "Sep 2026",
+              "source": "Duolingo Q3 2026, via Pomegra",
+              "sourceUrl": "https://pomegra.io/news/duolingo-q3-2026-shares-jump-11-on-user-beat",
+              "color": "#16a34a",
+              "colors": [
+                "#16a34a",
+                "#a3e635"
+              ],
+              "url": "https://www.duolingo.com/",
+              "history": [
+                {
+                  "date": "2025-09",
+                  "users": 135500000
+                },
+                {
+                  "date": "2026-09",
+                  "users": 153100000
+                }
+              ]
+            },
+            {
+              "name": "Quizlet",
+              "maker": "Flashcards and studying",
+              "users": 60000000,
+              "metric": "Monthly",
+              "asOf": "Apr 2026",
+              "source": "TIME",
+              "sourceUrl": "https://time.com/article/2026/04/29/time100-companies-education/",
+              "color": "#4338ca",
+              "colors": [
+                "#4338ca",
+                "#818cf8"
+              ],
+              "url": "https://quizlet.com/",
+              "history": [
+                {
+                  "date": "2026-04",
+                  "users": 60000000
+                }
+              ]
+            },
+            {
+              "name": "Talkpal",
+              "maker": "AI language tutor",
+              "users": 4820000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#0369a1",
+              "colors": [
+                "#0369a1",
+                "#67e8f9"
+              ],
+              "url": "https://talkpal.ai/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 4720000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 4820000
+                }
+              ]
+            },
+            {
+              "name": "Gauth",
+              "maker": "Homework helper",
+              "users": 4340000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#a78bfa"
+              ],
+              "url": "https://www.gauthmath.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 7110000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 4340000
+                }
+              ]
+            },
+            {
+              "name": "Question AI",
+              "maker": "Homework helper",
+              "users": 3650000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#c2410c",
+              "colors": [
+                "#c2410c",
+                "#fcd34d"
+              ],
+              "url": "https://www.questionai.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 4290000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 3650000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "By total users",
+          "items": [
+            {
+              "name": "ELSA Speak",
+              "maker": "English speaking coach",
+              "users": 90000000,
+              "metric": "Total",
+              "asOf": "2026 (over 90M learners)",
+              "source": "ELSA",
+              "sourceUrl": "https://elsaspeak.com/en",
+              "color": "#0284c7",
+              "colors": [
+                "#0284c7",
+                "#7dd3fc"
+              ],
+              "url": "https://elsaspeak.com/en",
+              "history": [
+                {
+                  "date": "2025-02",
+                  "users": 50000000
+                },
+                {
+                  "date": "2026-05",
+                  "users": 90000000
+                }
+              ]
+            },
+            {
+              "name": "Speak",
+              "maker": "AI language tutor",
+              "users": 15000000,
+              "metric": "Total",
+              "asOf": "Jun 2025 (over 15M)",
+              "source": "TechnoTrenz",
+              "sourceUrl": "https://technotrenz.com/stats/language-learning-apps-statistics",
+              "color": "#1e40af",
+              "colors": [
+                "#1e40af",
+                "#60a5fa"
+              ],
+              "url": "https://www.speak.com/",
+              "history": [
+                {
+                  "date": "2025-06",
+                  "users": 15000000
+                }
+              ]
+            },
+            {
+              "name": "MagicSchool",
+              "maker": "AI for teachers",
+              "users": 6000000,
+              "metric": "Total",
+              "asOf": "Oct 2025 (over 6M)",
+              "source": "TutorBase",
+              "sourceUrl": "https://tutorbase.com/statistics/edtech-ai",
+              "color": "#7e22ce",
+              "colors": [
+                "#7e22ce",
+                "#f0abfc"
+              ],
+              "url": "https://www.magicschool.ai/",
+              "history": [
+                {
+                  "date": "2025-10",
+                  "users": 6000000
+                }
+              ]
+            },
+            {
+              "name": "Khanmigo",
+              "maker": "Khan Academy · AI tutor",
+              "users": 2000000,
+              "metric": "Total",
+              "asOf": "2024-25 school year",
+              "source": "Appic Softwares",
+              "sourceUrl": "https://appicsoftwares.com/blog/top-5-elearning-mobile-apps/",
+              "color": "#0f766e",
+              "colors": [
+                "#0f766e",
+                "#5eead4"
+              ],
+              "url": "https://www.khanmigo.ai/",
+              "history": [
+                {
+                  "date": "2024-06",
+                  "users": 68000
+                },
+                {
+                  "date": "2025-06",
+                  "users": 2000000
                 }
               ]
             }
