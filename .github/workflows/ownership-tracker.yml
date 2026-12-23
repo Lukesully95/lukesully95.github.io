@@ -35,6 +35,9 @@ jobs:
       - name: Funds (only does work when the SEC posts a new quarter)
         continue-on-error: true
         run: python -u tools/ownership/funds.py company-ownership-share
+      - name: People (only does work when the SEC posts a new quarter)
+        continue-on-error: true
+        run: python -u tools/ownership/people.py company-ownership-share
       - name: Owners
         run: python -u tools/ownership/owners.py company-ownership-share filings-cache.json
       - name: Commit
