@@ -682,6 +682,14 @@
       .ai-grid { grid-template-columns: 1fr 1fr; }
       .acting-grid { grid-template-columns: 1fr; }
     }
+  
+    /* PROJECTS */
+    .proj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+    .proj-card { display: flex; flex-direction: column; }
+    .proj-link { margin-top: auto; padding-top: 1rem; color: var(--teal); font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+    .proj-link:hover, .proj-link:focus-visible { text-decoration: underline; }
+    @media (max-width: 900px) { .proj-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 480px) { nav .nav-logo { display: none; } nav .nav-links { width: 100%; justify-content: space-between; gap: 0; } nav .nav-links a { font-size: 0.66rem; letter-spacing: 0.02em; } }
   </style>
 </head>
 <body>
@@ -691,6 +699,7 @@
   <div class="nav-logo">LS</div>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#tech">Tech</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -797,6 +806,48 @@
     <div class="acting-card">
       <div class="acting-type">Certification</div>
       <div class="acting-title">Agent Engineering</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">Projects</div>
+  <h2 class="section-title">Things I've Built</h2>
+  <p class="section-sub">AI tools and sites I made and keep running.</p>
+  <div class="proj-grid">
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#127919;</div>
+      <div class="skill-name">AEO Grader</div>
+      <div class="skill-desc">A free tool anyone can use. Enter a website and it gives a score out of 100 for how ready it is to show up in AI answers, plus a list of fixes.</div>
+      <a class="proj-link" href="https://2xai-aeo-grader.netlify.app" target="_blank" rel="noopener">Try it &#8594;</a>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#128200;</div>
+      <div class="skill-name">AI Popularity Tracker</div>
+      <div class="skill-desc">A public site that ranks the most popular AI chatbots by users and adds the day's AI news every morning.</div>
+      <a class="proj-link" href="https://ai-popularity-tracker.netlify.app" target="_blank" rel="noopener">See it live &#8594;</a>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#128270;</div>
+      <div class="skill-name">AI Visibility Trackers</div>
+      <div class="skill-desc">Dashboards that show how often nine different brands come up when people ask ChatGPT, Gemini, Claude and other chatbots questions.</div>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#129302;</div>
+      <div class="skill-name">Christopher</div>
+      <div class="skill-desc">My own AI agent and digital twin. It keeps my calendar, briefings and projects up to date and answers the way I would.</div>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#128231;</div>
+      <div class="skill-name">Daily Briefings</div>
+      <div class="skill-desc">An automated email that lands every morning with my schedule, the markets, the weather and the news I care about.</div>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#127909;</div>
+      <div class="skill-name">AI Video Ads</div>
+      <div class="skill-desc">Video ads made with AI, including a promo spot for the Long Strange Trip podcast.</div>
+      <a class="proj-link" href="https://lukesully95.github.io/2x-ai/long-strange-trip-ad.mp4" target="_blank" rel="noopener">Watch the ad &#8594;</a>
     </div>
   </div>
 </section>
