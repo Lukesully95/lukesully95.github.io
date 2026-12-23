@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T04:21:39+00:00",
+"updated": "2026-12-23T04:29:29+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-05-07",
@@ -1035,15 +1035,6 @@
 },
 {
 "date": "2026-06-07",
-"time": "11:00",
-"endTime": "21:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "v75nodshl1dvh80m3bic193vv0"
-},
-{
-"date": "2026-06-07",
 "time": "12:00",
 "endTime": "13:00",
 "title": "Guitar",
@@ -1134,15 +1125,6 @@
 },
 {
 "date": "2026-06-08",
-"time": "19:00",
-"endTime": "21:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "bae102bio2peqm3jp3a1ukpq7k"
-},
-{
-"date": "2026-06-08",
 "time": "21:00",
 "endTime": "21:15",
 "title": "Clean Room",
@@ -1179,12 +1161,12 @@
 },
 {
 "date": "2026-06-09",
-"time": "19:00",
-"endTime": "21:00",
+"time": "20:00",
+"endTime": "22:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "e53bl0sg992990fhpv586d936s"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260610T000000Z"
 },
 {
 "date": "2026-06-10",
@@ -1203,15 +1185,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "bq2qgtrpldhpd5d4t2nof7nc34"
-},
-{
-"date": "2026-06-10",
-"time": "19:00",
-"endTime": "21:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "s5ou1ke81dea0tc34s6pent038"
 },
 {
 "date": "2026-06-10",
@@ -1269,12 +1242,12 @@
 },
 {
 "date": "2026-06-11",
-"time": "19:00",
-"endTime": "21:00",
+"time": "20:00",
+"endTime": "22:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "str3i8cu2l9jfc7k5egrn7s08s"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260612T000000Z"
 },
 {
 "date": "2026-06-12",
@@ -1305,12 +1278,12 @@
 },
 {
 "date": "2026-06-12",
-"time": "19:00",
-"endTime": "21:00",
+"time": "20:00",
+"endTime": "22:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "gofljts8tubol64vovaipn1p5g"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260613T000000Z"
 },
 {
 "date": "2026-06-13",
@@ -1332,12 +1305,12 @@
 },
 {
 "date": "2026-06-13",
-"time": "11:00",
-"endTime": "21:00",
+"time": "15:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "dll2g1vobqufq68csnt9puqtjk"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260613T190000Z"
 },
 {
 "date": "2026-06-13",
@@ -1368,6 +1341,15 @@
 },
 {
 "date": "2026-06-14",
+"time": "15:00",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "35217v1dmnkn3uif57p49j0v58_20260614T190000Z"
+},
+{
+"date": "2026-06-14",
 "time": "",
 "endTime": "",
 "title": "Flag Day",
@@ -1392,6 +1374,15 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "8hipslheghibibv9v8eoj64lb4_20260615T160000Z"
+},
+{
+"date": "2026-06-15",
+"time": "20:00",
+"endTime": "22:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260616T000000Z"
 },
 {
 "date": "2026-06-16",
@@ -1427,7 +1418,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1bkivtorg9tt5ct8kdq4e6kofg"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260617T000000Z"
 },
 {
 "date": "2026-06-17",
@@ -1463,7 +1454,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "bguba5t0btrqaa0pd05nh7pcc4"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260618T000000Z"
 },
 {
 "date": "2026-06-18",
@@ -1503,12 +1494,12 @@
 },
 {
 "date": "2026-06-18",
-"time": "20:00",
+"time": "21:00",
 "endTime": "22:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "p7q1g0i0jdolungn8jql8ugsdk"
+"gid": "jvbjs5rhdja14t03uq7mltab78_20260619T010000Z"
 },
 {
 "date": "2026-06-19",
@@ -1545,6 +1536,15 @@
 "category": "Travel",
 "src": "gcal",
 "gid": "k22j3didmsmbundvck51fnmta0"
+},
+{
+"date": "2026-06-19",
+"time": "21:00",
+"endTime": "22:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "jvbjs5rhdja14t03uq7mltab78_20260620T010000Z"
 },
 {
 "date": "2026-06-19",
@@ -1594,11 +1594,11 @@
 {
 "date": "2026-06-20",
 "time": "15:00",
-"endTime": "21:00",
+"endTime": "18:30",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "ntark7etd11b1bd47mosmcpt14"
+"gid": "ova7rgp3qo7tdl9b41fhri3sio"
 },
 {
 "date": "2026-06-20",
@@ -1675,11 +1675,11 @@
 {
 "date": "2026-06-21",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260621T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260621T190000Z"
 },
 {
 "date": "2026-06-21",
@@ -1751,7 +1751,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260623T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260623T000000Z"
 },
 {
 "date": "2026-06-23",
@@ -1796,7 +1796,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260624T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260624T000000Z"
 },
 {
 "date": "2026-06-24",
@@ -1855,20 +1855,20 @@
 {
 "date": "2026-06-24",
 "time": "20:00",
-"endTime": "22:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260625T000000Z"
-},
-{
-"date": "2026-06-24",
-"time": "20:00",
 "endTime": "20:30",
 "title": "Travel from Krav Maga",
 "category": "Health",
 "src": "gcal",
 "gid": "dc7ra2eqvvkhijdfpt3v1k2o5s"
+},
+{
+"date": "2026-06-24",
+"time": "21:00",
+"endTime": "22:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "jvbjs5rhdja14t03uq7mltab78_20260625T010000Z"
 },
 {
 "date": "2026-06-25",
@@ -1913,7 +1913,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260626T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260626T000000Z"
 },
 {
 "date": "2026-06-26",
@@ -1958,7 +1958,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260627T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260627T000000Z"
 },
 {
 "date": "2026-06-26",
@@ -2017,11 +2017,11 @@
 {
 "date": "2026-06-27",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260627T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260627T190000Z"
 },
 {
 "date": "2026-06-28",
@@ -2089,11 +2089,11 @@
 {
 "date": "2026-06-28",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260628T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260628T190000Z"
 },
 {
 "date": "2026-06-29",
@@ -2156,7 +2156,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260630T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260630T000000Z"
 },
 {
 "date": "2026-06-30",
@@ -2192,7 +2192,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260701T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260701T000000Z"
 },
 {
 "date": "2026-07-01",
@@ -2219,7 +2219,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260702T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260702T000000Z"
 },
 {
 "date": "2026-07-02",
@@ -2255,7 +2255,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260703T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260703T000000Z"
 },
 {
 "date": "2026-07-03",
@@ -2283,15 +2283,6 @@
 "category": "Work",
 "src": "gcal",
 "gid": "ds4v1k861vs3htfbc65u0iv3vg_20260703T130000Z"
-},
-{
-"date": "2026-07-03",
-"time": "20:00",
-"endTime": "22:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260704T000000Z"
 },
 {
 "date": "2026-07-03",
@@ -2337,15 +2328,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20260704T170000Z"
-},
-{
-"date": "2026-07-04",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260704T190000Z"
 },
 {
 "date": "2026-07-04",
@@ -2412,15 +2394,6 @@
 },
 {
 "date": "2026-07-05",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260705T190000Z"
-},
-{
-"date": "2026-07-05",
 "time": "",
 "endTime": "",
 "title": "July 4th in the Hamptons w/ Kaiden",
@@ -2480,7 +2453,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260707T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260707T000000Z"
 },
 {
 "date": "2026-07-07",
@@ -2516,7 +2489,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260708T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260708T000000Z"
 },
 {
 "date": "2026-07-08",
@@ -2543,7 +2516,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260709T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260709T000000Z"
 },
 {
 "date": "2026-07-09",
@@ -2579,7 +2552,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260710T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260710T000000Z"
 },
 {
 "date": "2026-07-10",
@@ -2615,7 +2588,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260711T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260711T000000Z"
 },
 {
 "date": "2026-07-11",
@@ -2656,11 +2629,11 @@
 {
 "date": "2026-07-11",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260711T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260711T190000Z"
 },
 {
 "date": "2026-07-12",
@@ -2719,11 +2692,11 @@
 {
 "date": "2026-07-12",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260712T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260712T190000Z"
 },
 {
 "date": "2026-07-13",
@@ -2777,7 +2750,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260714T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260714T000000Z"
 },
 {
 "date": "2026-07-14",
@@ -2813,7 +2786,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260715T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260715T000000Z"
 },
 {
 "date": "2026-07-15",
@@ -2840,7 +2813,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260716T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260716T000000Z"
 },
 {
 "date": "2026-07-16",
@@ -2880,15 +2853,6 @@
 },
 {
 "date": "2026-07-16",
-"time": "20:00",
-"endTime": "22:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260717T000000Z"
-},
-{
-"date": "2026-07-16",
 "time": "",
 "endTime": "",
 "title": "Cape weekend w/ Dad",
@@ -2923,15 +2887,6 @@
 "category": "Work",
 "src": "gcal",
 "gid": "ds4v1k861vs3htfbc65u0iv3vg_20260717T130000Z"
-},
-{
-"date": "2026-07-17",
-"time": "20:00",
-"endTime": "22:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260718T000000Z"
 },
 {
 "date": "2026-07-17",
@@ -2987,15 +2942,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20260718T170000Z"
-},
-{
-"date": "2026-07-18",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260718T190000Z"
 },
 {
 "date": "2026-07-18",
@@ -3060,15 +3006,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "fe2ui2ck2s0k37dsnhq53t7pus_20260719T180000Z"
-},
-{
-"date": "2026-07-19",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260719T190000Z"
 },
 {
 "date": "2026-07-19",
@@ -3141,7 +3078,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260721T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260721T000000Z"
 },
 {
 "date": "2026-07-21",
@@ -3186,7 +3123,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260722T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260722T000000Z"
 },
 {
 "date": "2026-07-22",
@@ -3213,7 +3150,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260723T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260723T000000Z"
 },
 {
 "date": "2026-07-23",
@@ -3249,7 +3186,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260724T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260724T000000Z"
 },
 {
 "date": "2026-07-24",
@@ -3277,15 +3214,6 @@
 "category": "Work",
 "src": "gcal",
 "gid": "ds4v1k861vs3htfbc65u0iv3vg_20260724T130000Z"
-},
-{
-"date": "2026-07-24",
-"time": "20:00",
-"endTime": "22:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260725T000000Z"
 },
 {
 "date": "2026-07-24",
@@ -3331,15 +3259,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20260725T170000Z"
-},
-{
-"date": "2026-07-25",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260725T190000Z"
 },
 {
 "date": "2026-07-25",
@@ -3407,11 +3326,11 @@
 {
 "date": "2026-07-26",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260726T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260726T190000Z"
 },
 {
 "date": "2026-07-27",
@@ -3465,7 +3384,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260728T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260728T000000Z"
 },
 {
 "date": "2026-07-28",
@@ -3501,7 +3420,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260729T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260729T000000Z"
 },
 {
 "date": "2026-07-29",
@@ -3528,7 +3447,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260730T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260730T000000Z"
 },
 {
 "date": "2026-07-30",
@@ -3564,7 +3483,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260731T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260731T000000Z"
 },
 {
 "date": "2026-07-31",
@@ -3601,15 +3520,6 @@
 "category": "Travel",
 "src": "gcal",
 "gid": "agkq60e95feoblcsckk0c6o90c"
-},
-{
-"date": "2026-07-31",
-"time": "20:00",
-"endTime": "22:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260801T000000Z"
 },
 {
 "date": "2026-07-31",
@@ -3656,15 +3566,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20260801T170000Z"
-},
-{
-"date": "2026-08-01",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260801T190000Z"
 },
 {
 "date": "2026-08-01",
@@ -3729,15 +3630,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "fe2ui2ck2s0k37dsnhq53t7pus_20260802T180000Z"
-},
-{
-"date": "2026-08-02",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260802T190000Z"
 },
 {
 "date": "2026-08-02",
@@ -3810,7 +3702,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260804T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260804T000000Z"
 },
 {
 "date": "2026-08-04",
@@ -3846,7 +3738,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260805T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260805T000000Z"
 },
 {
 "date": "2026-08-05",
@@ -3873,7 +3765,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260806T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260806T000000Z"
 },
 {
 "date": "2026-08-06",
@@ -3909,7 +3801,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260807T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260807T000000Z"
 },
 {
 "date": "2026-08-07",
@@ -3954,7 +3846,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "f9k3b5l2359vus476n28r2v4ok_20260808T000000Z"
+"gid": "gb84p1qrjh3p9a43vktnckr7j8_20260808T000000Z"
 },
 {
 "date": "2026-08-08",
@@ -3995,11 +3887,11 @@
 {
 "date": "2026-08-08",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260808T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260808T190000Z"
 },
 {
 "date": "2026-08-09",
@@ -4058,11 +3950,11 @@
 {
 "date": "2026-08-09",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260809T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260809T190000Z"
 },
 {
 "date": "2026-08-10",
@@ -4102,12 +3994,21 @@
 },
 {
 "date": "2026-08-10",
+"time": "15:00",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "35217v1dmnkn3uif57p49j0v58_20260810T190000Z"
+},
+{
+"date": "2026-08-10",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260811T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260811T000000Z"
 },
 {
 "date": "2026-08-11",
@@ -4129,12 +4030,21 @@
 },
 {
 "date": "2026-08-11",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20260811T170000Z"
+},
+{
+"date": "2026-08-11",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260812T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260812T000000Z"
 },
 {
 "date": "2026-08-12",
@@ -4147,12 +4057,21 @@
 },
 {
 "date": "2026-08-12",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20260812T170000Z"
+},
+{
+"date": "2026-08-12",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260813T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260813T000000Z"
 },
 {
 "date": "2026-08-13",
@@ -4174,12 +4093,21 @@
 },
 {
 "date": "2026-08-13",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20260813T170000Z"
+},
+{
+"date": "2026-08-13",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260814T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260814T000000Z"
 },
 {
 "date": "2026-08-14",
@@ -4201,12 +4129,12 @@
 },
 {
 "date": "2026-08-14",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260815T000000Z"
+"gid": "tpdqqu3he55823et56odkajf8k_20260814T180000Z"
 },
 {
 "date": "2026-08-15",
@@ -4247,11 +4175,11 @@
 {
 "date": "2026-08-15",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260815T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260815T190000Z"
 },
 {
 "date": "2026-08-16",
@@ -4310,11 +4238,11 @@
 {
 "date": "2026-08-16",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260816T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260816T190000Z"
 },
 {
 "date": "2026-08-17",
@@ -4354,12 +4282,21 @@
 },
 {
 "date": "2026-08-17",
+"time": "15:00",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "35217v1dmnkn3uif57p49j0v58_20260817T190000Z"
+},
+{
+"date": "2026-08-17",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260818T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260818T000000Z"
 },
 {
 "date": "2026-08-18",
@@ -4378,6 +4315,15 @@
 "category": "Health",
 "src": "gcal",
 "gid": "dnoi9ua7gp7vudagfbfi7qdv0k_20260818T150000Z"
+},
+{
+"date": "2026-08-18",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20260818T170000Z"
 },
 {
 "date": "2026-08-18",
@@ -4427,12 +4373,21 @@
 },
 {
 "date": "2026-08-19",
+"time": "15:30",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "86gi8jb3p683h9obqm4rgv3p08"
+},
+{
+"date": "2026-08-19",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260820T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260820T000000Z"
 },
 {
 "date": "2026-08-20",
@@ -4460,15 +4415,6 @@
 "category": "Travel",
 "src": "gcal",
 "gid": "0vtvng3r87ji93b3q384ctmeo8"
-},
-{
-"date": "2026-08-20",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260821T000000Z"
 },
 {
 "date": "2026-08-20",
@@ -4506,15 +4452,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "dnoi9ua7gp7vudagfbfi7qdv0k_20260821T150000Z"
-},
-{
-"date": "2026-08-21",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260822T000000Z"
 },
 {
 "date": "2026-08-21",
@@ -4570,15 +4507,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20260822T170000Z"
-},
-{
-"date": "2026-08-22",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260822T190000Z"
 },
 {
 "date": "2026-08-22",
@@ -4655,15 +4583,6 @@
 },
 {
 "date": "2026-08-23",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260823T190000Z"
-},
-{
-"date": "2026-08-23",
 "time": "",
 "endTime": "",
 "title": "Orlando trip w/ Sean (his bday weekend)",
@@ -4728,15 +4647,6 @@
 },
 {
 "date": "2026-08-24",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260825T000000Z"
-},
-{
-"date": "2026-08-24",
 "time": "",
 "endTime": "",
 "title": "Orlando trip w/ Sean (his bday weekend)",
@@ -4788,7 +4698,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260826T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260826T000000Z"
 },
 {
 "date": "2026-08-26",
@@ -4801,12 +4711,21 @@
 },
 {
 "date": "2026-08-26",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260827T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20260827T003000Z"
+},
+{
+"date": "2026-08-27",
+"time": "14:00",
+"endTime": "16:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "3udu8b4el24a9j17sno842jg28_20260827T180000Z"
 },
 {
 "date": "2026-08-27",
@@ -4825,15 +4744,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "8nc91m9jt6eqa05mbsfs3pqpb4_20260827T210000Z"
-},
-{
-"date": "2026-08-27",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260828T000000Z"
 },
 {
 "date": "2026-08-28",
@@ -4855,12 +4765,21 @@
 },
 {
 "date": "2026-08-28",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20260828T180000Z"
+},
+{
+"date": "2026-08-28",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260829T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20260828T200000Z"
 },
 {
 "date": "2026-08-29",
@@ -4897,15 +4816,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20260829T170000Z"
-},
-{
-"date": "2026-08-29",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260829T190000Z"
 },
 {
 "date": "2026-08-29",
@@ -4981,15 +4891,6 @@
 },
 {
 "date": "2026-08-30",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260830T190000Z"
-},
-{
-"date": "2026-08-30",
 "time": "",
 "endTime": "",
 "title": "Hamptons weekend",
@@ -5035,15 +4936,6 @@
 },
 {
 "date": "2026-08-31",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260901T000000Z"
-},
-{
-"date": "2026-08-31",
 "time": "",
 "endTime": "",
 "title": "Hamptons weekend",
@@ -5071,12 +4963,21 @@
 },
 {
 "date": "2026-09-01",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20260901T160000Z"
+},
+{
+"date": "2026-09-01",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260902T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260902T000000Z"
 },
 {
 "date": "2026-09-01",
@@ -5098,12 +4999,21 @@
 },
 {
 "date": "2026-09-02",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260903T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20260903T003000Z"
+},
+{
+"date": "2026-09-03",
+"time": "14:00",
+"endTime": "16:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "3udu8b4el24a9j17sno842jg28_20260903T180000Z"
 },
 {
 "date": "2026-09-03",
@@ -5122,15 +5032,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "8nc91m9jt6eqa05mbsfs3pqpb4_20260903T210000Z"
-},
-{
-"date": "2026-09-03",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260904T000000Z"
 },
 {
 "date": "2026-09-04",
@@ -5152,12 +5053,21 @@
 },
 {
 "date": "2026-09-04",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20260904T180000Z"
+},
+{
+"date": "2026-09-04",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260905T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20260904T200000Z"
 },
 {
 "date": "2026-09-05",
@@ -5198,11 +5108,11 @@
 {
 "date": "2026-09-05",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260905T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260905T190000Z"
 },
 {
 "date": "2026-09-06",
@@ -5261,11 +5171,20 @@
 {
 "date": "2026-09-06",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260906T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260906T190000Z"
+},
+{
+"date": "2026-09-06",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20260906T230000Z"
 },
 {
 "date": "2026-09-07",
@@ -5305,12 +5224,12 @@
 },
 {
 "date": "2026-09-07",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "17:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260908T000000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20260907T190000Z"
 },
 {
 "date": "2026-09-08",
@@ -5332,12 +5251,21 @@
 },
 {
 "date": "2026-09-08",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20260908T160000Z"
+},
+{
+"date": "2026-09-08",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260909T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260909T000000Z"
 },
 {
 "date": "2026-09-09",
@@ -5350,12 +5278,12 @@
 },
 {
 "date": "2026-09-09",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260910T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20260910T003000Z"
 },
 {
 "date": "2026-09-10",
@@ -5365,6 +5293,15 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "rku2b3eogqni2b44jdklm08m1c"
+},
+{
+"date": "2026-09-10",
+"time": "15:00",
+"endTime": "16:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "r358fpud8jofuj4idpi0mt9ufg"
 },
 {
 "date": "2026-09-10",
@@ -5383,15 +5320,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "8nc91m9jt6eqa05mbsfs3pqpb4_20260910T210000Z"
-},
-{
-"date": "2026-09-10",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260911T000000Z"
 },
 {
 "date": "2026-09-11",
@@ -5413,12 +5341,21 @@
 },
 {
 "date": "2026-09-11",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20260911T180000Z"
+},
+{
+"date": "2026-09-11",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260912T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20260911T200000Z"
 },
 {
 "date": "2026-09-11",
@@ -5468,11 +5405,11 @@
 {
 "date": "2026-09-12",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260912T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260912T190000Z"
 },
 {
 "date": "2026-09-13",
@@ -5531,11 +5468,20 @@
 {
 "date": "2026-09-13",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260913T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260913T190000Z"
+},
+{
+"date": "2026-09-13",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20260913T230000Z"
 },
 {
 "date": "2026-09-14",
@@ -5575,12 +5521,12 @@
 },
 {
 "date": "2026-09-14",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "17:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260915T000000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20260914T190000Z"
 },
 {
 "date": "2026-09-15",
@@ -5602,12 +5548,21 @@
 },
 {
 "date": "2026-09-15",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20260915T160000Z"
+},
+{
+"date": "2026-09-15",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260916T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260916T000000Z"
 },
 {
 "date": "2026-09-16",
@@ -5620,12 +5575,21 @@
 },
 {
 "date": "2026-09-16",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260917T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20260917T003000Z"
+},
+{
+"date": "2026-09-17",
+"time": "14:00",
+"endTime": "16:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "3udu8b4el24a9j17sno842jg28_20260917T180000Z"
 },
 {
 "date": "2026-09-17",
@@ -5644,15 +5608,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "8nc91m9jt6eqa05mbsfs3pqpb4_20260917T210000Z"
-},
-{
-"date": "2026-09-17",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260918T000000Z"
 },
 {
 "date": "2026-09-18",
@@ -5674,12 +5629,21 @@
 },
 {
 "date": "2026-09-18",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20260918T180000Z"
+},
+{
+"date": "2026-09-18",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260919T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20260918T200000Z"
 },
 {
 "date": "2026-09-19",
@@ -5716,15 +5680,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20260919T170000Z"
-},
-{
-"date": "2026-09-19",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260919T190000Z"
 },
 {
 "date": "2026-09-19",
@@ -5791,15 +5746,6 @@
 },
 {
 "date": "2026-09-20",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260920T190000Z"
-},
-{
-"date": "2026-09-20",
 "time": "",
 "endTime": "",
 "title": "Hamptons weekend",
@@ -5845,12 +5791,12 @@
 },
 {
 "date": "2026-09-21",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "17:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260922T000000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20260921T190000Z"
 },
 {
 "date": "2026-09-22",
@@ -5872,12 +5818,21 @@
 },
 {
 "date": "2026-09-22",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20260922T160000Z"
+},
+{
+"date": "2026-09-22",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260923T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260923T000000Z"
 },
 {
 "date": "2026-09-23",
@@ -5890,12 +5845,12 @@
 },
 {
 "date": "2026-09-23",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260924T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20260924T003000Z"
 },
 {
 "date": "2026-09-24",
@@ -5914,7 +5869,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "dn69ifg0tn4opj0imjkf55qn2k"
+"gid": "3udu8b4el24a9j17sno842jg28_20260924T180000Z"
 },
 {
 "date": "2026-09-24",
@@ -5964,12 +5919,21 @@
 },
 {
 "date": "2026-09-25",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20260925T180000Z"
+},
+{
+"date": "2026-09-25",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260926T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20260925T200000Z"
 },
 {
 "date": "2026-09-26",
@@ -6010,11 +5974,11 @@
 {
 "date": "2026-09-26",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260926T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20260926T190000Z"
 },
 {
 "date": "2026-09-27",
@@ -6073,11 +6037,20 @@
 {
 "date": "2026-09-27",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20260927T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20260927T190000Z"
+},
+{
+"date": "2026-09-27",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20260927T230000Z"
 },
 {
 "date": "2026-09-28",
@@ -6122,7 +6095,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20260928T190000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20260928T190000Z"
 },
 {
 "date": "2026-09-28",
@@ -6154,6 +6127,15 @@
 },
 {
 "date": "2026-09-29",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20260929T160000Z"
+},
+{
+"date": "2026-09-29",
 "time": "18:00",
 "endTime": "19:00",
 "title": "Krav Maga",
@@ -6168,7 +6150,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20260930T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20260930T000000Z"
 },
 {
 "date": "2026-09-30",
@@ -6211,12 +6193,12 @@
 },
 {
 "date": "2026-09-30",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261001T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261001T003000Z"
 },
 {
 "date": "2026-10-01",
@@ -6235,7 +6217,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261001T180000Z"
+"gid": "3udu8b4el24a9j17sno842jg28_20261001T180000Z"
 },
 {
 "date": "2026-10-01",
@@ -6285,12 +6267,21 @@
 },
 {
 "date": "2026-10-02",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20261002T180000Z"
+},
+{
+"date": "2026-10-02",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261003T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20261002T200000Z"
 },
 {
 "date": "2026-10-03",
@@ -6331,11 +6322,11 @@
 {
 "date": "2026-10-03",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261003T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261003T190000Z"
 },
 {
 "date": "2026-10-04",
@@ -6394,11 +6385,20 @@
 {
 "date": "2026-10-04",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261004T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261004T190000Z"
+},
+{
+"date": "2026-10-04",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261004T230000Z"
 },
 {
 "date": "2026-10-05",
@@ -6443,7 +6443,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261005T190000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261005T190000Z"
 },
 {
 "date": "2026-10-05",
@@ -6475,6 +6475,15 @@
 },
 {
 "date": "2026-10-06",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261006T160000Z"
+},
+{
+"date": "2026-10-06",
 "time": "18:00",
 "endTime": "19:00",
 "title": "Krav Maga",
@@ -6489,7 +6498,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261007T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261007T000000Z"
 },
 {
 "date": "2026-10-07",
@@ -6532,12 +6541,12 @@
 },
 {
 "date": "2026-10-07",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261008T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261008T003000Z"
 },
 {
 "date": "2026-10-08",
@@ -6556,7 +6565,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261008T180000Z"
+"gid": "3udu8b4el24a9j17sno842jg28_20261008T180000Z"
 },
 {
 "date": "2026-10-08",
@@ -6615,15 +6624,6 @@
 },
 {
 "date": "2026-10-09",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261010T000000Z"
-},
-{
-"date": "2026-10-09",
 "time": "",
 "endTime": "",
 "title": "Boston weekend w/ Dad",
@@ -6667,15 +6667,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20261010T170000Z"
-},
-{
-"date": "2026-10-10",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261010T190000Z"
 },
 {
 "date": "2026-10-10",
@@ -6753,15 +6744,6 @@
 },
 {
 "date": "2026-10-11",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261011T190000Z"
-},
-{
-"date": "2026-10-11",
 "time": "",
 "endTime": "",
 "title": "Boston weekend w/ Dad",
@@ -6817,15 +6799,6 @@
 },
 {
 "date": "2026-10-12",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261013T000000Z"
-},
-{
-"date": "2026-10-12",
 "time": "",
 "endTime": "",
 "title": "Boston weekend w/ Dad",
@@ -6854,6 +6827,15 @@
 },
 {
 "date": "2026-10-13",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261013T160000Z"
+},
+{
+"date": "2026-10-13",
 "time": "18:00",
 "endTime": "19:00",
 "title": "Krav Maga",
@@ -6868,7 +6850,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261014T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261014T000000Z"
 },
 {
 "date": "2026-10-14",
@@ -6901,12 +6883,12 @@
 },
 {
 "date": "2026-10-14",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261015T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261015T003000Z"
 },
 {
 "date": "2026-10-15",
@@ -6925,7 +6907,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261015T180000Z"
+"gid": "3udu8b4el24a9j17sno842jg28_20261015T180000Z"
 },
 {
 "date": "2026-10-15",
@@ -6975,12 +6957,21 @@
 },
 {
 "date": "2026-10-16",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20261016T180000Z"
+},
+{
+"date": "2026-10-16",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261017T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20261016T200000Z"
 },
 {
 "date": "2026-10-17",
@@ -7021,11 +7012,11 @@
 {
 "date": "2026-10-17",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261017T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261017T190000Z"
 },
 {
 "date": "2026-10-18",
@@ -7084,11 +7075,20 @@
 {
 "date": "2026-10-18",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261018T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261018T190000Z"
+},
+{
+"date": "2026-10-18",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261018T230000Z"
 },
 {
 "date": "2026-10-19",
@@ -7133,7 +7133,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261019T190000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261019T190000Z"
 },
 {
 "date": "2026-10-19",
@@ -7165,6 +7165,15 @@
 },
 {
 "date": "2026-10-20",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261020T160000Z"
+},
+{
+"date": "2026-10-20",
 "time": "18:00",
 "endTime": "19:00",
 "title": "Krav Maga",
@@ -7184,12 +7193,12 @@
 },
 {
 "date": "2026-10-20",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261021T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261021T003000Z"
 },
 {
 "date": "2026-10-21",
@@ -7222,12 +7231,12 @@
 },
 {
 "date": "2026-10-21",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261022T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261022T003000Z"
 },
 {
 "date": "2026-10-22",
@@ -7246,7 +7255,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261022T180000Z"
+"gid": "3udu8b4el24a9j17sno842jg28_20261022T180000Z"
 },
 {
 "date": "2026-10-22",
@@ -7296,12 +7305,21 @@
 },
 {
 "date": "2026-10-23",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20261023T180000Z"
+},
+{
+"date": "2026-10-23",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261024T000000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20261023T200000Z"
 },
 {
 "date": "2026-10-24",
@@ -7342,11 +7360,11 @@
 {
 "date": "2026-10-24",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261024T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261024T190000Z"
 },
 {
 "date": "2026-10-24",
@@ -7414,11 +7432,20 @@
 {
 "date": "2026-10-25",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261025T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261025T190000Z"
+},
+{
+"date": "2026-10-25",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261025T230000Z"
 },
 {
 "date": "2026-10-26",
@@ -7463,7 +7490,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261026T190000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261026T190000Z"
 },
 {
 "date": "2026-10-26",
@@ -7495,6 +7522,15 @@
 },
 {
 "date": "2026-10-27",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261027T160000Z"
+},
+{
+"date": "2026-10-27",
 "time": "18:00",
 "endTime": "19:00",
 "title": "Krav Maga",
@@ -7509,7 +7545,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261028T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261028T000000Z"
 },
 {
 "date": "2026-10-28",
@@ -7542,12 +7578,12 @@
 },
 {
 "date": "2026-10-28",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261029T000000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261029T003000Z"
 },
 {
 "date": "2026-10-29",
@@ -7566,7 +7602,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261029T180000Z"
+"gid": "3udu8b4el24a9j17sno842jg28_20261029T180000Z"
 },
 {
 "date": "2026-10-29",
@@ -7625,12 +7661,12 @@
 },
 {
 "date": "2026-10-30",
-"time": "20:00",
-"endTime": "23:00",
+"time": "16:30",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261031T000000Z"
+"gid": "lq035bf1seaaj78cn973fadfl0"
 },
 {
 "date": "2026-10-31",
@@ -7671,11 +7707,11 @@
 {
 "date": "2026-10-31",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "16:30",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261031T190000Z"
+"gid": "o6ue7dtm6774g0qsgrb419d9p0_20261031T190000Z"
 },
 {
 "date": "2026-10-31",
@@ -7752,11 +7788,20 @@
 {
 "date": "2026-11-01",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261101T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261101T200000Z"
+},
+{
+"date": "2026-11-01",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261102T000000Z"
 },
 {
 "date": "2026-11-02",
@@ -7801,7 +7846,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261102T200000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261102T200000Z"
 },
 {
 "date": "2026-11-02",
@@ -7833,6 +7878,15 @@
 },
 {
 "date": "2026-11-03",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261103T170000Z"
+},
+{
+"date": "2026-11-03",
 "time": "18:00",
 "endTime": "19:00",
 "title": "Krav Maga",
@@ -7847,7 +7901,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261104T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261104T010000Z"
 },
 {
 "date": "2026-11-04",
@@ -7880,12 +7934,12 @@
 },
 {
 "date": "2026-11-04",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261105T010000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261105T013000Z"
 },
 {
 "date": "2026-11-05",
@@ -7904,7 +7958,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261105T190000Z"
+"gid": "3udu8b4el24a9j17sno842jg28_20261105T190000Z"
 },
 {
 "date": "2026-11-05",
@@ -7981,12 +8035,21 @@
 },
 {
 "date": "2026-11-06",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20261106T190000Z"
+},
+{
+"date": "2026-11-06",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261107T010000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20261106T210000Z"
 },
 {
 "date": "2026-11-06",
@@ -8035,12 +8098,12 @@
 },
 {
 "date": "2026-11-07",
-"time": "15:00",
-"endTime": "23:00",
+"time": "15:30",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261107T200000Z"
+"gid": "6d506ss5g23lg65abnt749mg2k"
 },
 {
 "date": "2026-11-08",
@@ -8099,11 +8162,20 @@
 {
 "date": "2026-11-08",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261108T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261108T200000Z"
+},
+{
+"date": "2026-11-08",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261109T000000Z"
 },
 {
 "date": "2026-11-09",
@@ -8148,7 +8220,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261109T200000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261109T200000Z"
 },
 {
 "date": "2026-11-09",
@@ -8180,12 +8252,21 @@
 },
 {
 "date": "2026-11-10",
+"time": "12:00",
+"endTime": "14:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261110T170000Z"
+},
+{
+"date": "2026-11-10",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261111T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261111T010000Z"
 },
 {
 "date": "2026-11-11",
@@ -8227,12 +8308,12 @@
 },
 {
 "date": "2026-11-11",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261112T010000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261112T013000Z"
 },
 {
 "date": "2026-11-12",
@@ -8260,7 +8341,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261112T190000Z"
+"gid": "3udu8b4el24a9j17sno842jg28_20261112T190000Z"
 },
 {
 "date": "2026-11-12",
@@ -8328,21 +8409,21 @@
 },
 {
 "date": "2026-11-13",
+"time": "14:00",
+"endTime": "16:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "2r1090ug933q4k87nlp6gmktq0_20261113T190000Z"
+},
+{
+"date": "2026-11-13",
 "time": "17:15",
 "endTime": "19:00",
 "title": "Dinner w/ Jimmy + Matthew, then party w/ Noah",
 "category": "Personal",
 "src": "gcal",
 "gid": "srr5fv6rblm8o4q1afh9nfrs0s"
-},
-{
-"date": "2026-11-13",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261114T010000Z"
 },
 {
 "date": "2026-11-14",
@@ -8383,11 +8464,11 @@
 {
 "date": "2026-11-14",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261114T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261114T200000Z"
 },
 {
 "date": "2026-11-14",
@@ -8455,11 +8536,20 @@
 {
 "date": "2026-11-15",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261115T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261115T200000Z"
+},
+{
+"date": "2026-11-15",
+"time": "19:00",
+"endTime": "20:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "73kdef8juokap5jf7vpi00hgf8"
 },
 {
 "date": "2026-11-15",
@@ -8522,7 +8612,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261116T200000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261116T200000Z"
 },
 {
 "date": "2026-11-16",
@@ -8536,12 +8626,12 @@
 },
 {
 "date": "2026-11-17",
-"time": "10:00",
-"endTime": "12:00",
+"time": "12:00",
+"endTime": "14:00",
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261117T150000Z"
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261117T170000Z"
 },
 {
 "date": "2026-11-17",
@@ -8577,7 +8667,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261118T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261118T010000Z"
 },
 {
 "date": "2026-11-18",
@@ -8606,15 +8696,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "5578rb65ja30rbf2466i8d8ur0_20261118T174500Z"
-},
-{
-"date": "2026-11-18",
-"time": "13:00",
-"endTime": "14:15",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "sc9npk20a81etr0me233l5l04s_20261118T180000Z"
 },
 {
 "date": "2026-11-18",
@@ -8656,12 +8737,12 @@
 },
 {
 "date": "2026-11-18",
-"time": "20:00",
+"time": "21:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261119T010000Z"
+"gid": "t8732vass1dn3910ujrplb1e4g"
 },
 {
 "date": "2026-11-19",
@@ -8684,21 +8765,12 @@
 },
 {
 "date": "2026-11-19",
-"time": "13:00",
-"endTime": "14:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "dcemmjgm51to3eggqqnup17glg_20261119T180000Z"
-},
-{
-"date": "2026-11-19",
-"time": "14:00",
+"time": "14:15",
 "endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261119T190000Z"
+"gid": "9nc0u65edqhueg3s222p00t0ig_20261119T191500Z"
 },
 {
 "date": "2026-11-19",
@@ -8775,15 +8847,6 @@
 "location": "Valley Stream, NY"
 },
 {
-"date": "2026-11-20",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261121T010000Z"
-},
-{
 "date": "2026-11-21",
 "time": "10:00",
 "endTime": "10:45",
@@ -8822,11 +8885,11 @@
 {
 "date": "2026-11-21",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261121T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261121T200000Z"
 },
 {
 "date": "2026-11-22",
@@ -8885,11 +8948,20 @@
 {
 "date": "2026-11-22",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261122T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261122T200000Z"
+},
+{
+"date": "2026-11-22",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261123T000000Z"
 },
 {
 "date": "2026-11-23",
@@ -8899,15 +8971,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "d2krdqbpp3p05nnu38kdh64ar8_20261123T150000Z"
-},
-{
-"date": "2026-11-23",
-"time": "10:00",
-"endTime": "12:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261123T150000Z"
 },
 {
 "date": "2026-11-23",
@@ -8943,7 +9006,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261123T200000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261123T200000Z"
 },
 {
 "date": "2026-11-23",
@@ -8967,12 +9030,12 @@
 },
 {
 "date": "2026-11-24",
-"time": "10:00",
-"endTime": "12:00",
+"time": "12:00",
+"endTime": "14:00",
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261124T150000Z"
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261124T170000Z"
 },
 {
 "date": "2026-11-24",
@@ -8999,7 +9062,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261125T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261125T010000Z"
 },
 {
 "date": "2026-11-25",
@@ -9009,15 +9072,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "dnoi9ua7gp7vudagfbfi7qdv0k_20261125T160000Z"
-},
-{
-"date": "2026-11-25",
-"time": "13:00",
-"endTime": "14:15",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "sc9npk20a81etr0me233l5l04s_20261125T180000Z"
 },
 {
 "date": "2026-11-25",
@@ -9031,12 +9085,12 @@
 },
 {
 "date": "2026-11-25",
-"time": "20:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261126T010000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20261126T021500Z"
 },
 {
 "date": "2026-11-26",
@@ -9065,15 +9119,6 @@
 "src": "gcal",
 "gid": "3482rusbn089u1dmvrkukcc1ko",
 "location": "Soho House"
-},
-{
-"date": "2026-11-26",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261127T010000Z"
 },
 {
 "date": "2026-11-27",
@@ -9109,16 +9154,16 @@
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "qa7kg76rqgrrdcesonl99jb3gs_20261127T190000Z"
+"gid": "2r1090ug933q4k87nlp6gmktq0_20261127T190000Z"
 },
 {
 "date": "2026-11-27",
-"time": "20:00",
-"endTime": "23:00",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261128T010000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20261127T210000Z"
 },
 {
 "date": "2026-11-28",
@@ -9159,11 +9204,11 @@
 {
 "date": "2026-11-28",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261128T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261128T200000Z"
 },
 {
 "date": "2026-11-29",
@@ -9222,11 +9267,20 @@
 {
 "date": "2026-11-29",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261129T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261129T200000Z"
+},
+{
+"date": "2026-11-29",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261130T000000Z"
 },
 {
 "date": "2026-11-30",
@@ -9236,15 +9290,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "d2krdqbpp3p05nnu38kdh64ar8_20261130T150000Z"
-},
-{
-"date": "2026-11-30",
-"time": "10:00",
-"endTime": "12:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261130T150000Z"
 },
 {
 "date": "2026-11-30",
@@ -9280,7 +9325,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261130T200000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261130T200000Z"
 },
 {
 "date": "2026-11-30",
@@ -9294,12 +9339,12 @@
 },
 {
 "date": "2026-12-01",
-"time": "10:00",
-"endTime": "12:00",
+"time": "12:00",
+"endTime": "14:00",
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261201T150000Z"
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261201T170000Z"
 },
 {
 "date": "2026-12-01",
@@ -9326,7 +9371,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261202T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261202T010000Z"
 },
 {
 "date": "2026-12-02",
@@ -9358,15 +9403,6 @@
 },
 {
 "date": "2026-12-02",
-"time": "13:00",
-"endTime": "14:15",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "sc9npk20a81etr0me233l5l04s_20261202T180000Z"
-},
-{
-"date": "2026-12-02",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Operations and Supply Chain Management",
@@ -9386,12 +9422,12 @@
 },
 {
 "date": "2026-12-02",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261203T010000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261203T013000Z"
 },
 {
 "date": "2026-12-03",
@@ -9414,21 +9450,12 @@
 },
 {
 "date": "2026-12-03",
-"time": "13:00",
-"endTime": "14:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "dcemmjgm51to3eggqqnup17glg_20261203T180000Z"
-},
-{
-"date": "2026-12-03",
-"time": "14:00",
+"time": "14:15",
 "endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ndobhcu04u4vhsrv5n487qqak_20261203T190000Z"
+"gid": "9nc0u65edqhueg3s222p00t0ig_20261203T191500Z"
 },
 {
 "date": "2026-12-03",
@@ -9492,16 +9519,16 @@
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "qa7kg76rqgrrdcesonl99jb3gs_20261204T190000Z"
+"gid": "2r1090ug933q4k87nlp6gmktq0_20261204T190000Z"
 },
 {
 "date": "2026-12-04",
-"time": "20:00",
-"endTime": "23:00",
+"time": "16:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261205T010000Z"
+"gid": "4i4a4gakmkdlo8eu5qvgkabbn0_20261204T210000Z"
 },
 {
 "date": "2026-12-05",
@@ -9542,11 +9569,11 @@
 {
 "date": "2026-12-05",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261205T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261205T200000Z"
 },
 {
 "date": "2026-12-06",
@@ -9605,11 +9632,20 @@
 {
 "date": "2026-12-06",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261206T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261206T200000Z"
+},
+{
+"date": "2026-12-06",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261207T000000Z"
 },
 {
 "date": "2026-12-07",
@@ -9619,15 +9655,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "d2krdqbpp3p05nnu38kdh64ar8_20261207T150000Z"
-},
-{
-"date": "2026-12-07",
-"time": "10:00",
-"endTime": "12:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261207T150000Z"
 },
 {
 "date": "2026-12-07",
@@ -9663,7 +9690,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261207T200000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261207T200000Z"
 },
 {
 "date": "2026-12-07",
@@ -9687,12 +9714,12 @@
 },
 {
 "date": "2026-12-08",
-"time": "10:00",
-"endTime": "12:00",
+"time": "12:00",
+"endTime": "14:00",
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261208T150000Z"
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261208T170000Z"
 },
 {
 "date": "2026-12-08",
@@ -9719,7 +9746,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261209T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261209T010000Z"
 },
 {
 "date": "2026-12-09",
@@ -9748,15 +9775,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "5578rb65ja30rbf2466i8d8ur0_20261209T174500Z"
-},
-{
-"date": "2026-12-09",
-"time": "13:00",
-"endTime": "14:15",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "sc9npk20a81etr0me233l5l04s_20261209T180000Z"
 },
 {
 "date": "2026-12-09",
@@ -9797,12 +9815,12 @@
 },
 {
 "date": "2026-12-09",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261210T010000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261210T013000Z"
 },
 {
 "date": "2026-12-10",
@@ -9831,6 +9849,15 @@
 "category": "School",
 "src": "gcal",
 "gid": "vv6p9f5vhf5rurb7rb1evlpcpg"
+},
+{
+"date": "2026-12-10",
+"time": "14:15",
+"endTime": "16:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9nc0u65edqhueg3s222p00t0ig_20261210T191500Z"
 },
 {
 "date": "2026-12-10",
@@ -9898,15 +9925,6 @@
 },
 {
 "date": "2026-12-11",
-"time": "14:00",
-"endTime": "16:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "qa7kg76rqgrrdcesonl99jb3gs_20261211T190000Z"
-},
-{
-"date": "2026-12-11",
 "time": "18:00",
 "endTime": "21:00",
 "title": "Pool at Jimmy Wu's (w/ Shruti & Andy)",
@@ -9914,15 +9932,6 @@
 "src": "gcal",
 "gid": "kjam8kgghb2qgcrqovhcmulc14",
 "location": "Jimmy Wu's place, Brooklyn"
-},
-{
-"date": "2026-12-11",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261212T010000Z"
 },
 {
 "date": "2026-12-11",
@@ -9972,11 +9981,11 @@
 {
 "date": "2026-12-12",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261212T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20261212T200000Z"
 },
 {
 "date": "2026-12-13",
@@ -10035,11 +10044,20 @@
 {
 "date": "2026-12-13",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261213T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20261213T200000Z"
+},
+{
+"date": "2026-12-13",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20261214T000000Z"
 },
 {
 "date": "2026-12-14",
@@ -10049,15 +10067,6 @@
 "category": "Health",
 "src": "gcal",
 "gid": "d2krdqbpp3p05nnu38kdh64ar8_20261214T150000Z"
-},
-{
-"date": "2026-12-14",
-"time": "10:00",
-"endTime": "12:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261214T150000Z"
 },
 {
 "date": "2026-12-14",
@@ -10093,7 +10102,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "smkf22q8b3qc49i89dpfpha2fs_20261214T200000Z"
+"gid": "orhrejd2cn8rn8771rlula83vg_20261214T200000Z"
 },
 {
 "date": "2026-12-14",
@@ -10116,12 +10125,12 @@
 },
 {
 "date": "2026-12-15",
-"time": "10:00",
-"endTime": "12:00",
+"time": "12:00",
+"endTime": "14:00",
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "7dlp8scclal4om6bfpmrbdbkm0_20261215T150000Z"
+"gid": "fn99u1r8beopapl9is1cce3o5k_20261215T170000Z"
 },
 {
 "date": "2026-12-15",
@@ -10148,7 +10157,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261216T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261216T010000Z"
 },
 {
 "date": "2026-12-16",
@@ -10161,15 +10170,6 @@
 },
 {
 "date": "2026-12-16",
-"time": "13:00",
-"endTime": "14:15",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "sc9npk20a81etr0me233l5l04s_20261216T180000Z"
-},
-{
-"date": "2026-12-16",
 "time": "19:00",
 "endTime": "20:00",
 "title": "Krav Maga",
@@ -10179,12 +10179,12 @@
 },
 {
 "date": "2026-12-16",
-"time": "20:00",
+"time": "20:30",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261217T010000Z"
+"gid": "iqicjc4m0kf1346q09p72tpifc_20261217T013000Z"
 },
 {
 "date": "2026-12-17",
@@ -10206,12 +10206,12 @@
 },
 {
 "date": "2026-12-17",
-"time": "13:00",
-"endTime": "14:00",
+"time": "14:00",
+"endTime": "17:00",
 "title": "School Work",
 "category": "Work",
 "src": "gcal",
-"gid": "dcemmjgm51to3eggqqnup17glg_20261217T180000Z"
+"gid": "e3bilr6pn6gc16b31sbueg96k4"
 },
 {
 "date": "2026-12-17",
@@ -10221,15 +10221,6 @@
 "category": "School",
 "src": "gcal",
 "gid": "amfm34l92t6r0sg3f787r15avg"
-},
-{
-"date": "2026-12-17",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261218T010000Z"
 },
 {
 "date": "2026-12-18",
@@ -10270,30 +10261,12 @@
 },
 {
 "date": "2026-12-18",
-"time": "14:00",
-"endTime": "16:00",
-"title": "School Work",
-"category": "Work",
-"src": "gcal",
-"gid": "qa7kg76rqgrrdcesonl99jb3gs_20261218T190000Z"
-},
-{
-"date": "2026-12-18",
 "time": "15:00",
 "endTime": "19:00",
 "title": "Ride NYC → Boston with Waheed (pickup 3pm)",
 "category": "Personal",
 "src": "gcal",
 "gid": "h585vf06fv6mm584oimu4m3174"
-},
-{
-"date": "2026-12-18",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261219T010000Z"
 },
 {
 "date": "2026-12-19",
@@ -10389,11 +10362,11 @@
 {
 "date": "2026-12-20",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "16:30",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261220T200000Z"
+"gid": "o6ue7dtm6774g0qsgrb419d9p0_20261220T200000Z"
 },
 {
 "date": "2026-12-20",
@@ -10457,7 +10430,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261222T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261222T010000Z"
 },
 {
 "date": "2026-12-22",
@@ -10479,12 +10452,21 @@
 },
 {
 "date": "2026-12-22",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20261222T180000Z"
+},
+{
+"date": "2026-12-22",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261223T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261223T010000Z"
 },
 {
 "date": "2026-12-23",
@@ -10497,6 +10479,15 @@
 },
 {
 "date": "2026-12-23",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20261223T180000Z"
+},
+{
+"date": "2026-12-23",
 "time": "19:00",
 "endTime": "22:00",
 "title": "Holiday cocktail party — Nikki & Jack's",
@@ -10504,15 +10495,6 @@
 "src": "gcal",
 "gid": "4663u21plnrba597403o9ho9f0",
 "location": "Boston"
-},
-{
-"date": "2026-12-23",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261224T010000Z"
 },
 {
 "date": "2026-12-24",
@@ -10534,6 +10516,15 @@
 },
 {
 "date": "2026-12-24",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20261224T180000Z"
+},
+{
+"date": "2026-12-24",
 "time": "19:30",
 "endTime": "20:30",
 "title": "Christmas Eve bubbly at Collen's",
@@ -10541,15 +10532,6 @@
 "src": "gcal",
 "gid": "d5qfee3amuihvqfpk3ei7jhm3s",
 "location": "Collen's place, Boston"
-},
-{
-"date": "2026-12-24",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261225T010000Z"
 },
 {
 "date": "2026-12-24",
@@ -10588,15 +10570,6 @@
 "src": "gcal",
 "gid": "rsod61qr0826apmqi52ifm9bn8",
 "location": "Gloucester, MA"
-},
-{
-"date": "2026-12-25",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261226T010000Z"
 },
 {
 "date": "2026-12-25",
@@ -10643,15 +10616,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "59rtkjo0hgf8q3o28mu58snmfk_20261226T180000Z"
-},
-{
-"date": "2026-12-26",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261226T200000Z"
 },
 {
 "date": "2026-12-26",
@@ -10729,15 +10693,6 @@
 },
 {
 "date": "2026-12-27",
-"time": "15:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20261227T200000Z"
-},
-{
-"date": "2026-12-27",
 "time": "16:30",
 "endTime": "17:00",
 "title": "DEADLINE: Catrice TikTok Shop & Social Commerce Intern application (5pm, optional)",
@@ -10793,12 +10748,21 @@
 },
 {
 "date": "2026-12-28",
+"time": "15:00",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "35217v1dmnkn3uif57p49j0v58_20261228T200000Z"
+},
+{
+"date": "2026-12-28",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261229T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261229T010000Z"
 },
 {
 "date": "2026-12-28",
@@ -10838,12 +10802,21 @@
 },
 {
 "date": "2026-12-29",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20261229T180000Z"
+},
+{
+"date": "2026-12-29",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261230T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261230T010000Z"
 },
 {
 "date": "2026-12-30",
@@ -10865,12 +10838,21 @@
 },
 {
 "date": "2026-12-30",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20261230T180000Z"
+},
+{
+"date": "2026-12-30",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20261231T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20261231T010000Z"
 },
 {
 "date": "2026-12-31",
@@ -10901,12 +10883,12 @@
 },
 {
 "date": "2026-12-31",
-"time": "20:00",
-"endTime": "23:00",
+"time": "13:00",
+"endTime": "17:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270101T010000Z"
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20261231T180000Z"
 },
 {
 "date": "2027-01-01",
@@ -10943,15 +10925,6 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "fepkl257li5oh78ltfmhu085do_20270101T171500Z"
-},
-{
-"date": "2027-01-01",
-"time": "20:00",
-"endTime": "23:00",
-"title": "AI Business Work",
-"category": "Work",
-"src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270102T010000Z"
 },
 {
 "date": "2027-01-02",
@@ -11001,11 +10974,11 @@
 {
 "date": "2027-01-02",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270102T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270102T200000Z"
 },
 {
 "date": "2027-01-03",
@@ -11073,11 +11046,11 @@
 {
 "date": "2027-01-03",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270103T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270103T200000Z"
 },
 {
 "date": "2027-01-04",
@@ -11126,12 +11099,21 @@
 },
 {
 "date": "2027-01-04",
+"time": "15:00",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "35217v1dmnkn3uif57p49j0v58_20270104T200000Z"
+},
+{
+"date": "2027-01-04",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270105T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270105T010000Z"
 },
 {
 "date": "2027-01-05",
@@ -11162,12 +11144,21 @@
 },
 {
 "date": "2027-01-05",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20270105T180000Z"
+},
+{
+"date": "2027-01-05",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270106T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270106T010000Z"
 },
 {
 "date": "2027-01-06",
@@ -11189,12 +11180,21 @@
 },
 {
 "date": "2027-01-06",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20270106T180000Z"
+},
+{
+"date": "2027-01-06",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270107T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270107T010000Z"
 },
 {
 "date": "2027-01-07",
@@ -11225,12 +11225,21 @@
 },
 {
 "date": "2027-01-07",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20270107T180000Z"
+},
+{
+"date": "2027-01-07",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270108T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270108T010000Z"
 },
 {
 "date": "2027-01-08",
@@ -11270,12 +11279,12 @@
 },
 {
 "date": "2027-01-08",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270109T010000Z"
+"gid": "tpdqqu3he55823et56odkajf8k_20270108T190000Z"
 },
 {
 "date": "2027-01-09",
@@ -11325,11 +11334,11 @@
 {
 "date": "2027-01-09",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270109T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270109T200000Z"
 },
 {
 "date": "2027-01-10",
@@ -11397,11 +11406,11 @@
 {
 "date": "2027-01-10",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270110T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270110T200000Z"
 },
 {
 "date": "2027-01-11",
@@ -11450,12 +11459,21 @@
 },
 {
 "date": "2027-01-11",
+"time": "15:00",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "35217v1dmnkn3uif57p49j0v58_20270111T200000Z"
+},
+{
+"date": "2027-01-11",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270112T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270112T010000Z"
 },
 {
 "date": "2027-01-12",
@@ -11486,12 +11504,21 @@
 },
 {
 "date": "2027-01-12",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20270112T180000Z"
+},
+{
+"date": "2027-01-12",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270113T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270113T010000Z"
 },
 {
 "date": "2027-01-13",
@@ -11513,12 +11540,21 @@
 },
 {
 "date": "2027-01-13",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20270113T180000Z"
+},
+{
+"date": "2027-01-13",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270114T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270114T010000Z"
 },
 {
 "date": "2027-01-14",
@@ -11549,12 +11585,21 @@
 },
 {
 "date": "2027-01-14",
+"time": "13:00",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9qss6mc8v7hp26l7fvpuphba88_20270114T180000Z"
+},
+{
+"date": "2027-01-14",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270115T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270115T010000Z"
 },
 {
 "date": "2027-01-15",
@@ -11594,12 +11639,12 @@
 },
 {
 "date": "2027-01-15",
-"time": "20:00",
-"endTime": "23:00",
+"time": "14:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270116T010000Z"
+"gid": "tpdqqu3he55823et56odkajf8k_20270115T190000Z"
 },
 {
 "date": "2027-01-16",
@@ -11649,11 +11694,11 @@
 {
 "date": "2027-01-16",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270116T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270116T200000Z"
 },
 {
 "date": "2027-01-17",
@@ -11731,11 +11776,11 @@
 {
 "date": "2027-01-17",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270117T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270117T200000Z"
 },
 {
 "date": "2027-01-18",
@@ -11784,12 +11829,21 @@
 },
 {
 "date": "2027-01-18",
+"time": "15:00",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "35217v1dmnkn3uif57p49j0v58_20270118T200000Z"
+},
+{
+"date": "2027-01-18",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270119T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270119T010000Z"
 },
 {
 "date": "2027-01-19",
@@ -11840,12 +11894,21 @@
 },
 {
 "date": "2027-01-19",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270119T200000Z"
+},
+{
+"date": "2027-01-19",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270120T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270120T010000Z"
 },
 {
 "date": "2027-01-19",
@@ -11876,12 +11939,21 @@
 },
 {
 "date": "2027-01-20",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270121T010000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270120T170000Z"
+},
+{
+"date": "2027-01-20",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270120T220000Z"
 },
 {
 "date": "2027-01-21",
@@ -11912,6 +11984,15 @@
 },
 {
 "date": "2027-01-21",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270121T164500Z"
+},
+{
+"date": "2027-01-21",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -11932,12 +12013,12 @@
 },
 {
 "date": "2027-01-21",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270122T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270122T021500Z"
 },
 {
 "date": "2027-01-22",
@@ -11997,12 +12078,12 @@
 },
 {
 "date": "2027-01-22",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270123T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270122T200000Z"
 },
 {
 "date": "2027-01-23",
@@ -12052,11 +12133,11 @@
 {
 "date": "2027-01-23",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270123T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270123T200000Z"
 },
 {
 "date": "2027-01-24",
@@ -12124,11 +12205,20 @@
 {
 "date": "2027-01-24",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270124T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270124T200000Z"
+},
+{
+"date": "2027-01-24",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270125T000000Z"
 },
 {
 "date": "2027-01-25",
@@ -12192,7 +12282,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270126T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270126T010000Z"
 },
 {
 "date": "2027-01-26",
@@ -12243,12 +12333,21 @@
 },
 {
 "date": "2027-01-26",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270126T200000Z"
+},
+{
+"date": "2027-01-26",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270127T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270127T010000Z"
 },
 {
 "date": "2027-01-27",
@@ -12270,12 +12369,21 @@
 },
 {
 "date": "2027-01-27",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270128T010000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270127T170000Z"
+},
+{
+"date": "2027-01-27",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270127T220000Z"
 },
 {
 "date": "2027-01-28",
@@ -12306,6 +12414,15 @@
 },
 {
 "date": "2027-01-28",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270128T164500Z"
+},
+{
+"date": "2027-01-28",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -12326,12 +12443,12 @@
 },
 {
 "date": "2027-01-28",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270129T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270129T021500Z"
 },
 {
 "date": "2027-01-29",
@@ -12391,12 +12508,12 @@
 },
 {
 "date": "2027-01-29",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270130T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270129T200000Z"
 },
 {
 "date": "2027-01-30",
@@ -12446,11 +12563,11 @@
 {
 "date": "2027-01-30",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270130T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270130T200000Z"
 },
 {
 "date": "2027-01-31",
@@ -12518,11 +12635,20 @@
 {
 "date": "2027-01-31",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270131T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270131T200000Z"
+},
+{
+"date": "2027-01-31",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270201T000000Z"
 },
 {
 "date": "2027-02-01",
@@ -12586,7 +12712,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270202T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270202T010000Z"
 },
 {
 "date": "2027-02-02",
@@ -12637,12 +12763,21 @@
 },
 {
 "date": "2027-02-02",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270202T200000Z"
+},
+{
+"date": "2027-02-02",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270203T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270203T010000Z"
 },
 {
 "date": "2027-02-03",
@@ -12664,12 +12799,21 @@
 },
 {
 "date": "2027-02-03",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270204T010000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270203T170000Z"
+},
+{
+"date": "2027-02-03",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270203T220000Z"
 },
 {
 "date": "2027-02-04",
@@ -12700,6 +12844,15 @@
 },
 {
 "date": "2027-02-04",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270204T164500Z"
+},
+{
+"date": "2027-02-04",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -12720,12 +12873,12 @@
 },
 {
 "date": "2027-02-04",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270205T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270205T021500Z"
 },
 {
 "date": "2027-02-05",
@@ -12785,12 +12938,12 @@
 },
 {
 "date": "2027-02-05",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270206T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270205T200000Z"
 },
 {
 "date": "2027-02-06",
@@ -12840,11 +12993,11 @@
 {
 "date": "2027-02-06",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270206T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270206T200000Z"
 },
 {
 "date": "2027-02-07",
@@ -12912,11 +13065,20 @@
 {
 "date": "2027-02-07",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270207T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270207T200000Z"
+},
+{
+"date": "2027-02-07",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270208T000000Z"
 },
 {
 "date": "2027-02-08",
@@ -12980,7 +13142,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270209T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270209T010000Z"
 },
 {
 "date": "2027-02-09",
@@ -13031,12 +13193,21 @@
 },
 {
 "date": "2027-02-09",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270209T200000Z"
+},
+{
+"date": "2027-02-09",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270210T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270210T010000Z"
 },
 {
 "date": "2027-02-10",
@@ -13058,12 +13229,21 @@
 },
 {
 "date": "2027-02-10",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270211T010000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270210T170000Z"
+},
+{
+"date": "2027-02-10",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270210T220000Z"
 },
 {
 "date": "2027-02-11",
@@ -13094,6 +13274,15 @@
 },
 {
 "date": "2027-02-11",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270211T164500Z"
+},
+{
+"date": "2027-02-11",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -13114,12 +13303,12 @@
 },
 {
 "date": "2027-02-11",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270212T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270212T021500Z"
 },
 {
 "date": "2027-02-12",
@@ -13179,12 +13368,12 @@
 },
 {
 "date": "2027-02-12",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270213T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270212T200000Z"
 },
 {
 "date": "2027-02-13",
@@ -13234,11 +13423,11 @@
 {
 "date": "2027-02-13",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270213T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270213T200000Z"
 },
 {
 "date": "2027-02-14",
@@ -13306,11 +13495,20 @@
 {
 "date": "2027-02-14",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270214T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270214T200000Z"
+},
+{
+"date": "2027-02-14",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270215T000000Z"
 },
 {
 "date": "2027-02-15",
@@ -13364,7 +13562,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270216T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270216T010000Z"
 },
 {
 "date": "2027-02-16",
@@ -13405,12 +13603,21 @@
 },
 {
 "date": "2027-02-16",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270216T200000Z"
+},
+{
+"date": "2027-02-16",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270217T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270217T010000Z"
 },
 {
 "date": "2027-02-17",
@@ -13432,12 +13639,21 @@
 },
 {
 "date": "2027-02-17",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "14:30",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270218T010000Z"
+"gid": "r3mvqoidahq207jcq7grnuspj0"
+},
+{
+"date": "2027-02-17",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270217T220000Z"
 },
 {
 "date": "2027-02-18",
@@ -13468,6 +13684,15 @@
 },
 {
 "date": "2027-02-18",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270218T164500Z"
+},
+{
+"date": "2027-02-18",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -13488,12 +13713,12 @@
 },
 {
 "date": "2027-02-18",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270219T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270219T021500Z"
 },
 {
 "date": "2027-02-19",
@@ -13553,12 +13778,12 @@
 },
 {
 "date": "2027-02-19",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270220T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270219T200000Z"
 },
 {
 "date": "2027-02-20",
@@ -13608,11 +13833,11 @@
 {
 "date": "2027-02-20",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270220T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270220T200000Z"
 },
 {
 "date": "2027-02-21",
@@ -13680,11 +13905,20 @@
 {
 "date": "2027-02-21",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270221T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270221T200000Z"
+},
+{
+"date": "2027-02-21",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270222T000000Z"
 },
 {
 "date": "2027-02-22",
@@ -13748,7 +13982,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270223T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270223T010000Z"
 },
 {
 "date": "2027-02-23",
@@ -13799,12 +14033,21 @@
 },
 {
 "date": "2027-02-23",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270223T200000Z"
+},
+{
+"date": "2027-02-23",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270224T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270224T010000Z"
 },
 {
 "date": "2027-02-24",
@@ -13826,12 +14069,21 @@
 },
 {
 "date": "2027-02-24",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270225T010000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270224T170000Z"
+},
+{
+"date": "2027-02-24",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270224T220000Z"
 },
 {
 "date": "2027-02-25",
@@ -13862,6 +14114,15 @@
 },
 {
 "date": "2027-02-25",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270225T164500Z"
+},
+{
+"date": "2027-02-25",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -13882,12 +14143,12 @@
 },
 {
 "date": "2027-02-25",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270226T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270226T021500Z"
 },
 {
 "date": "2027-02-26",
@@ -13947,12 +14208,12 @@
 },
 {
 "date": "2027-02-26",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270227T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270226T200000Z"
 },
 {
 "date": "2027-02-27",
@@ -14002,11 +14263,11 @@
 {
 "date": "2027-02-27",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270227T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270227T200000Z"
 },
 {
 "date": "2027-02-28",
@@ -14074,11 +14335,20 @@
 {
 "date": "2027-02-28",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270228T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270228T200000Z"
+},
+{
+"date": "2027-02-28",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270301T000000Z"
 },
 {
 "date": "2027-03-01",
@@ -14142,7 +14412,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270302T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270302T010000Z"
 },
 {
 "date": "2027-03-02",
@@ -14193,12 +14463,21 @@
 },
 {
 "date": "2027-03-02",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270302T200000Z"
+},
+{
+"date": "2027-03-02",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270303T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270303T010000Z"
 },
 {
 "date": "2027-03-03",
@@ -14220,12 +14499,21 @@
 },
 {
 "date": "2027-03-03",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270304T010000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270303T170000Z"
+},
+{
+"date": "2027-03-03",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270303T220000Z"
 },
 {
 "date": "2027-03-04",
@@ -14256,6 +14544,15 @@
 },
 {
 "date": "2027-03-04",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270304T164500Z"
+},
+{
+"date": "2027-03-04",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -14276,12 +14573,12 @@
 },
 {
 "date": "2027-03-04",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270305T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270305T021500Z"
 },
 {
 "date": "2027-03-05",
@@ -14341,12 +14638,12 @@
 },
 {
 "date": "2027-03-05",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270306T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270305T200000Z"
 },
 {
 "date": "2027-03-06",
@@ -14396,11 +14693,11 @@
 {
 "date": "2027-03-06",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270306T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270306T200000Z"
 },
 {
 "date": "2027-03-07",
@@ -14468,11 +14765,20 @@
 {
 "date": "2027-03-07",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270307T200000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270307T200000Z"
+},
+{
+"date": "2027-03-07",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270308T000000Z"
 },
 {
 "date": "2027-03-08",
@@ -14536,7 +14842,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270309T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270309T010000Z"
 },
 {
 "date": "2027-03-09",
@@ -14587,12 +14893,21 @@
 },
 {
 "date": "2027-03-09",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270309T200000Z"
+},
+{
+"date": "2027-03-09",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270310T010000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270310T010000Z"
 },
 {
 "date": "2027-03-10",
@@ -14614,12 +14929,21 @@
 },
 {
 "date": "2027-03-10",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270311T010000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270310T170000Z"
+},
+{
+"date": "2027-03-10",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270310T220000Z"
 },
 {
 "date": "2027-03-11",
@@ -14650,6 +14974,15 @@
 },
 {
 "date": "2027-03-11",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270311T164500Z"
+},
+{
+"date": "2027-03-11",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -14670,12 +15003,12 @@
 },
 {
 "date": "2027-03-11",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270312T020000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270312T021500Z"
 },
 {
 "date": "2027-03-12",
@@ -14735,12 +15068,12 @@
 },
 {
 "date": "2027-03-12",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270313T010000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270312T200000Z"
 },
 {
 "date": "2027-03-13",
@@ -14790,11 +15123,11 @@
 {
 "date": "2027-03-13",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270313T200000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270313T200000Z"
 },
 {
 "date": "2027-03-14",
@@ -14862,11 +15195,20 @@
 {
 "date": "2027-03-14",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270314T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270314T190000Z"
+},
+{
+"date": "2027-03-14",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270314T230000Z"
 },
 {
 "date": "2027-03-15",
@@ -14930,7 +15272,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270316T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270316T000000Z"
 },
 {
 "date": "2027-03-16",
@@ -14981,12 +15323,21 @@
 },
 {
 "date": "2027-03-16",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270316T190000Z"
+},
+{
+"date": "2027-03-16",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270317T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270317T000000Z"
 },
 {
 "date": "2027-03-17",
@@ -15008,12 +15359,21 @@
 },
 {
 "date": "2027-03-17",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270318T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270317T160000Z"
+},
+{
+"date": "2027-03-17",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270317T210000Z"
 },
 {
 "date": "2027-03-18",
@@ -15035,12 +15395,12 @@
 },
 {
 "date": "2027-03-18",
-"time": "20:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270319T000000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270319T011500Z"
 },
 {
 "date": "2027-03-18",
@@ -15080,12 +15440,12 @@
 },
 {
 "date": "2027-03-19",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270320T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270319T190000Z"
 },
 {
 "date": "2027-03-19",
@@ -15135,11 +15495,11 @@
 {
 "date": "2027-03-20",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270320T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270320T190000Z"
 },
 {
 "date": "2027-03-20",
@@ -15207,11 +15567,11 @@
 {
 "date": "2027-03-21",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270321T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270321T190000Z"
 },
 {
 "date": "2027-03-21",
@@ -15265,7 +15625,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270323T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270323T000000Z"
 },
 {
 "date": "2027-03-22",
@@ -15301,7 +15661,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270324T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270324T000000Z"
 },
 {
 "date": "2027-03-23",
@@ -15323,12 +15683,12 @@
 },
 {
 "date": "2027-03-24",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270325T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270324T160000Z"
 },
 {
 "date": "2027-03-24",
@@ -15359,12 +15719,12 @@
 },
 {
 "date": "2027-03-25",
-"time": "20:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270326T000000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270326T011500Z"
 },
 {
 "date": "2027-03-25",
@@ -15404,12 +15764,12 @@
 },
 {
 "date": "2027-03-26",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270327T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270326T190000Z"
 },
 {
 "date": "2027-03-26",
@@ -15459,11 +15819,11 @@
 {
 "date": "2027-03-27",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270327T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270327T190000Z"
 },
 {
 "date": "2027-03-27",
@@ -15531,11 +15891,11 @@
 {
 "date": "2027-03-28",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270328T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270328T190000Z"
 },
 {
 "date": "2027-03-28",
@@ -15589,7 +15949,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270330T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270330T000000Z"
 },
 {
 "date": "2027-03-29",
@@ -15649,12 +16009,21 @@
 },
 {
 "date": "2027-03-30",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270330T190000Z"
+},
+{
+"date": "2027-03-30",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270331T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270331T000000Z"
 },
 {
 "date": "2027-03-31",
@@ -15676,12 +16045,21 @@
 },
 {
 "date": "2027-03-31",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270401T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270331T160000Z"
+},
+{
+"date": "2027-03-31",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270331T210000Z"
 },
 {
 "date": "2027-04-01",
@@ -15712,6 +16090,15 @@
 },
 {
 "date": "2027-04-01",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270401T154500Z"
+},
+{
+"date": "2027-04-01",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -15732,12 +16119,12 @@
 },
 {
 "date": "2027-04-01",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270402T010000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270402T011500Z"
 },
 {
 "date": "2027-04-02",
@@ -15797,12 +16184,12 @@
 },
 {
 "date": "2027-04-02",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270403T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270402T190000Z"
 },
 {
 "date": "2027-04-03",
@@ -15852,11 +16239,11 @@
 {
 "date": "2027-04-03",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270403T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270403T190000Z"
 },
 {
 "date": "2027-04-04",
@@ -15924,11 +16311,20 @@
 {
 "date": "2027-04-04",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270404T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270404T190000Z"
+},
+{
+"date": "2027-04-04",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270404T230000Z"
 },
 {
 "date": "2027-04-05",
@@ -15992,7 +16388,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270406T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270406T000000Z"
 },
 {
 "date": "2027-04-06",
@@ -16043,12 +16439,21 @@
 },
 {
 "date": "2027-04-06",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270406T190000Z"
+},
+{
+"date": "2027-04-06",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270407T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270407T000000Z"
 },
 {
 "date": "2027-04-07",
@@ -16070,12 +16475,21 @@
 },
 {
 "date": "2027-04-07",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270408T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270407T160000Z"
+},
+{
+"date": "2027-04-07",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270407T210000Z"
 },
 {
 "date": "2027-04-08",
@@ -16106,6 +16520,15 @@
 },
 {
 "date": "2027-04-08",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270408T154500Z"
+},
+{
+"date": "2027-04-08",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -16126,12 +16549,12 @@
 },
 {
 "date": "2027-04-08",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270409T010000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270409T011500Z"
 },
 {
 "date": "2027-04-09",
@@ -16191,12 +16614,12 @@
 },
 {
 "date": "2027-04-09",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270410T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270409T190000Z"
 },
 {
 "date": "2027-04-10",
@@ -16246,11 +16669,11 @@
 {
 "date": "2027-04-10",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270410T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270410T190000Z"
 },
 {
 "date": "2027-04-11",
@@ -16318,11 +16741,20 @@
 {
 "date": "2027-04-11",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270411T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270411T190000Z"
+},
+{
+"date": "2027-04-11",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270411T230000Z"
 },
 {
 "date": "2027-04-12",
@@ -16386,7 +16818,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270413T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270413T000000Z"
 },
 {
 "date": "2027-04-13",
@@ -16437,12 +16869,21 @@
 },
 {
 "date": "2027-04-13",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270413T190000Z"
+},
+{
+"date": "2027-04-13",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270414T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270414T000000Z"
 },
 {
 "date": "2027-04-14",
@@ -16464,12 +16905,21 @@
 },
 {
 "date": "2027-04-14",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270415T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270414T160000Z"
+},
+{
+"date": "2027-04-14",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270414T210000Z"
 },
 {
 "date": "2027-04-15",
@@ -16500,6 +16950,15 @@
 },
 {
 "date": "2027-04-15",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270415T154500Z"
+},
+{
+"date": "2027-04-15",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -16520,12 +16979,12 @@
 },
 {
 "date": "2027-04-15",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270416T010000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270416T011500Z"
 },
 {
 "date": "2027-04-16",
@@ -16585,12 +17044,12 @@
 },
 {
 "date": "2027-04-16",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270417T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270416T190000Z"
 },
 {
 "date": "2027-04-17",
@@ -16640,11 +17099,11 @@
 {
 "date": "2027-04-17",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270417T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270417T190000Z"
 },
 {
 "date": "2027-04-18",
@@ -16712,11 +17171,20 @@
 {
 "date": "2027-04-18",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270418T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270418T190000Z"
+},
+{
+"date": "2027-04-18",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270418T230000Z"
 },
 {
 "date": "2027-04-19",
@@ -16780,7 +17248,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270420T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270420T000000Z"
 },
 {
 "date": "2027-04-20",
@@ -16831,12 +17299,21 @@
 },
 {
 "date": "2027-04-20",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270420T190000Z"
+},
+{
+"date": "2027-04-20",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270421T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270421T000000Z"
 },
 {
 "date": "2027-04-21",
@@ -16858,12 +17335,21 @@
 },
 {
 "date": "2027-04-21",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270422T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270421T160000Z"
+},
+{
+"date": "2027-04-21",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270421T210000Z"
 },
 {
 "date": "2027-04-22",
@@ -16894,6 +17380,15 @@
 },
 {
 "date": "2027-04-22",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270422T154500Z"
+},
+{
+"date": "2027-04-22",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -16914,12 +17409,12 @@
 },
 {
 "date": "2027-04-22",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270423T010000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270423T011500Z"
 },
 {
 "date": "2027-04-23",
@@ -16979,12 +17474,12 @@
 },
 {
 "date": "2027-04-23",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270424T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270423T190000Z"
 },
 {
 "date": "2027-04-24",
@@ -17034,11 +17529,11 @@
 {
 "date": "2027-04-24",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270424T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270424T190000Z"
 },
 {
 "date": "2027-04-25",
@@ -17106,11 +17601,20 @@
 {
 "date": "2027-04-25",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270425T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270425T190000Z"
+},
+{
+"date": "2027-04-25",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270425T230000Z"
 },
 {
 "date": "2027-04-26",
@@ -17174,7 +17678,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270427T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270427T000000Z"
 },
 {
 "date": "2027-04-27",
@@ -17225,12 +17729,21 @@
 },
 {
 "date": "2027-04-27",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270427T190000Z"
+},
+{
+"date": "2027-04-27",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270428T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270428T000000Z"
 },
 {
 "date": "2027-04-28",
@@ -17252,12 +17765,21 @@
 },
 {
 "date": "2027-04-28",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270429T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270428T160000Z"
+},
+{
+"date": "2027-04-28",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270428T210000Z"
 },
 {
 "date": "2027-04-29",
@@ -17288,6 +17810,15 @@
 },
 {
 "date": "2027-04-29",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270429T154500Z"
+},
+{
+"date": "2027-04-29",
 "time": "14:30",
 "endTime": "17:15",
 "title": "Marketing Strategy (MKBU 4441)",
@@ -17308,12 +17839,12 @@
 },
 {
 "date": "2027-04-29",
-"time": "21:00",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "l1ur80v7mnr5ts322oe5u5pi4k_20270430T010000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270430T011500Z"
 },
 {
 "date": "2027-04-30",
@@ -17373,12 +17904,12 @@
 },
 {
 "date": "2027-04-30",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270501T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270430T190000Z"
 },
 {
 "date": "2027-05-01",
@@ -17428,11 +17959,11 @@
 {
 "date": "2027-05-01",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "19:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270501T190000Z"
+"gid": "cbcbs4kvcgpk056vs9jbue72f4_20270501T190000Z"
 },
 {
 "date": "2027-05-02",
@@ -17500,11 +18031,20 @@
 {
 "date": "2027-05-02",
 "time": "15:00",
-"endTime": "23:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "1dqjgd210v6id3of332lupq7gk_20270502T190000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270502T190000Z"
+},
+{
+"date": "2027-05-02",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270502T230000Z"
 },
 {
 "date": "2027-05-03",
@@ -17568,7 +18108,7 @@
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270504T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270504T000000Z"
 },
 {
 "date": "2027-05-04",
@@ -17619,12 +18159,21 @@
 },
 {
 "date": "2027-05-04",
+"time": "15:00",
+"endTime": "17:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "6evj0fdsqr0920lgr8jbrq0eo0_20270504T190000Z"
+},
+{
+"date": "2027-05-04",
 "time": "20:00",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270505T000000Z"
+"gid": "bf0h0ad9bavp22sj78ocjb5sas_20270505T000000Z"
 },
 {
 "date": "2027-05-05",
@@ -17646,12 +18195,21 @@
 },
 {
 "date": "2027-05-05",
-"time": "20:00",
-"endTime": "23:00",
+"time": "12:00",
+"endTime": "16:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270506T000000Z"
+"gid": "h24p0gmo7freses2utul5i5tkk_20270505T160000Z"
+},
+{
+"date": "2027-05-05",
+"time": "17:00",
+"endTime": "19:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "mli397furi0t3kvq7mf5vjeh80_20270505T210000Z"
 },
 {
 "date": "2027-05-05",
@@ -17691,12 +18249,21 @@
 },
 {
 "date": "2027-05-06",
-"time": "20:00",
+"time": "11:45",
+"endTime": "13:45",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "geig9hauamdttcedptir2uaeh4_20270506T154500Z"
+},
+{
+"date": "2027-05-06",
+"time": "21:15",
 "endTime": "23:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270507T000000Z"
+"gid": "ptrvcq4pnft238vm4k0gukcffk_20270507T011500Z"
 },
 {
 "date": "2027-05-07",
@@ -17736,12 +18303,12 @@
 },
 {
 "date": "2027-05-07",
-"time": "20:00",
-"endTime": "23:00",
+"time": "15:00",
+"endTime": "18:00",
 "title": "AI Business Work",
 "category": "Work",
 "src": "gcal",
-"gid": "9ol8aoo1164u8ude4j44al6cbo_20270508T000000Z"
+"gid": "35217v1dmnkn3uif57p49j0v58_20270507T190000Z"
 }
 ]
 }
