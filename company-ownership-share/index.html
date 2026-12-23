@@ -78,10 +78,11 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 .news ol{list-style:none;margin:0;padding:0}
 .news li{border-top:1px solid var(--line)}
 .news button{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:baseline;width:100%;text-align:left;background:none;border:0;padding:14px 0}
+.news li>a{display:inline-block;margin:-8px 0 8px 122px;padding:6px 0;font-size:14px}
 .news strong{font:700 20px Sora,sans-serif;white-space:nowrap}.news .up{color:#4ade80}.news .dn{color:#ff8f8f}
 .news b{display:block;font-weight:600;font-size:17px;line-height:1.35}.news button:hover b{color:var(--sky)}
 .news span span{display:block;color:var(--mute);font-size:14px;margin-top:3px}
-@media(max-width:600px){.news button{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(max-width:600px){.news button{grid-template-columns:minmax(0,1fr);gap:4px}.news li>a{margin-left:0}}
 </style>
 <section class="wrap" id="newsWrap" hidden><div class="news"><h2>5 big moves today</h2><p id="newsDay"></p><ol id="news"></ol></div></section>
 
@@ -193,7 +194,7 @@ addEventListener('hashchange',route);
 const base='';fetch(base+'news.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   if(!d.items?.length)return;const [y,mo,k]=d.updated.split('-');
   $('newsDay').textContent='From the latest closing prices and SEC filings. Updated '+new Date(y,mo-1,k).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+'.';
-  $('news').innerHTML=d.items.map(x=>`<li><button data-go="${esc(x.s)}"><strong class="${x.n.startsWith('-')?'dn':'up'}">${esc(x.n)}</strong><span><b>${esc(x.h)}</b><span>${esc(x.t)}</span></span></button></li>`).join('');
+  $('news').innerHTML=d.items.map(x=>`<li><button data-go="${esc(x.s)}"><strong class="${x.n.startsWith('-')?'dn':'up'}">${esc(x.n)}</strong><span><b>${esc(x.h)}</b><span>${esc(x.t)}</span></span></button><a href="${x.u?'https://www.sec.gov/Archives/edgar/data/'+esc(x.u):'https://www.nasdaq.com/market-activity/stocks/'+esc(x.s.toLowerCase().replace('-','.'))}" target="_blank" rel="noopener">${x.u?'See the SEC filing':'Check the price on Nasdaq'}</a></li>`).join('');
   $('newsWrap').querySelector('h2').textContent=d.items.length+' big moves today';$('newsWrap').hidden=false;
 }).catch(()=>{});
 $('news').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b||!find(b.dataset.go))return;const s=b.dataset.go;$('q').value='';$('ex').value='';list();setHash(s.toLowerCase());pick(s);$('list').querySelector(`[data-s="${s}"]`)?.scrollIntoView({block:'start'})});
