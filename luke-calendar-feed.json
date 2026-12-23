@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T04:14:25+00:00",
+"updated": "2026-12-23T04:21:39+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-05-07",
@@ -10612,11 +10612,11 @@
 "date": "2026-12-25",
 "time": "",
 "endTime": "",
-"title": "Christmas Day in Boston w/ Dad's side",
-"category": "Holiday",
+"title": "In Gloucester",
+"category": "Personal",
 "src": "gcal",
 "gid": "j689ia2et63rhvqeulqc3262ug",
-"location": "Boston"
+"location": "Gloucester, MA"
 },
 {
 "date": "2026-12-26",
@@ -10671,6 +10671,16 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "oeu31dusn75prgebq7tlcsehig",
+"location": "Gloucester, MA"
+},
+{
+"date": "2026-12-26",
+"time": "",
+"endTime": "",
+"title": "In Gloucester",
+"category": "Personal",
+"src": "gcal",
+"gid": "j689ia2et63rhvqeulqc3262ug",
 "location": "Gloucester, MA"
 },
 {
@@ -10746,6 +10756,16 @@
 "gid": "083lv50i27gtjtbdolavo0qkh8"
 },
 {
+"date": "2026-12-27",
+"time": "",
+"endTime": "",
+"title": "In Gloucester",
+"category": "Personal",
+"src": "gcal",
+"gid": "j689ia2et63rhvqeulqc3262ug",
+"location": "Gloucester, MA"
+},
+{
 "date": "2026-12-28",
 "time": "10:00",
 "endTime": "11:00",
@@ -10791,6 +10811,24 @@
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20261229T010000Z"
 },
 {
+"date": "2026-12-28",
+"time": "",
+"endTime": "",
+"title": "Back to NYC",
+"category": "Personal",
+"src": "gcal",
+"gid": "upd23fg3kf9sklunk1e120kabk"
+},
+{
+"date": "2026-12-29",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20261229T145500Z"
+},
+{
 "date": "2026-12-29",
 "time": "10:00",
 "endTime": "11:00",
@@ -10819,6 +10857,15 @@
 },
 {
 "date": "2026-12-30",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20261230T145500Z"
+},
+{
+"date": "2026-12-30",
 "time": "11:00",
 "endTime": "11:30",
 "title": "Shower",
@@ -10834,6 +10881,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20261231T010000Z"
+},
+{
+"date": "2026-12-31",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20261231T145500Z"
 },
 {
 "date": "2026-12-31",
@@ -10861,6 +10917,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270101T010000Z"
+},
+{
+"date": "2027-01-01",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270101T145500Z"
 },
 {
 "date": "2027-01-01",
@@ -10897,6 +10962,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "9ol8aoo1164u8ude4j44al6cbo_20270102T010000Z"
+},
+{
+"date": "2027-01-02",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270102T145500Z"
 },
 {
 "date": "2027-01-02",
@@ -10942,6 +11016,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "1dqjgd210v6id3of332lupq7gk_20270102T200000Z"
+},
+{
+"date": "2027-01-03",
+"time": "09:55",
+"endTime": "10:00",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "0vuqc8pa5726cuebas7r28cuf4_20270103T145500Z"
 },
 {
 "date": "2027-01-03",
