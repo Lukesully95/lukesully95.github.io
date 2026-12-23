@@ -183,7 +183,7 @@ const EMAIL='lukechristophersullivan@gmail.com';
 let last=null,unlocked=false,profile=null,aiState=null;
 try{unlocked=localStorage.getItem('aeo-unlocked')==='1'}catch(e){}
 const gradeOf=s=>s>=85?'A':s>=70?'B':s>=55?'C':s>=40?'D':'F';
-const verdict=s=>s>=85?'Your site is built for AI. Keep it that way.':s>=70?'Solid, with a few gaps AI will notice.':s>=55?'AI can read you, but you\'re leaving a lot on the table.':s>=40?'AI is struggling to understand your site.':'Your site is hard for AI to read, so it\'s easy to skip you.';
+const verdict=s=>s>=85?'AI can read your site really well.':s>=70?'Solid, with a few gaps AI will notice.':s>=55?'AI can read you, but you\'re leaving a lot on the table.':s>=40?'AI is struggling to understand your site.':'Your site is hard for AI to read, so it\'s easy to skip you.';
 function ring(score){
   const r=74,c=2*Math.PI*r,off=c*(1-score/100);
   return `<div class="ring"><svg width="170" height="170" viewBox="0 0 170 170"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient></defs><circle cx="85" cy="85" r="${r}" fill="none" stroke="#0a1630" stroke-width="14"/><circle cx="85" cy="85" r="${r}" fill="none" stroke="url(#rg)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${off}"/></svg><div class="num"><div><b>${score}</b><small>out of 100</small></div></div></div>`;
