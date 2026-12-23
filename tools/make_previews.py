@@ -15,7 +15,7 @@ PORT = 8799
 
 SITES = [
     # (page to shoot, html file holding the og tags, image path, extra css, wait ms)
-    ("portfolio/", "portfolio/index.html", "portfolio/og.jpg", "", 4000),
+    ("luke-sullivan-resume.html", "luke-sullivan-resume.html", "resume-og.jpg", ".scroll-indicator{display:none!important}", 4000),
     ("2x-ai/index.html", "2x-ai/index.html", "2x-ai/og2.jpg",
      ".sidenav{display:none!important}.hero{padding-top:44px!important}.proof{display:none!important}", 2500),
     ("ai-popularity-tracker/index.html", "ai-popularity-tracker/index.html", "ai-popularity-tracker/og2.jpg",
@@ -55,7 +55,7 @@ def main():
             if css:
                 pg.add_style_tag(content=css)
             pg.wait_for_timeout(wait)
-            tmp = f"/tmp/preview-{os.path.basename(os.path.dirname(img_path))}.png"
+            tmp = f"/tmp/preview-{os.path.basename(img_path)}.png"
             pg.screenshot(path=tmp)
             pg.close()
             dest = os.path.join(OUT, img_path)

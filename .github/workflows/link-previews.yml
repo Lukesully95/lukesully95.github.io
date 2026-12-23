@@ -6,10 +6,9 @@ on:
   push:
     branches: [main]
     paths:
-      - 'portfolio/**'
+      - 'luke-sullivan-resume.html'
       - '2x-ai/**'
       - 'ai-popularity-tracker/**'
-      - '!portfolio/og.jpg'
       - '!2x-ai/og2.jpg'
       - '!ai-popularity-tracker/og2.jpg'
   schedule:
@@ -44,7 +43,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add portfolio/og.jpg portfolio/index.html 2x-ai/og2.jpg 2x-ai/index.html ai-popularity-tracker/og2.jpg ai-popularity-tracker/index.html
+          git add resume-og.jpg luke-sullivan-resume.html 2x-ai/og2.jpg 2x-ai/index.html ai-popularity-tracker/og2.jpg ai-popularity-tracker/index.html
           git diff --staged --quiet && exit 0
           git commit -m "link previews: $(date -u '+%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

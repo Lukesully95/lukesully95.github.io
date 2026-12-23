@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Luke Sullivan | Portfolio</title>
+  <meta name="description" content="Luke Sullivan. Marketing, sales, operations and AI. Fordham Gabelli, Class of 2027.">
+  <meta property="og:type" content="website"><meta property="og:url" content="https://lukesully95.github.io/luke-sullivan-resume.html">
+  <meta property="og:title" content="Luke Sullivan | Portfolio">
+  <meta property="og:description" content="Luke Sullivan. Marketing, sales, operations and AI. Fordham Gabelli, Class of 2027.">
+  <meta property="og:image" content="https://lukesully95.github.io/resume-og.jpg?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lukesully95.github.io/resume-og.jpg?v=1">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -20,7 +26,7 @@
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; background: #06163a; }
 
     body {
       background: linear-gradient(180deg, #0c2a66, #06163a) fixed;
@@ -690,6 +696,19 @@
     .proj-link:hover, .proj-link:focus-visible { text-decoration: underline; }
     @media (max-width: 900px) { .proj-grid { grid-template-columns: 1fr; } }
     @media (max-width: 480px) { nav .nav-logo { display: none; } nav .nav-links { width: 100%; justify-content: space-between; gap: 0; } nav .nav-links a { font-size: 0.66rem; letter-spacing: 0.02em; } }
+  
+    /* MERGED LAYOUT: sections alternate dark and navy, cards take the opposite */
+    #experience, #skills, #acting, #contact { background: var(--navy); }
+    #projects, #certifications, #hobbies { background: var(--card); border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); }
+    #experience .exp-card, #skills .tech-pill { background: var(--card); }
+    #projects .skill-card, #certifications .acting-card, #hobbies .hobby-chip { background: var(--navy); }
+    .sub-title { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 700; margin: 3.5rem 0 1.4rem; }
+    #skills .skills-grid { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+    #skills .tech-grid { grid-template-columns: repeat(5, 1fr); }
+    .skill-card:nth-child(n+8)::after { background: linear-gradient(90deg, var(--teal), var(--purple)); }
+    .proj-link + .proj-link { margin-top: 0; padding-top: 0.4rem; }
+    section[id] { scroll-margin-top: 50px; }
+    @media (max-width: 900px) { #skills .tech-grid { grid-template-columns: repeat(2, 1fr); } }
   </style>
 </head>
 <body>
@@ -699,10 +718,10 @@
   <div class="nav-logo">LS</div>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#tech">Tech</a></li>
-    <li><a href="#experience">Experience</a></li>
+    <li><a href="#acting">Acting</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -750,7 +769,7 @@
   <div class="divider"></div>
   <div class="about-grid">
     <div class="about-text">
-      <p>I'm Luke Sullivan, a Global Business major with a concentration in Marketing at Fordham University Lincoln Center (Gabelli School of Business), carrying a <strong>3.5 GPA</strong>. I have a background spanning operations, sales, marketing, wealth management, nonprofit work, and the creative arts.</p>
+      <p>I'm Luke Sullivan, a Global Business major with a concentration in Marketing and digital media at Fordham University Lincoln Center (Gabelli School of Business), carrying a <strong>3.5 GPA</strong>. I have a background spanning operations, sales, marketing, wealth management, nonprofit work, and the creative arts.</p>
       <p>I thrive at the intersection of people and strategy, whether I'm prospecting on LinkedIn Sales Navigator, managing client relationships, or stepping in front of a camera. My experience runs from operations at Profound, an AI company, and sales and marketing at Harvey to wealth management at TwinFocus and philanthropy at the Christopher Reeve Foundation.</p>
       <p>I'm CRM certified, deeply curious about real estate, and always building AI tools that save real time, from automated daily briefings to live trackers and a custom calendar. At Fordham, I participated in the Ground Floor entrepreneurship project and took on a consulting challenge devising growth strategies for McCormick &amp; Company.</p>
       <p>Relevant coursework includes Statistics I &amp; II, Macroeconomics, Microeconomics, Finance, Calculus, Marketing Research, Managerial Accounting, Financial Accounting, Financial Management, Consumer Behavior, Information Systems, and Creating Marketing Visuals Using AI.</p>
@@ -781,31 +800,89 @@
   </div>
 </section>
 
-<!-- CERTIFICATIONS -->
-<section id="certifications" style="border-bottom:1px solid rgba(255,255,255,0.05)">
-  <div class="section-label">Certifications</div>
-  <h2 class="section-title">Credentials</h2>
-  <p class="section-sub">Recognized training and credentials.</p>
-  <div class="acting-grid">
-    <div class="acting-card">
-      <div class="acting-type">Certification</div>
-      <div class="acting-title">HubSpot Inbound Marketing</div>
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">Experience</div>
+  <h2 class="section-title">Where I've Made an Impact</h2>
+  <p class="section-sub">From AI startups to wealth management, a career built on range.</p>
+  <div class="exp-grid">
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Operations Intern</div>
+        <div class="exp-tag tag-ops">Operations</div>
+      </div>
+      <div class="exp-company">Profound</div>
+      <div class="exp-date">Jun &#8211; Aug 2026 &#183; New York, NY</div>
+      <div class="exp-desc">Earned all of Profound's certifications (including AEO Analytics and AEO Foundation) and graded other people's submissions. Built Claude and Profound tools my teammates used, flagged bugs and pitched ideas to engineering, worked on a finance project, and helped write job descriptions and interview plans for new roles.</div>
     </div>
-    <div class="acting-card">
-      <div class="acting-type">Certification</div>
-      <div class="acting-title">Profound AEO Analytics</div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">AI Builder</div>
+        <div class="exp-tag tag-ai">AI / Freelance</div>
+      </div>
+      <div class="exp-company">Freelance</div>
+      <div class="exp-desc">Build AI tools, websites, AI video ads, and automations for people outside work and school, and have been paid for several of them.</div>
     </div>
-    <div class="acting-card">
-      <div class="acting-type">Certification</div>
-      <div class="acting-title">AEO Foundation</div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Intern</div>
+        <div class="exp-tag tag-finance">Finance</div>
+      </div>
+      <div class="exp-company">Twin Focus Wealth Management</div>
+      <div class="exp-date">Jul &#8211; Aug 2025 &#183; Boston, MA</div>
+      <div class="exp-desc">Worked under real estate and portfolio management teams, gaining exposure to wealth management, investment strategy, and client relations.</div>
     </div>
-    <div class="acting-card">
-      <div class="acting-type">Certification</div>
-      <div class="acting-title">Marketing Engineering</div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Sales &amp; Marketing Intern</div>
+        <div class="exp-tag tag-ai">AI / Tech</div>
+      </div>
+      <div class="exp-company">Harvey AI</div>
+      <div class="exp-date">May &#8211; Jun 2025 &#183; New York, NY</div>
+      <div class="exp-desc">Interviewed sales reps to rethink the tech stack, ran customer funnel and competitive marketing analysis, and wrote ROI-focused marketing content.</div>
     </div>
-    <div class="acting-card">
-      <div class="acting-type">Certification</div>
-      <div class="acting-title">Agent Engineering</div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Sales Prospecting</div>
+        <div class="exp-tag tag-sales">Sales</div>
+      </div>
+      <div class="exp-company">HubSpot (under Sales Rep)</div>
+      <div class="exp-desc">Prospected leads using LinkedIn Sales Navigator, supporting a HubSpot sales representative.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Intern</div>
+        <div class="exp-tag tag-non">Nonprofit</div>
+      </div>
+      <div class="exp-company">Christopher Reeve Foundation</div>
+      <div class="exp-desc">Helped find prospects and organize events, supporting spinal cord injury research and advocacy efforts.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Dishwasher &amp; Dining Room Assistant</div>
+        <div class="exp-tag tag-hosp">Hospitality</div>
+      </div>
+      <div class="exp-company">Water Street Kitchen, Woods Hole</div>
+      <div class="exp-desc">Directly interacted with customers in a fast-paced restaurant environment.</div>
+    </div>
+  </div>
+  <h3 class="sub-title">Fordham Programs</h3>
+  <div class="exp-grid">
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Ground Floor Project</div>
+        <div class="exp-tag tag-ent">Entrepreneurship</div>
+      </div>
+      <div class="exp-company">Fordham University</div>
+      <div class="exp-desc">Developed and pitched a hypothetical company as part of a university entrepreneurship program.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Consulting Challenge</div>
+        <div class="exp-tag tag-con">Consulting</div>
+      </div>
+      <div class="exp-company">Fordham University &#183; McCormick &amp; Co.</div>
+      <div class="exp-desc">Collaborated with a team to devise strategies for McCormick &amp; Company to improve growth.</div>
     </div>
   </div>
 </section>
@@ -846,37 +923,59 @@
     <div class="skill-card proj-card">
       <div class="skill-emoji">&#127909;</div>
       <div class="skill-name">AI Video Ads</div>
-      <div class="skill-desc">Video ads made with AI, including a promo spot for the Long Strange Trip podcast.</div>
+      <div class="skill-desc">Video ads made with AI and Google Flow, including a promo spot for the Long Strange Trip podcast.</div>
       <a class="proj-link" href="https://lukesully95.github.io/2x-ai/long-strange-trip-ad.mp4" target="_blank" rel="noopener">Watch the ad &#8594;</a>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#128181;</div>
+      <div class="skill-name">Live Stock Tracker</div>
+      <div class="skill-desc">A password-protected site that refreshes live to track my stocks. Built with Excel and ChatGPT.</div>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#128197;</div>
+      <div class="skill-name">Custom Calendar</div>
+      <div class="skill-desc">My own calendar site that stays in sync with Google Calendar and my phone.</div>
+    </div>
+    <div class="skill-card proj-card">
+      <div class="skill-emoji">&#127916;</div>
+      <div class="skill-name">Watch Order Guides</div>
+      <div class="skill-desc">Public guides that put every Star Wars and Marvel movie and show in story order and update themselves.</div>
+      <a class="proj-link" href="https://star-wars-watch-guide.netlify.app" target="_blank" rel="noopener">Star Wars &#8594;</a>
+      <a class="proj-link" href="https://mcu-watch-guide.netlify.app" target="_blank" rel="noopener">Marvel &#8594;</a>
     </div>
   </div>
 </section>
 
 <!-- SKILLS -->
 <section id="skills">
-  <div class="section-label">My Skills</div>
-  <h2 class="section-title">A Diverse Toolkit</h2>
-  <p class="section-sub">For the modern professional, where strategy meets creativity.</p>
+  <div class="section-label">Skills</div>
+  <h2 class="section-title">What I Bring</h2>
+  <p class="section-sub">Where strategy meets creativity.</p>
   <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-emoji">&#129302;</div>
+      <div class="skill-name">AI Tools</div>
+      <div class="skill-desc">Claude &#183; ChatGPT &#183; AI-assisted data analysis &amp; workflow automation</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-emoji">&#128187;</div>
+      <div class="skill-name">Website Creation</div>
+      <div class="skill-desc">Designing and building websites with AI-powered tools</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-emoji">&#128172;</div>
+      <div class="skill-name">AEO</div>
+      <div class="skill-desc">Structuring content so AI answer engines can find it and cite it</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-emoji">&#128269;</div>
+      <div class="skill-name">SEO</div>
+      <div class="skill-desc">Creating and optimizing content to rank high in search results</div>
+    </div>
     <div class="skill-card">
       <div class="skill-emoji">&#128203;</div>
       <div class="skill-name">CRM</div>
       <div class="skill-desc">HubSpot certified &#183; pipeline management &amp; client tracking</div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-emoji">&#129302;</div>
-      <div class="skill-name">AI Tools</div>
-      <div class="skill-desc">ChatGPT &#183; AI-assisted data analysis &amp; workflow automation</div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-emoji">&#127968;</div>
-      <div class="skill-name">Real Estate</div>
-      <div class="skill-desc">Market analysis &#183; property research &amp; investment strategy</div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-emoji">&#129309;</div>
-      <div class="skill-name">Customer Service</div>
-      <div class="skill-desc">Direct client-facing roles with excellent communication</div>
     </div>
     <div class="skill-card">
       <div class="skill-emoji">&#127908;</div>
@@ -884,63 +983,18 @@
       <div class="skill-desc">Confident presenter and persuasive communicator</div>
     </div>
     <div class="skill-card">
-      <div class="skill-emoji">&#127916;</div>
-      <div class="skill-name">Acting &amp; Modeling</div>
-      <div class="skill-desc">Professional experience in commercials &amp; high fashion</div>
+      <div class="skill-emoji">&#129309;</div>
+      <div class="skill-name">Customer Service</div>
+      <div class="skill-desc">Direct client-facing roles with excellent communication</div>
     </div>
     <div class="skill-card">
-      <div class="skill-emoji">&#10084;&#65039;</div>
-      <div class="skill-name">Lovable</div>
-      <div class="skill-desc">Building web apps &amp; sites with AI-powered no-code development</div>
+      <div class="skill-emoji">&#127968;</div>
+      <div class="skill-name">Real Estate</div>
+      <div class="skill-desc">Market analysis &#183; property research &amp; investment strategy</div>
     </div>
   </div>
-</section>
-
-<!-- AI SKILLS -->
-<section id="ai">
-  <div class="section-label">AI Skills</div>
-  <h2 class="section-title">Building with AI</h2>
-  <p class="section-sub">Practical AI tools and projects I've built and use.</p>
-  <div class="ai-grid">
-    <div class="skill-card">
-      <div class="skill-emoji">&#128231;</div>
-      <div class="skill-name">Daily Briefing Email</div>
-      <div class="skill-desc">An automated AI briefing emailed to me every single day</div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-emoji">&#127909;</div>
-      <div class="skill-name">AI Video Making</div>
-      <div class="skill-desc">Producing AI-generated video ads and short-form content</div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-emoji">&#128197;</div>
-      <div class="skill-name">Custom Calendar</div>
-      <div class="skill-desc">Built a personalized calendar system to organize my schedule</div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-emoji">&#128187;</div>
-      <div class="skill-name">Website Creation</div>
-      <div class="skill-desc">Designing and building websites with AI-powered tools</div>
-    </div>
-  </div>
-</section>
-
-<!-- TECH -->
-<section id="tech">
-  <div class="section-label">Technical Skills</div>
-  <h2 class="section-title">Platforms &amp; Tools</h2>
-  <p class="section-sub">The tech I use every single day.</p>
+  <h3 class="sub-title">Tools I Use</h3>
   <div class="tech-grid">
-    <div class="tech-pill">
-      <div class="tech-icon">&#128202;</div>
-      <div class="tech-name">Microsoft Suite</div>
-      <div class="tech-desc">Excel, Word, PowerPoint &amp; Outlook</div>
-    </div>
-    <div class="tech-pill">
-      <div class="tech-icon">&#127760;</div>
-      <div class="tech-name">Google Suite</div>
-      <div class="tech-desc">Docs, Sheets, Slides &amp; Gemini</div>
-    </div>
     <div class="tech-pill">
       <div class="tech-icon">&#129504;</div>
       <div class="tech-name">Claude</div>
@@ -952,9 +1006,34 @@
       <div class="tech-desc">Prompt engineering &amp; workflow automation</div>
     </div>
     <div class="tech-pill">
+      <div class="tech-icon">&#128202;</div>
+      <div class="tech-name">Profound</div>
+      <div class="tech-desc">Building agents &amp; internal workflow tools</div>
+    </div>
+    <div class="tech-pill">
+      <div class="tech-icon">&#10084;&#65039;</div>
+      <div class="tech-name">Lovable</div>
+      <div class="tech-desc">Building web apps &amp; sites with AI</div>
+    </div>
+    <div class="tech-pill">
       <div class="tech-icon">&#128452;</div>
       <div class="tech-name">SQL</div>
       <div class="tech-desc">Data querying &amp; database management</div>
+    </div>
+    <div class="tech-pill">
+      <div class="tech-icon">&#128196;</div>
+      <div class="tech-name">Microsoft Suite</div>
+      <div class="tech-desc">Excel, Word, PowerPoint &amp; Outlook</div>
+    </div>
+    <div class="tech-pill">
+      <div class="tech-icon">&#127760;</div>
+      <div class="tech-name">Google Suite</div>
+      <div class="tech-desc">Docs, Sheets, Slides &amp; Gemini</div>
+    </div>
+    <div class="tech-pill">
+      <div class="tech-icon">&#128188;</div>
+      <div class="tech-name">LinkedIn</div>
+      <div class="tech-desc">Professional networking &amp; Sales Navigator</div>
     </div>
     <div class="tech-pill">
       <div class="tech-icon">&#128247;</div>
@@ -966,130 +1045,34 @@
       <div class="tech-name">TikTok</div>
       <div class="tech-desc">Short-form video &amp; trend marketing</div>
     </div>
-    <div class="tech-pill">
-      <div class="tech-icon">&#128188;</div>
-      <div class="tech-name">LinkedIn</div>
-      <div class="tech-desc">Professional networking &amp; Sales Navigator</div>
-    </div>
   </div>
 </section>
 
-<!-- HOBBIES -->
-<section id="hobbies">
-  <div class="section-label">My Hobbies</div>
-  <h2 class="section-title">Outside the Office</h2>
-  <p class="section-sub">What keeps me energized and inspired.</p>
-  <div class="hobbies-row">
-    <div class="hobby-chip"><span class="hobby-icon">&#127947;</span> Gym &amp; Fitness</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#127928;</span> Guitar</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#9917;</span> Soccer</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#127936;</span> Basketball</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#127934;</span> Tennis</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#9992;</span> Travel</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#127917;</span> Acting</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#129355;</span> Krav Maga</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#129355;</span> Taekwondo</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#127908;</span> Singing</div>
-    <div class="hobby-chip"><span class="hobby-icon">&#9971;</span> Golf</div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-label">Experience</div>
-  <h2 class="section-title">Where I've Made an Impact</h2>
-  <p class="section-sub">From AI startups to high fashion, a career built on range.</p>
-  <div class="exp-grid">
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Operations Intern</div>
-        <div class="exp-tag tag-ops">Operations</div>
-      </div>
-      <div class="exp-company">Profound</div>
-      <div class="exp-date">Jun &#8211; Aug 2026 &#183; New York, NY</div>
-      <div class="exp-desc">Earned all of Profound's certifications (including AEO Analytics and AEO Foundation) and graded other people's submissions. Built Claude and Profound tools my teammates used, flagged bugs and pitched ideas to engineering, worked on a finance project, and helped write job descriptions and interview plans for new roles.</div>
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-label">Certifications</div>
+  <h2 class="section-title">Credentials</h2>
+  <p class="section-sub">Recognized training and credentials.</p>
+  <div class="acting-grid">
+    <div class="acting-card">
+      <div class="acting-type">HubSpot Academy</div>
+      <div class="acting-title">HubSpot Inbound Marketing</div>
     </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">AI Builder</div>
-        <div class="exp-tag tag-ai">AI / Freelance</div>
-      </div>
-      <div class="exp-company">Freelance</div>
-      <div class="exp-desc">Build AI tools, websites, AI video ads, and automations for people outside work and school, and have been paid for several of them.</div>
+    <div class="acting-card">
+      <div class="acting-type">Certification</div>
+      <div class="acting-title">Profound AEO Analytics</div>
     </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Sales &amp; Marketing Intern</div>
-        <div class="exp-tag tag-ai">AI / Tech</div>
-      </div>
-      <div class="exp-company">Harvey AI</div>
-      <div class="exp-date">May &#8211; Jun 2025 &#183; New York, NY</div>
-      <div class="exp-desc">Interviewed sales reps to rethink the tech stack, ran customer funnel and competitive marketing analysis, and wrote ROI-focused marketing content.</div>
+    <div class="acting-card">
+      <div class="acting-type">Certification</div>
+      <div class="acting-title">AEO Foundation</div>
     </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Intern</div>
-        <div class="exp-tag tag-finance">Finance</div>
-      </div>
-      <div class="exp-company">Twin Focus Wealth Management</div>
-      <div class="exp-date">Jul &#8211; Aug 2025 &#183; Boston, MA</div>
-      <div class="exp-desc">Worked under real estate and portfolio management teams, gaining exposure to wealth management, investment strategy, and client relations.</div>
+    <div class="acting-card">
+      <div class="acting-type">Certification</div>
+      <div class="acting-title">Marketing Engineering</div>
     </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Intern</div>
-        <div class="exp-tag tag-non">Nonprofit</div>
-      </div>
-      <div class="exp-company">Christopher Reeve Foundation</div>
-      <div class="exp-desc">Helped find prospects and organize events, supporting spinal cord injury research and advocacy efforts.</div>
-    </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Sales Prospecting</div>
-        <div class="exp-tag tag-sales">Sales</div>
-      </div>
-      <div class="exp-company">HubSpot (under Sales Rep)</div>
-      <div class="exp-desc">Prospected leads using LinkedIn Sales Navigator, supporting a HubSpot sales representative.</div>
-    </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">AI-Powered Stock Analysis</div>
-        <div class="exp-tag tag-ind">Independent</div>
-      </div>
-      <div class="exp-company">Independent Project</div>
-      <div class="exp-desc">Built a password-protected website that refreshes live to track my stocks, using Excel and ChatGPT for data structuring and analysis.</div>
-    </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">AI Video Advertisement Creator</div>
-        <div class="exp-tag tag-ai">AI / Marketing</div>
-      </div>
-      <div class="exp-company">Independent Project</div>
-      <div class="exp-desc">Experienced in making AI video advertisements using Google Flow.</div>
-    </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Dishwasher &amp; Dining Room Assistant</div>
-        <div class="exp-tag tag-hosp">Hospitality</div>
-      </div>
-      <div class="exp-company">Water Street Kitchen, Woods Hole</div>
-      <div class="exp-desc">Directly interacted with customers in a fast-paced restaurant environment.</div>
-    </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Ground Floor Project</div>
-        <div class="exp-tag tag-ent">Entrepreneurship</div>
-      </div>
-      <div class="exp-company">Fordham University</div>
-      <div class="exp-desc">Developed and pitched a hypothetical company as part of a university entrepreneurship program.</div>
-    </div>
-    <div class="exp-card">
-      <div class="exp-header">
-        <div class="exp-role">Consulting Challenge</div>
-        <div class="exp-tag tag-con">Consulting</div>
-      </div>
-      <div class="exp-company">Fordham University &#183; McCormick &amp; Co.</div>
-      <div class="exp-desc">Collaborated with a team to devise strategies for McCormick &amp; Company to improve growth.</div>
+    <div class="acting-card">
+      <div class="acting-type">Certification</div>
+      <div class="acting-title">Agent Engineering</div>
     </div>
   </div>
 </section>
@@ -1128,6 +1111,26 @@
       <div class="acting-type">Commercial</div>
       <div class="acting-title">Liberty Bank</div>
     </div>
+  </div>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+  <div class="section-label">My Hobbies</div>
+  <h2 class="section-title">Outside the Office</h2>
+  <p class="section-sub">What keeps me energized and inspired.</p>
+  <div class="hobbies-row">
+    <div class="hobby-chip"><span class="hobby-icon">&#127947;</span> Gym &amp; Fitness</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#127928;</span> Guitar</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#9917;</span> Soccer</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#127936;</span> Basketball</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#127934;</span> Tennis</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#9992;</span> Travel</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#127917;</span> Acting</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#129355;</span> Krav Maga</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#129355;</span> Taekwondo</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#127908;</span> Singing</div>
+    <div class="hobby-chip"><span class="hobby-icon">&#9971;</span> Golf</div>
   </div>
 </section>
 
