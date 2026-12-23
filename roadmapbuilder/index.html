@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roadmap Builder: get a plan to get in | 2x AI</title>
+<meta name="description" content="Say what you want to get into and where you are now. Get a free step-by-step plan, what you are missing, and your honest odds.">
+<meta property="og:title" content="Roadmap Builder by 2x AI"><meta property="og:description" content="Say what you want to get into and where you are now. Get a free step-by-step plan, what you are missing, and your honest odds."><meta property="og:type" content="website"><meta name="theme-color" content="#05070d">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="icon-2x.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--deep:#05070d;--card:#0a1630;--line:#22406e;--ink:#fff;--soft:#dbe7f7;--mute:#a9c3e6;--blue:#2f74e8;--sky:#7cc4ff;--good:#5ee0b5;--part:#ffb454;--miss:#ff8fa3}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:linear-gradient(180deg,#0c2a66 0%,#06163a 55%,#05070d 100%) fixed;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.12;margin:0}p{margin:0}a{color:var(--sky);overflow-wrap:anywhere}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 20px;min-height:48px;font-weight:600;text-decoration:none}
+.btn:disabled{opacity:.6;cursor:wait}.btn.alt{background:none;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{border-bottom:1px solid var(--line);background:rgba(5,7,13,.6)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px Sora,sans-serif}
+.brand small{font:500 13px Inter,sans-serif;color:var(--mute);border-left:1px solid var(--line);padding-left:10px}
+nav .btn{padding:10px 16px;min-height:44px;font-size:14px;white-space:nowrap}
+</style>
+<nav><div class="wrap">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x=".5" y=".5" width="39" height="39" rx="10" fill="#05070d" stroke="#22406e"/><path d="M11 21 20 12l9 9" fill="none" stroke="#7cc4ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 30 20 21l9 9" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>2x AI <small>Roadmap Builder</small></div>
+  <button class="btn alt" id="new">New plan</button>
+</div></nav>
+
+<style>
+header{padding:44px 0 38px}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800;max-width:19ch}
+header .lead{color:var(--mute);font-size:17px;margin:14px 0 24px;max-width:58ch}
+form{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.6vw,28px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px clamp(20px,3vw,40px)}
+form h2{font-size:21px;margin-bottom:2px}.col{display:grid;gap:14px;align-content:start}
+label,.lb{display:block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:6px}
+input,select,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;font-size:16px}
+textarea{min-height:190px;resize:vertical;display:block}::placeholder{color:#8aa5cd}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
+.seg button{background:none;border:0;border-radius:9px;min-height:44px;padding:6px;font-weight:600;color:var(--mute)}.seg [aria-pressed=true]{background:#17408c;color:#fff}
+.end{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}.age{display:flex;align-items:center;gap:10px;margin:0;min-height:44px;font-size:15px;flex:1 0 100%;cursor:pointer}.age input{width:22px;height:22px;min-height:0;padding:0;margin:0;accent-color:var(--sky)}.end p{font-size:14px;color:var(--mute);flex:1 1 300px}
+#saved{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center;color:var(--mute);font-size:14px}
+#saved button{border:1px solid var(--line);border-radius:99px;padding:10px 14px;min-height:44px;color:var(--soft);background:rgba(5,7,13,.45)}
+#saved [aria-current=true]{border-color:var(--sky)}
+@media(max-width:760px){form{grid-template-columns:minmax(0,1fr)}header{padding-top:30px}}
+@media(max-width:480px){.brand small{display:none}}
+</style>
+<header><div class="wrap">
+  <h1>Say where you want to be. Get the way there.</h1>
+  <p class="lead">Tell it where you are now and what you want to get into. It looks up what they really want and builds your plan.</p>
+  <form id="form" autocomplete="off">
+    <div class="col"><h2>Where you want to be</h2>
+      <div><span class="lb" id="kl">I want to get into a</span><div class="seg" role="group" aria-labelledby="kl"><button type="button" data-k="job">Job</button><button type="button" data-k="school">School</button><button type="button" data-k="club">Club</button><button type="button" data-k="other">Other</button></div></div>
+      <div><label for="target" id="tl">Which one?</label><input id="target" maxlength="160" required></div>
+      <div class="two"><div><label for="when">When?</label><input id="when" maxlength="60" placeholder="By June 2027"></div>
+      <div><label for="hours">Time per week</label><select id="hours"><option>2 to 4 hours</option><option selected>5 to 10 hours</option><option>10 to 20 hours</option><option>20 or more hours</option></select></div></div>
+    </div>
+    <div class="col"><h2>Where you are now</h2>
+      <div><label for="stage">Stage</label><select id="stage"><option>High school senior, 18 or older</option><option>Gap year</option><option>College, first or second year</option><option selected>College, third or fourth year</option><option>Graduate school</option><option>Recent graduate</option><option>Working</option><option>Changing careers</option><option>Not working right now</option></select></div>
+      <div><label for="me">Your credentials and anything that matters</label><textarea id="me" maxlength="5000" required placeholder="School and major, GPA or test scores, jobs, skills, projects, awards, people you know there. The more real detail, the better the plan. You can paste a resume."></textarea></div>
+    </div>
+    <div class="end"><label class="age"><input type="checkbox" id="adult" required> I'm 18 or older</label><button class="btn" id="go">Build my plan</button><p>Leave out names, contact info and anything private. Google's AI writes the plan, and Google may keep and review what you type. Your plans are saved only in this browser.</p></div>
+  </form>
+  <div id="saved"></div>
+</div></header>
+
+<style>
+main{background:var(--deep);border-top:1px solid var(--line);padding:40px 0 60px;min-height:360px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:end}#del{min-width:92px}.head h2{font-size:clamp(26px,3.8vw,40px);max-width:24ch}.head div:last-child{display:flex;flex-wrap:wrap;gap:8px}
+.sum{color:var(--soft);max-width:72ch;margin:16px 0 26px;font-size:17px}
+.odds{background:linear-gradient(120deg,#17408c,#0e2a63);border-radius:18px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(20px,4vw,48px)}
+.odds h3{font-size:16px;color:var(--soft);margin-bottom:6px}.odds strong{display:block;font:800 clamp(27px,4.4vw,46px)/1.1 Sora,sans-serif}.odds .rng{color:var(--soft);min-height:1.55em}
+.tr{height:12px;border-radius:9px;background:#071a42;position:relative;overflow:hidden;margin-top:12px}.tr i{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--sky)}.af .tr i{background:var(--good)}
+.odds .why{grid-column:1/-1;border-top:1px solid #3a62a8;padding-top:16px;color:var(--soft)}.why p+p{margin-top:8px}.why p{max-width:85ch}
+.first{margin:26px 0 0;border:1px solid var(--sky);border-radius:16px;padding:18px 22px}.first h3{font-size:18px;margin-bottom:6px}
+.s{margin-top:44px}.s>h3{font-size:clamp(22px,2.8vw,29px);margin-bottom:6px}.s>p{color:var(--mute);max-width:70ch;margin-bottom:14px}
+.g{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1fr);gap:6px 22px;padding:14px 0;border-top:1px solid var(--line)}.g b{font-weight:600}.g p{color:var(--soft)}
+.st{font-weight:600;color:var(--c)}.st::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;background:var(--c);margin-right:8px}
+.bar{height:10px;border-radius:9px;background:#12295a;overflow:hidden;margin:6px 0 20px}.bar i{display:block;height:100%;background:var(--good);transition:width .25s}
+.ph{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:16px}.ph summary{cursor:pointer;min-height:48px;padding:14px 20px;background:#12295a;font:600 18px/1.3 Sora,sans-serif;display:flex;flex-wrap:wrap;gap:4px 16px}.ph summary::before,.res summary::before{content:"+";color:var(--sky);width:14px}details[open]>summary::before{content:"\2212"}summary::-webkit-details-marker{display:none}.ph summary span{margin-left:auto}.res{margin-top:44px;border-top:1px solid var(--line)}.res summary{cursor:pointer;display:flex;gap:16px;align-items:center;min-height:56px;font:600 18px Sora,sans-serif}.ph summary span{font:400 15px Inter,sans-serif;color:var(--mute)}
+.step{display:grid;grid-template-columns:26px minmax(0,1fr);gap:4px 14px;padding:16px 20px;border-top:1px solid var(--line);cursor:pointer;margin:0;font-weight:400;font-size:16px}.step input{width:24px;height:24px;min-height:0;margin:1px 0 0;accent-color:var(--good);padding:0}
+.step b{font-weight:600;color:#fff}.step span{display:block;color:var(--soft);margin-top:3px}.step small{display:block;color:var(--mute);font-size:14px;margin-top:5px}.step:has(:checked) b{text-decoration:line-through;color:var(--mute)}
+.key{display:inline-block;background:var(--good);color:#04251a;border-radius:6px;padding:0 8px;font-size:13px;font-weight:600;margin-left:8px;text-decoration:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 44px}
+ul{margin:0;padding-left:18px;color:var(--soft)}li{margin:8px 0}
+.wait{max-width:60ch;display:grid;gap:14px;justify-items:start}.wait h2{font-size:clamp(24px,3.4vw,34px)}.wait p{color:var(--mute)}
+.load{width:100%;height:6px;border-radius:9px;background:#12295a;overflow:hidden}.load::after{content:"";display:block;height:100%;width:35%;border-radius:9px;background:var(--sky);animation:mv 1.6s ease-in-out infinite alternate}@keyframes mv{to{transform:translateX(186%)}}
+.stair{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end;margin-top:26px}.stair div{background:linear-gradient(180deg,var(--a),#0a1630);border-radius:14px 14px 0 0;padding:16px;height:var(--h)}.stair b{font:700 17px/1.25 Sora,sans-serif;display:block;margin-bottom:6px}.stair p{color:var(--soft);font-size:15px}
+@media(max-width:700px){.g{grid-template-columns:minmax(0,1fr)}.stair{grid-template-columns:minmax(0,1fr)}.stair div{height:auto;border-radius:14px}}
+@media(max-width:480px){.odds{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);background:var(--deep);color:var(--mute);font-size:14px;padding:26px 0}footer p{max-width:80ch;margin-bottom:8px}
+</style>
+<main><div class="wrap" id="out"></div></main>
+<footer><div class="wrap"><p>Plans and odds are written by AI. No plan can guarantee you get in. Check deadlines and requirements on the official site before you act on them.</p><p>2x AI is independent and isn't affiliated with any employer, school or club named here. For people 18 and over. Made by 2x AI, <a href="mailto:lukechristophersullivan@gmail.com">lukechristophersullivan@gmail.com</a>.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const whole=(s,n)=>{s=clip(s,2000);if(s.length<=n)return s;const c=s.slice(0,n),i=c.lastIndexOf('. ');return i>40?c.slice(0,i+1):c.replace(/\s\S*$/,'')+'...'};
+const clip=(s,n)=>String(s??'').trim().slice(0,n),arr=(a,n)=>Array.isArray(a)?a.slice(0,n):[],strs=(a,n,m)=>arr(a,n).map(x=>clip(x,m)).filter(Boolean);
+const ls={get:k=>{try{return JSON.parse(localStorage.getItem('2xr:'+k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem('2xr:'+k,JSON.stringify(v))}catch(e){}}};
+const API='https://2xai-aeo-grader.netlify.app/api/roadmap';
+const HINT={job:['Which job, and where?','Product marketer at a fast-growing startup in NYC'],school:['Which school or program?','NYU Stern, full-time MBA'],club:['Which club or group, and where?','The investment club at my college'],other:['What do you want to get into?','Techstars New York, a Fulbright, a club soccer team']};
+const BAND={long:['Long shot',10],reach:['Reach',30],possible:['Possible',52],strong:['Strong chance',76]},ORDER=Object.keys(BAND);
+const ST={have:['You have it','--good'],part:['Partly there','--part'],missing:['Missing','--miss']};
+let kind='job',plans=ls.get('plans')||{},cur='',busy=false,timer=0;
+
+/* ---- plans are saved in this browser only ---- */
+function save(id){plans[id].at=Date.now();ls.set('plans',plans)}
+function drop(id){delete plans[id];ls.set('plans',plans);cur='';chips();empty()}
+function chips(){const a=Object.entries(plans).sort((x,y)=>y[1].at-x[1].at);$('saved').innerHTML=a.length?'Your plans '+a.map(([id,p])=>`<button data-p="${esc(id)}" aria-current="${id===cur}">${esc(p.q.target)}</button>`).join(''):''}
+
+/* ---- form ---- */
+ls.get('adult')&&($('adult').checked=true);$('adult').onchange=e=>ls.set('adult',e.target.checked);
+const F=['target','when','hours','stage','me'];
+function setKind(k){kind=HINT[k]?k:'job';document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===kind));$('tl').textContent=HINT[kind][0];$('target').placeholder=HINT[kind][1]}
+const read=()=>({kind,...Object.fromEntries(F.map(f=>[f,$(f).value.trim()]))});
+function fill(q){setKind(q.kind);F.forEach(f=>{if(q[f]!=null)$(f).value=q[f]})}
+$('form').addEventListener('input',()=>ls.set('draft',read()));
+document.querySelector('.seg').onclick=e=>{const b=e.target.closest('[data-k]');if(b){setKind(b.dataset.k);ls.set('draft',read())}};
+
+/* ---- the AI runs on the server. The reply stays open while it works: blank lines, {step} notes, then {ok} or {error} ---- */
+const today=()=>new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+const KN={job:'job or role',school:'college, school or academic program',club:'club, society or group',other:'program, team or opportunity'};
+async function ask(q,done,step){
+  let res;try{res=await fetch(API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...q,done,adult:true})})}catch(e){throw{say:"Couldn't reach the server. Check your internet and try again."}}
+  if(res.status===429)throw{say:"That's a lot of plans at once. Wait a minute and try again."};
+  if(!res.ok||!res.body)throw{say:(await res.json().catch(()=>null))?.say||'Something went wrong. Try again.'};
+  const rd=res.body.getReader(),td=new TextDecoder();let buf='',out=null;
+  const line=l=>{if(!l.trim())return;let o;try{o=JSON.parse(l)}catch(e){return}if(o.step)step(o.step);else out=o};
+  for(;;){let x;try{x=await rd.read()}catch(e){break}if(x.done)break;buf+=td.decode(x.value,{stream:true});const a=buf.split('\n');buf=a.pop();a.forEach(line)}
+  line(buf);if(out?.ok)return out.ok;throw{code:out?.error,say:out?.say||'The connection dropped. Try again.'};
+}
+async function build(q,id){
+  if(busy)return;busy=true;$('go').disabled=true;const old=id&&plans[id]?[...new Set([...(plans[id].past||[]),...finished(plans[id])])]:[];
+  cur=id||'p'+Date.now().toString(36);chips();const mine=cur,t0=Date.now();let step='Looking up what they really look for';
+  $('out').innerHTML=`<div class="wait" role="status"><h2>Working out how to get you into ${esc(q.target)}</h2><div class="load"></div><p id="st"></p></div>`;
+  $('out').scrollIntoView({block:'start'});const tick=()=>{if($('st'))$('st').textContent=`${step}. ${Math.round((Date.now()-t0)/1000)} seconds so far. This can take a few minutes.`};tick();timer=setInterval(tick,1000);
+  let m='',hand=false;try{plans[mine]=await ask(q,old,s=>{step=s});save(mine)}catch(e){m=e?.say||'Something went wrong. Try again.';hand=['day_limit','rate_limited','no_key'].includes(e?.code)}
+  clearInterval(timer);busy=false;$('go').disabled=false;chips();
+  if(hand)handoff(q);else if(m){$('out').innerHTML=`<div class="wait" role="alert"><h2>No plan yet</h2><p>${esc(m)}</p><button class="btn" id="again">Try again</button></div>`;$('again').onclick=()=>build(q,id)}else render(mine);
+}
+// Visitors on a public link can't ask Claude from the page, so they get the whole request to paste into any AI
+const paste=q=>`Act as a blunt, practical coach and build me a plan. Today is ${today()}.
+
+My goal: get into this ${KN[q.kind]}: ${q.target}
+When: ${q.when||'as soon as realistic'}
+Time I have: ${q.hours} a week
+My stage: ${q.stage}
+About me: ${q.me}
+
+First, search the web for what they really look for at my stage: official requirements, deadlines, how people got in, and any reported acceptance rate. Link your sources, use official sites first, and never guess a fact.
+
+Then give me, in short plain sentences:
+1. My odds today and if I finish the plan: long shot, reach, possible or strong chance. Only add a percent range if you found a real acceptance rate, and say it's an estimate.
+2. The one thing to do in the next 48 hours.
+3. What they want next to what I have, partly have or am missing.
+4. A plan in 3 to 5 phases with dates. Each step says what to do, how, and how I know it's done. Mark the steps that matter most.
+5. Two or three other ways in.
+6. What else you need to know about me.`;
+function handoff(q){$('out').innerHTML=`<div class="wait" style="max-width:none"><h2>The site is maxed out right now</h2><p>It runs on free AI with a daily limit. You can try again later, or use your request yourself. Copy it and paste it into Claude or ChatGPT with web search on.</p><button class="btn" id="cp">Copy my request</button><textarea id="ptxt" readonly aria-label="Your request" style="min-height:300px"></textarea><p>Then open <a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a> or <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>.</p></div>`;
+  $('ptxt').value=paste(q);$('cp').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('ptxt').value);b.textContent='Copied'}catch(x){$('ptxt').select();b.textContent='Selected, now copy it'}setTimeout(()=>b.textContent='Copy my request',2500)}}
+const finished=p=>p.phases.flatMap((h,i)=>h.steps.filter((s,j)=>p.ok[i+'-'+j]).map(s=>s.do));
+
+/* ---- the plan ---- */
+const link=u=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">Source</a>`:'';
+const meter=(t,o,c)=>`<div class="${c}"><h3>${t}</h3><strong>${BAND[o.b][0]}</strong><p class="rng">${o.r?`Roughly ${o.r[0]} to ${o.r[1]}%`:''}</p><div class="tr"><i style="width:${o.r?Math.max(2,(o.r[0]+o.r[1])/2):BAND[o.b][1]}%"></i></div></div>`;
+function render(id){
+  const p=plans[id],r=p.r,opn=Math.max(0,p.phases.findIndex((h,i)=>h.steps.some((s,j)=>!p.ok[i+'-'+j])));cur=id;chips();
+  $('out').innerHTML=`<div class="head"><h2>Your plan for ${esc(r.name)}</h2><div><button class="btn" id="upd">Update my plan</button><button class="btn alt" id="copy">Copy</button><button class="btn alt" id="del">Delete</button></div></div>
+  <p class="sum">${esc(p.summary)}</p>
+  <section class="odds">${meter('Your odds today',p.today,'')}${meter('If you finish this plan',p.after,'af')}<div class="why"><p>${esc(p.why)}</p><p>${r.rate?`<b>Reported acceptance rate:</b> ${esc(r.rate.text)}${link(r.rate.url)} Your ranges are an AI estimate built from it, not a measured result.`:"It couldn't find an acceptance rate for this one, so you get a level and not a made-up percent. It's an AI estimate."}</p></div></section>
+  ${p.first?`<div class="first"><h3>Do this in the next 48 hours</h3><p>${esc(p.first)}</p></div>`:''}
+  <section class="s"><h3>The plan</h3><p id="cnt" aria-live="polite"></p><div class="bar"><i id="pb"></i></div>
+  ${p.phases.map((h,i)=>`<details class="ph" ${i===opn?'open':''}><summary>${esc(h.title)} <span>${esc(h.when)}</span></summary>${h.steps.map((s,j)=>`<label class="step"><input type="checkbox" id="s${i}-${j}" data-s="${i}-${j}" ${p.ok[i+'-'+j]?'checked':''}><div><b>${esc(s.do)}</b>${s.key?'<em class="key" style="font-style:normal">Biggest impact</em>':''}<span>${esc(s.how)}</span>${s.done?`<small>Done when: ${esc(s.done)}</small>`:''}</div></label>`).join('')}</details>`).join('')}</section>
+  <section class="s"><h3>You against what they want</h3>${p.gaps.map(g=>`<div class="g"><span class="st" style="--c:var(${ST[g.s][1]})">${ST[g.s][0]}</span><b>${esc(g.w)}</b><p>${esc(g.y)}</p></div>`).join('')}</section>
+  <div class="cols">${sec('Other ways in',p.backups.map(esc))}${sec('Add these for a better plan',p.tell.map(esc))}</div>
+  <details class="res"><summary>See the research and sources</summary><div class="cols">${sec('What they look for',r.wants.map(w=>`<b>${esc(w.what)}.</b> ${esc(w.detail)}${link(w.url)}`))}${sec('How people got in',r.paths.map(x=>esc(x.text)+link(x.url)))}${sec('Dates to know',r.dates.map(x=>esc(x.text)+link(x.url)))}${sec("What it couldn't find",r.gaps.map(esc))}</div>
+  ${sec('Built from',r.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`))}${p.entry?'<iframe id="sug" title="Google search suggestions" sandbox="allow-popups allow-popups-to-escape-sandbox" style="width:100%;height:64px;border:0;margin-top:20px;color-scheme:light"></iframe>':''}</details><p style="color:var(--mute);font-size:14px;margin-top:20px">Made ${esc(p.made)}.</p>`;
+  if(p.entry)$('sug').srcdoc='<base target="_blank">'+p.entry;
+  count();
+  $('upd').onclick=()=>{fill(p.q);editing=id;$('go').textContent='Rebuild my plan';$('form').scrollIntoView({block:'center'});$('me').focus({preventScroll:true})};
+  $('del').onclick=e=>{const b=e.currentTarget;if(b.dataset.y)return drop(id);b.dataset.y=1;b.textContent='Sure?';setTimeout(()=>{if(b.isConnected){delete b.dataset.y;b.textContent='Delete'}},4000)};
+  $('copy').onclick=async e=>{const b=e.currentTarget;const t=`My plan for ${r.name}\n\n${p.summary}\n\nNext 48 hours: ${p.first}\n`+p.phases.map(h=>`\n${h.title} (${h.when})\n`+h.steps.map(s=>`- ${s.do}. ${s.how}`).join('\n')).join('\n');try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(x){b.textContent="Couldn't copy"}setTimeout(()=>b.textContent='Copy',1800)};
+}
+const sec=(t,a)=>a.length?`<section class="s"><h3>${t}</h3><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul></section>`:'';
+function count(){const p=plans[cur],n=p.phases.reduce((a,h)=>a+h.steps.length,0),d=finished(p).length;$('cnt').textContent=d===n?'Every step is done. Update your plan to see where you stand now.':`${d} of ${n} steps done. When something big changes, update your plan and the odds get redone.`;$('pb').style.width=d/n*100+'%'}
+$('out').addEventListener('change',e=>{const k=e.target.dataset?.s;if(!k)return;plans[cur].ok[k]=e.target.checked;save(cur);count()});
+function empty(){$('out').innerHTML=`<h2 style="font-size:clamp(25px,3.4vw,36px)">What you get back</h2><div class="stair">${[['What they want','Real requirements, looked up with sources.','170px','#17408c'],['Your gaps','What you have and what you are missing.','210px','#1d55b5'],['Your steps','What to do, how, and by when.','250px','#2f74e8'],['Your odds','Where you stand now, and after the plan.','290px','#4b9bf0']].map(x=>`<div style="--h:${x[2]};--a:${x[3]}"><b>${x[0]}</b><p>${x[1]}</p></div>`).join('')}</div>`}
+
+let editing='';
+const reset=()=>{editing='';$('go').textContent='Build my plan'};
+$('form').onsubmit=e=>{e.preventDefault();const q=read();if(!q.target||!q.me||busy)return;const id=editing;reset();build(q,id)};
+$('saved').onclick=e=>{const b=e.target.closest('[data-p]');if(b&&!busy){reset();render(b.dataset.p);$('out').scrollIntoView({block:'start'})}};
+$('new').onclick=()=>{if(busy)return;reset();cur='';chips();empty();$('target').value='';ls.set('draft',read());$('form').scrollIntoView({block:'center'});$('target').focus({preventScroll:true})};
+setKind('job');const dr=ls.get('draft');if(dr)fill(dr);
+const last=Object.entries(plans).sort((x,y)=>y[1].at-x[1].at)[0];last?render(last[0]):(chips(),empty());
+}
+</script></body></html>
