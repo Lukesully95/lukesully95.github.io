@@ -42,16 +42,19 @@ async function gemini(prompt, temperature = 0.3) {
 }
 
 
-const norm = t => String(t || '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, ' ')
+const norm = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, ' ')
   .replace(/\b(the|inc|llc|co|corp|company|group|ltd|restaurant|cafe|hq|official)\b/g, ' ').replace(/\s+/g, ' ').trim();
 function sameBiz(a, b) {
   const x = norm(a), y = norm(b);
   if (!x || !y) return false;
-  if (x === y || x.includes(y) || y.includes(x)) return true;
-  const xc = x.replace(/ /g, ''), yc = y.replace(/ /g, '');
-  if (xc.length > 3 && yc.length > 3 && (xc.includes(yc) || yc.includes(xc))) return true;
-  const xs = x.split(' '), ys = new Set(y.split(' '));
-  return xs.filter(w => w.length > 2 && ys.has(w)).length >= Math.max(2, Math.ceil(xs.length * 0.6));
+  if (x === y) return true;
+  // One name inside the other, on whole words ("tatte" / "tatte bakery"), or the same name spaced differently.
+  if (` ${x} `.includes(` ${y} `) || ` ${y} `.includes(` ${x} `)) return true;
+  if (x.replace(/ /g, '') === y.replace(/ /g, '')) return true;
+  // Long names may differ by one word; short ones ("Water Street Kitchen" / "Main Street Kitchen") may not.
+  const xs = x.split(' ').filter(w => w !== 'and'), ys = y.split(' ').filter(w => w !== 'and');
+  const shared = xs.filter(w => ys.includes(w)).length, longest = Math.max(xs.length, ys.length);
+  return longest >= 4 && shared >= longest - 1;
 }
 
 async function check(name, cat, city) {

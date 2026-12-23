@@ -32,11 +32,13 @@ async function get(url, ms = 6000) {
   try {
     const r = await fetch(url, { redirect: 'follow', headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml,text/plain,application/xml;q=0.9,*/*;q=0.8' }, signal: AbortSignal.timeout(ms) });
     const text = r.ok ? (await r.text()).slice(0, 2000000) : '';
-    return { ok: r.ok, status: r.status, url: r.url, type: r.headers.get('content-type') || '', text, ms: Date.now() - t0 };
+    return { ok: r.ok, status: r.status, url: r.url, type: r.headers.get('content-type') || '', xrobots: r.headers.get('x-robots-tag') || '', text, ms: Date.now() - t0 };
   } catch { return { ok: false, status: 0, text: '', type: '', ms: Date.now() - t0 }; }
 }
 
-const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'PerplexityBot', 'Google-Extended'];
+// Search bots decide whether AI can find and cite the site today. Training bots matter less.
+const SEARCH_BOTS = ['Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Claude-SearchBot'];
+const TRAIN_BOTS = ['GPTBot', 'ClaudeBot', 'Google-Extended'];
 
 // Is bot fully blocked from the site root by robots.txt?
 function robotsBlocks(robots, bot) {
@@ -48,88 +50,105 @@ function robotsBlocks(robots, bot) {
     else if ((key === 'disallow' || key === 'allow') && cur) cur.rules.push({ key, val });
   }
   const b = bot.toLowerCase();
-  let g = groups.filter(x => x.agents.some(a => a !== '*' && b.includes(a)));
+  let g = groups.filter(x => x.agents.some(a => a.split('/')[0].trim() === b));
   if (!g.length) g = groups.filter(x => x.agents.includes('*'));
   const rules = g.flatMap(x => x.rules);
-  const disallowAll = rules.some(r => r.key === 'disallow' && r.val === '/');
-  const allowRoot = rules.some(r => r.key === 'allow' && (r.val === '/' || r.val === '/$'));
+  const disallowAll = rules.some(r => r.key === 'disallow' && (r.val === '/' || r.val === '/*'));
+  const allowRoot = rules.some(r => r.key === 'allow' && (r.val === '/' || r.val === '/$' || r.val === '/*'));
   return disallowAll && !allowRoot;
 }
+
+// schema.org types that name a business, organization or product but don't end in an obvious word.
+const ORG_TYPES = new Set(('Organization Corporation LocalBusiness Restaurant FoodEstablishment Bakery BarOrPub Brewery CafeOrCoffeeShop Distillery FastFoodRestaurant IceCreamShop Winery '
+  + 'Hotel Motel Hostel Resort BedAndBreakfast Campground VacationRental Dentist Physician Hospital MedicalClinic Pharmacy Optician VeterinaryCare Attorney Notary AccountingService InsuranceAgency RealEstateAgent TravelAgency EmploymentAgency '
+  + 'Electrician GeneralContractor HVACBusiness HousePainter Locksmith MovingCompany Plumber RoofingContractor AutoRepair AutoDealer AutoBodyShop AutoRental AutoWash GasStation '
+  + 'BeautySalon DaySpa HairSalon NailSalon TattooParlor HealthClub ExerciseGym GolfCourse BowlingAlley SkiResort SportsClub StadiumOrArena TennisComplex SportsActivityLocation '
+  + 'ArtGallery Casino ComedyClub NightClub MovieTheater AmusementPark Museum Library ChildCare SelfStorage ShoppingCenter Florist BankOrCreditUnion AutomatedTeller '
+  + 'School Preschool ElementarySchool MiddleSchool HighSchool CollegeOrUniversity EducationalOrganization NGO Airline Project ResearchOrganization Church PlaceOfWorship '
+  + 'SoftwareApplication WebApplication MobileApplication Product Brand Person ProfilePage').split(' '));
 
 async function auditSite(site) {
   const u = toUrl(site);
   if (!u) return { ok: false, reason: 'bad_url' };
   const origin = u.origin;
-  const [home, robots, llms, sitemap] = await Promise.all([
-    get(u.href, 6000), get(origin + '/robots.txt', 4000), get(origin + '/llms.txt', 4000), get(origin + '/sitemap.xml', 4000)
+  const [home, robots, sitemap] = await Promise.all([
+    get(u.href, 6000), get(origin + '/robots.txt', 4000), get(origin + '/sitemap.xml', 4000)
   ]);
   if (!home.ok || !/html/i.test(home.type || 'text/html')) return { ok: false, reason: home.status ? 'status_' + home.status : 'unreachable' };
 
   const html = home.text, low = html.toLowerCase();
   const body = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>|<svg[\s\S]*?<\/svg>/gi, ' ');
   const text = body.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
-  const words = text ? text.split(' ').filter(w => /[a-z]/i.test(w)).length : 0;
+  const words = text ? text.split(' ').filter(w => /\p{L}/u.test(w)).length : 0;
   const metas = [...html.matchAll(/<meta\b[^>]*>/gi)].map(m => m[0]);
   const metaVal = (re) => { const t = metas.find(m => re.test(m)); const c = t && t.match(/content\s*=\s*("([^"]*)"|'([^']*)')/i); return c ? decode(c[2] ?? c[3] ?? '').trim() : ''; };
   const title = decode(((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '')).replace(/\s+/g, ' ').trim();
   const desc = metaVal(/name\s*=\s*["']?description["'\s>]/i);
-  const ogTitle = metaVal(/property\s*=\s*["']?og:title/i), ogDesc = metaVal(/property\s*=\s*["']?og:description/i), ogSite = metaVal(/property\s*=\s*["']?og:site_name/i);
-  const heads = [...body.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ lvl: +m[1], text: decode(m[2].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() })).filter(h => h.text);
+  const ogSite = metaVal(/property\s*=\s*["']?og:site_name/i);
+  const robotsMeta = metas.filter(m => /name\s*=\s*["']?(robots|googlebot)["'\s>]/i.test(m)).join(' ') + ' ' + home.xrobots;
+  const noindex = /\b(noindex|none)\b/i.test(robotsMeta), nosnippet = /\bnosnippet\b|max-snippet\s*:\s*0\b/i.test(robotsMeta);
+  const heads = [...body.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ lvl: +m[1], text: decode(m[2].replace(/<img\b[^>]*\balt\s*=\s*["']([^"']+)["'][^>]*>/gi, ' $1 ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() })).filter(h => h.text);
   const h1 = heads.filter(h => h.lvl === 1), sub = heads.filter(h => h.lvl > 1);
   const qHeads = heads.filter(h => /\?\s*$/.test(h.text)).length + ((low.match(/<summary\b[^>]*>[^<]*\?/g) || []).length);
   const ld = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]).join(' ');
   const types = [...ld.matchAll(/"@type"\s*:\s*(\[[^\]]*\]|"[^"]+")/g)].flatMap(m => m[1].replace(/[\[\]"]/g, '').split(',').map(s => s.trim())).filter(Boolean);
-  const microdata = /itemtype\s*=\s*["'][^"']*schema\.org/i.test(html);
-  const orgTypes = /^(Organization|Corporation|LocalBusiness|ProfessionalService|FinancialService|Restaurant|FoodEstablishment|Store|MedicalBusiness|LegalService|HomeAndConstructionBusiness|AutomotiveBusiness|HealthAndBeautyBusiness|LodgingBusiness|SportsActivityLocation|EducationalOrganization|NGO|SoftwareApplication|WebApplication|Product|Brand|Dentist|Physician|Attorney|Hotel|.*Business)$/;
-  const hasOrg = types.some(t => orgTypes.test(t));
-  const hasFaqSchema = types.some(t => /^(FAQPage|QAPage|HowTo)$/.test(t));
+  types.push(...[...html.matchAll(/itemtype\s*=\s*["']https?:\/\/schema\.org\/([A-Za-z]+)/gi)].map(m => m[1]));
+  const hasOrg = types.some(t => ORG_TYPES.has(t.replace(/^(https?:\/\/schema\.org\/|schema:)/, '')) || /(Business|Organization|Store|Shop|Restaurant|Service)$/.test(t));
   const linkHrefs = [...html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)].map(m => (m[1] + ' ' + m[2].replace(/<[^>]+>/g, ' ')).toLowerCase());
-  const hasAbout = linkHrefs.some(l => /about|our[- ]story|who[- ]we[- ]are|team/.test(l));
-  const hasContact = linkHrefs.some(l => /contact|tel:|mailto:|get[- ]in[- ]touch|book|locations?/.test(l)) || /\(\d{3}\)\s?\d{3}-\d{4}|\b\d{3}[-.]\d{3}[-.]\d{4}\b/.test(text);
+  const hasAbout = linkHrefs.some(l => /about|our[- ]story|who[- ]we[- ]are|\bteam\b|founder/.test(l));
+  const hasContact = linkHrefs.some(l => /contact|tel:|mailto:|get[- ]in[- ]touch|\bbook(ing)?s?\b|locations?|directions/.test(l)) || /\(\d{3}\)\s?\d{3}-\d{4}|\b\d{3}[-.]\d{3}[-.]\d{4}\b/.test(text);
   const hasFaqText = /\bfaqs?\b|frequently asked/i.test(text) || linkHrefs.some(l => /faq/.test(l));
 
   // robots / sitemap / llms
   const robotsTxt = robots.ok && !/html/i.test(robots.type) ? robots.text : '';
-  const blocked = AI_BOTS.filter(bot => robotsTxt && robotsBlocks(robotsTxt, bot));
+  const isBlocked = bot => !!robotsTxt && robotsBlocks(robotsTxt, bot);
+  const blockedSearch = SEARCH_BOTS.filter(isBlocked), blockedTrain = TRAIN_BOTS.filter(isBlocked), blocked = [...blockedSearch, ...blockedTrain];
   const sitemapInRobots = /^\s*sitemap\s*:/im.test(robotsTxt);
   const hasSitemap = (sitemap.ok && /<(urlset|sitemapindex)\b/i.test(sitemap.text)) || sitemapInRobots;
-  const hasLlms = llms.ok && !/html/i.test(llms.type) && llms.text.trim().length > 20 && !/<html/i.test(llms.text);
 
   const C = [];
   const add = (group, id, label, max, frac, fix, detail) => C.push({ group, id, label, max, pts: Math.round(max * Math.max(0, Math.min(1, frac)) * 10) / 10, ok: frac >= 1, fix, detail });
 
-  add('AI crawler access', 'ai_bots', 'AI crawlers allowed in robots.txt', 15, (AI_BOTS.length - blocked.length) / AI_BOTS.length,
-    `Your robots.txt blocks ${blocked.join(', ')}. Those are the crawlers ChatGPT, Claude, Perplexity and Google's AI use to read your site. Unblock them or AI can't learn about you.`,
-    blocked.length ? `Blocked: ${blocked.join(', ')}` : 'All major AI crawlers allowed');
-  add('AI crawler access', 'sitemap', 'Sitemap', 5, hasSitemap ? 1 : 0, 'Add a sitemap.xml (and list it in robots.txt) so crawlers can find every page.');
-  add('AI crawler access', 'llms', 'llms.txt file', 5, hasLlms ? 1 : 0, 'Add an llms.txt file: a short plain-text summary of who you are and your key pages, written for AI.');
+  add('AI can reach you', 'ai_bots', 'AI and search crawlers allowed', 15,
+    0.8 * (1 - blockedSearch.length / SEARCH_BOTS.length) + 0.2 * (1 - blockedTrain.length / TRAIN_BOTS.length),
+    blockedSearch.length
+      ? `Your robots.txt blocks ${blockedSearch.join(', ')}. AI assistants use these to find and cite sites. Unblock them first.`
+      : `Your robots.txt blocks ${blockedTrain.join(', ')}. AI search can still find you, but these help AI models learn about you over time. Unblock them if you're comfortable with that.`,
+    blocked.length ? `Blocked: ${blocked.join(', ')}` : 'None of the main ones are blocked');
+  add('AI can reach you', 'indexable', 'Allowed to show up in search', 5, noindex ? 0 : nosnippet ? 0.4 : 1,
+    noindex ? 'Your homepage is set to "noindex", which tells search engines to leave it out. Remove that tag.' : 'Your homepage tells search engines not to show any of its text (nosnippet). Remove that so AI can quote you.',
+    noindex ? 'Set to noindex' : nosnippet ? 'Set to nosnippet' : '');
+  add('AI can reach you', 'sitemap', 'Sitemap', 5, hasSitemap ? 1 : 0, 'Add a sitemap.xml (and list it in robots.txt) so crawlers can find every page.');
 
-  add('Structured data', 'schema', 'Structured data (schema)', 10, ld || microdata ? 1 : 0, 'Add schema.org structured data (JSON-LD) so AI can read your business facts without guessing.');
-  add('Structured data', 'schema_org', 'Business type in schema', 5, hasOrg ? 1 : 0, 'Mark up your business with Organization or LocalBusiness schema: name, address, phone, hours, services.',
+  add('Business facts in code', 'schema', 'Structured data (schema)', 5, types.length ? 1 : 0, 'Add schema.org structured data (JSON-LD) so search engines can read your business facts without guessing.');
+  add('Business facts in code', 'schema_org', 'Business type in schema', 5, hasOrg ? 1 : 0, 'Mark up your business with Organization or LocalBusiness schema: name, address, phone, hours, services.',
     types.length ? `Found: ${[...new Set(types)].slice(0, 6).join(', ')}` : '');
-  add('Structured data', 'schema_faq', 'FAQ schema', 5, hasFaqSchema ? 1 : 0, 'Add FAQPage schema to your FAQ content so AI can lift your answers directly.');
 
-  add('Answer-ready content', 'depth', 'Enough readable text', 10, words / 500,
-    words < 150 ? 'AI crawlers found almost no readable text on your homepage, usually because it only appears after JavaScript runs. Put your key content in the page HTML.' : 'Add more plain text to your homepage: what you do, who for, where, prices, and why you. Aim for 500+ words.',
+  add('Content AI can use', 'depth', 'Enough readable text', 25, words / 300,
+    words < 100 ? 'We found almost no readable text on your homepage. That usually means it only appears after JavaScript runs, and many AI crawlers don\'t run JavaScript. Put your key content in the page HTML.' : 'Add more plain text to your homepage: what you do, who for, where, prices, and why you. Aim for 300+ words.',
     `${words} words readable`);
-  add('Answer-ready content', 'questions', 'Question-style headings / FAQ', 10, qHeads >= 2 ? 1 : (qHeads === 1 || hasFaqText) ? 0.5 : 0,
-    'Add an FAQ section with real customer questions as headings ("How much does X cost?") and short direct answers. This is the format AI quotes most.');
-  add('Answer-ready content', 'headings', 'Clear heading structure', 5, (h1.length >= 1 ? 0.5 : 0) + (sub.length >= 3 ? 0.5 : 0),
-    'Use one clear H1 that says what you do, plus H2/H3 sections for each topic, so AI can follow the page.', `${h1.length} H1, ${sub.length} subheadings`);
-  add('Answer-ready content', 'trust', 'About and contact info', 5, (hasAbout ? 0.5 : 0) + (hasContact ? 0.5 : 0),
-    'Link to an About page and show clear contact details (phone, address, booking). AI trusts businesses it can verify.');
+  add('Content AI can use', 'questions', 'Answers common questions', 10, qHeads >= 2 ? 1 : (qHeads === 1 || hasFaqText) ? 0.5 : 0,
+    'Add an FAQ section with real customer questions ("How much does X cost?") and short direct answers.');
+  add('Content AI can use', 'headings', 'Clear headings', 5, (h1.length >= 1 ? 0.5 : 0) + (sub.length >= 2 ? 0.5 : 0),
+    'Use one clear main heading (H1) that says what you do, plus a subheading for each section.', `${h1.length} main, ${sub.length} subheadings`);
+  add('Content AI can use', 'trust', 'About and contact info', 10, (hasAbout ? 0.5 : 0) + (hasContact ? 0.5 : 0),
+    !hasAbout && !hasContact ? 'Link to an About page and show clear contact details (phone, address, booking).' : hasAbout ? 'Show clear contact details on your homepage: phone, address, email or booking.' : 'Link to an About page that says who you are and what you do.',
+    !hasAbout && !hasContact ? 'Neither found' : !hasAbout ? 'No About link found' : !hasContact ? 'No contact info found' : '');
 
-  add('Technical basics', 'https', 'Secure (https)', 5, (home.url || u.href).startsWith('https://') ? 1 : 0, 'Move your site to https.');
-  add('Technical basics', 'title', 'Page title', 5, title.length >= 10 && title.length <= 70 ? 1 : title ? 0.5 : 0,
-    'Write a homepage title of 10 to 70 characters that says what you do and where.', title ? `"${clip(title, 70)}"` : 'Missing');
+  const lazyTitle = /^(home|home ?page|welcome|index|untitled)\b/i.test(title);
+  add('Technical basics', 'title', 'Page title', 4, !title ? 0 : lazyTitle || title.length < 10 || title.length > 70 ? 0.5 : 1,
+    'Write a homepage title of 10 to 70 characters that starts with your name and says what you do and where.', title ? `"${clip(title, 70)}"` : 'Missing');
   add('Technical basics', 'desc', 'Meta description', 5, desc.length >= 50 && desc.length <= 170 ? 1 : desc ? 0.5 : 0,
-    'Add a meta description of 50 to 170 characters: one plain sentence on what you do, where, and for whom. AI often quotes it.', desc ? `${desc.length} characters` : 'Missing');
-  add('Technical basics', 'og', 'Social preview tags', 5, (ogTitle ? 0.5 : 0) + (ogDesc ? 0.5 : 0), 'Add Open Graph tags (og:title, og:description) so your pages preview cleanly wherever they are shared or cited.');
-  add('Technical basics', 'speed', 'Loads quickly', 5, home.ms <= 2500 ? 1 : home.ms <= 5000 ? 0.5 : 0, 'Speed up your homepage. Slow pages get crawled less.', `${(home.ms / 1000).toFixed(1)}s`);
+    'Add a meta description of 50 to 170 characters: one plain sentence on what you do, where, and for whom.', desc ? `${desc.length} characters` : 'Missing');
+  add('Technical basics', 'https', 'Secure (https)', 3, (home.url || u.href).startsWith('https://') ? 1 : 0, 'Move your site to https.');
+  add('Technical basics', 'speed', 'Server responds quickly', 3, home.ms <= 3000 ? 1 : 0.5, 'Your homepage was slow to respond. Ask your host about speeding it up.', `${(home.ms / 1000).toFixed(1)}s`);
 
-  const score = Math.round(C.reduce((a, c) => a + c.pts, 0));
+  // If AI search can't use the site at all, good basics shouldn't earn a passing grade.
+  const cap = noindex ? 'Your homepage tells search engines to leave it out, so your score is capped at 39 until that changes.'
+    : blockedSearch.length === SEARCH_BOTS.length ? 'Your site blocks the main AI and search crawlers, so your score is capped at 39 until that changes.' : '';
+  const raw = Math.round(C.reduce((a, c) => a + c.pts, 0)), score = cap ? Math.min(39, raw) : raw;
   return {
-    ok: true, url: home.url || u.href, score, checks: C,
+    ok: true, url: home.url || u.href, score, cap, checks: C,
     page: { title, desc, ogSite, h1: h1.map(h => h.text).slice(0, 2), text: text.slice(0, 2500), host: u.hostname.replace(/^www\./, '') }
   };
 }

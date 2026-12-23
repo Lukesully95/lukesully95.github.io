@@ -70,10 +70,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 <header class="hero" id="top"><div class="wrap">
   <div>
     <h1>Does AI recommend <span>your business?</span></h1>
-    <p class="lede">More customers now ask AI where to eat, who to call and what to buy, and they often never see a list of links. Enter your website and we'll audit it for the signals ChatGPT, Gemini, Claude and Perplexity rely on, then show you exactly what to fix.</p>
+    <p class="lede">More customers now ask AI where to eat, who to call and what to buy, and they often never see a list of links. Enter your website and we'll check how easy it is for AI like ChatGPT, Gemini, Claude and Perplexity to find, read and understand it, then show you what to fix.</p>
     <ul class="how">
       <li><b>1</b><span>Enter your website.</span></li>
-      <li><b>2</b><span>We run 15 checks on what AI crawlers actually read: access, structured data, answer-ready content and basics.</span></li>
+      <li><b>2</b><span>We run 13 checks on what AI crawlers can read: access, business facts, content and basics.</span></li>
       <li><b>3</b><span>You get a score out of 100, a grade, a fix list, and a look at what AI says about your space.</span></li>
     </ul>
   </div>
@@ -83,7 +83,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
     <div class="f"><label for="site">Your website</label><input id="site" inputmode="url" autocomplete="url" placeholder="yourbusiness.com"></div>
     <button class="go" id="go" type="submit">Get my AEO grade</button>
     <p class="err" id="err" role="alert"></p>
-    <p class="note" style="margin-top:4px">Free. Takes about 10 seconds. Same site, same score, every time.</p>
+    <p class="note" style="margin-top:4px">Free. Takes about 10 seconds. Every site is scored the same way.</p>
   </form>
 </div></header>
 
@@ -173,7 +173,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="mail">lukechristophersullivan@gmail.com</div>
   </div>
 </div></section>
-<footer><div class="wrap"><span>© 2x AI · AI marketing for small businesses</span><span>Scores are an estimate based on AI answers at the time of your check.</span></div></footer>
+<footer><div class="wrap"><span>© 2x AI · AI marketing for small businesses</span><span>Scores show how easy your homepage is for AI to read. No one can guarantee what AI will recommend.</span></div></footer>
 
 <script>
 {
@@ -200,7 +200,7 @@ function render(a){
   const fixes=a.checks.filter(c=>!c.ok).sort((x,y)=>(y.max-y.pts)-(x.max-x.pts)).map(c=>c.fix);
   if(!fixes.length)fixes.push('Nothing major to fix. Keep content fresh, add new FAQs as customers ask them, and re-check after site changes.');
   const g=gradeOf(a.score),host=a.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
-  $('rbox').innerHTML=`<div class="rtop">${ring(a.score)}<div><span class="grade">Grade ${g}</span><h2>${esc(host)}: ${esc(verdict(a.score))}</h2><p>Based on 15 checks of what AI crawlers can read on your site right now.</p><div class="read" id="readAs"></div></div></div>
+  $('rbox').innerHTML=`<div class="rtop">${ring(a.score)}<div><span class="grade">Grade ${g}</span><h2>${esc(host)}: ${esc(verdict(a.score))}</h2><p>Based on ${a.checks.length} checks of what AI crawlers can read on your homepage right now.</p>${a.cap?`<p style="color:var(--bad)">${esc(a.cap)}</p>`:''}<div class="read" id="readAs"></div></div></div>
   <div class="cols"><div class="panel"><h3>Score breakdown</h3>${breakdown}</div><div class="panel" id="fixPanel"></div></div>
   <div class="cols" style="grid-template-columns:minmax(0,1fr)"><div class="panel" id="aiPanel"></div></div>`;
   last={host,score:a.score,g,fixes:fixes.slice(0,8)};
