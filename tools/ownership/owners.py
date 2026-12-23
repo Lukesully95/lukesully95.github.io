@@ -104,11 +104,14 @@ def tidy(s,flip=False):
     s=re.sub(r'\s+',' ',s).strip(' .,')
     if s.isupper():s=' '.join(SMALL.get(w.capitalize(),w.capitalize()) for w in s.split());s=s[:1].upper()+s[1:]
     return s
-classes=set(json.load(open(f'{site}/meta.json')).get('classes',[]));res=collections.defaultdict(list);stat=collections.Counter()
+classes=set(json.load(open(f'{site}/meta.json')).get('classes',[]));res=collections.defaultdict(list);HAND={'TSLA','NVDA','AAPL','AMZN','MSFT','WMT','HUBS'};hand=collections.defaultdict(list)
+stat=collections.Counter()
 for (s,f),a in new.items():
     d=cache.get(a) or {}
     if 'err' in d or not d:stat['unread']+=1;continue
     if d['i']!=s:stat['other issuer']+=1;continue
+    if cik[s] in HAND and d['x'] and d['o']:                       # the page merges these into its hand-checked rows, exits included
+        z=max(d['o'],key=lambda x:(x[2],x[1]));hand[cik[s]].append([tidy(z[0] or acc[a]['c'].get(f,'')),int(z[1]),round(z[2],2),day(d['e']) or acc[a]['d'],f"{s}/{a.replace('-','')}/{a}-index.htm"])
     o=[x for x in d['o'] if 0<x[2]<=100]
     if not o:stat['no numbers' if not d['o'] else 'zero']+=1;continue
     top=max(o,key=lambda x:(x[2],x[1]))
@@ -130,5 +133,5 @@ for s,l in res.items():
     multi=int(cik[s] in classes or any(re.search(r'class\s+[a-z]\b|series\s+[a-z]\b',x['c'],re.I) for x in l) or sum(x['p'] for x in l)>100)
     if l:out[cik[s]]=[multi,[[x['n'],x['s'],x['p'],x['d'],x['u'],x['g'],x['c'] if multi else '',x['h']] for x in l]]
 ck={v:k for k,v in cik.items()}
-json.dump({'updated':str(today),'none':sorted(s for s in ck if s not in out and not pend[ck[s]]),'nocik':[r['symbol'] for r in rows if r['symbol'] not in ck],'o':out},open(f'{site}/owners.json','w'),separators=(',',':'))
+json.dump({'updated':str(today),'none':sorted(s for s in ck if s not in out and not pend[ck[s]]),'nocik':[r['symbol'] for r in rows if r['symbol'] not in ck],'hand':hand,'o':out},open(f'{site}/owners.json','w'),separators=(',',':'))
 print(dict(stat),'| companies with owners',len(out),'| none reported',len(ck)-len(out),'| top 60 covered',sum(r['symbol'] in out for r in rows[:60]))

@@ -132,9 +132,24 @@ function show(s,d){
 }
 const say=(s,m)=>{co.innerHTML=`<div class="ask"><p>${esc(m)}</p><a href="${edgar(s)}" target="_blank" rel="noopener">Open its SEC filings</a></div>`};
 const when=d=>{const [y,m,k]=d.split('-');return new Date(y,m-1,k).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})};
+// Hand-checked companies: any newer SEC filing replaces, adds or removes an owner
+const ON={TSLA:'2026-09-30',NVDA:'2026-03-23',AAPL:'2026-01-02',AMZN:'2026-02-24',MSFT:'2026-09-30',WMT:'2026-04-10',HUBS:'2026-03-01'};
+const WHO=[/vanguard group/i,/vanguard cap/i,/blackrock/i,/musk/i,/bezos/i,/huang/i,/walton enterprises/i,/rowe/i,/shah\b/i,/halligan/i];
+const iso=x=>{const m=/([A-Z][a-z]+ \d{1,2}, \d{4})/.exec(x||'');if(!m)return '';const d=new Date(m[1]);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+function fresh(s,d,f){
+  let o=d.o.map(r=>[...r]),hit=false;
+  for(const [n,sh,p,dt,u] of f){
+    const w=WHO.find(w=>w.test(n)),i=w?o.findIndex(r=>w.test(r[0])):-1,row=[n,i>=0?o[i][1]:'',sh,p,'Held as of '+when(dt),'https://www.sec.gov/Archives/edgar/data/'+u];
+    if(i>=0){if(dt<=(iso(o[i][4])||ON[s]))continue;hit=true;if(p>=5)o[i]=row;else o.splice(i,1)}
+    else if(p>=5&&dt>ON[s]){hit=true;o.push(row)}
+  }
+  if(!hit)return d;
+  o.sort((a,b)=>(b[3]||0)-(a[3]||0)||b[2]-a[2]);
+  return {...d,o,note:[d.note,'Updated with newer SEC filings since that report.'].filter(Boolean).join(' ')};
+}
 async function pick(s){
   if(!find(s))return;cur=s;place();
-  if(D[s])return show(s,D[s]);
+  if(D[s]){show(s,D[s]);try{await ownP;const f=own.hand?.[s];if(f&&cur===s){const d=fresh(s,D[s],f);if(d!==D[s])show(s,d)}}catch(e){}return}
   if(!own)say(s,'Loading owners…');
   try{await ownP}catch(e){if(cur===s)say(s,"The owner list didn't load. Refresh to try again.");return}
   if(cur!==s)return;
