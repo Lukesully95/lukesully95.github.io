@@ -28,7 +28,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 nav .btn{padding:10px 16px;min-height:44px;font-size:14px;border-radius:10px;white-space:nowrap}
 </style>
 <nav><div class="wrap">
-  <a class="brand" href="#fordham-edu-marketing-bachelors"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x=".5" y=".5" width="39" height="39" rx="10" fill="#05070d" stroke="#22406e"/><path d="M11 21 20 12l9 9" fill="none" stroke="#7cc4ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 30 20 21l9 9" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>EducationBuilder <small>by 2x AI</small></a>
+  <a class="brand" href="#"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x=".5" y=".5" width="39" height="39" rx="10" fill="#05070d" stroke="#22406e"/><path d="M11 21 20 12l9 9" fill="none" stroke="#7cc4ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 30 20 21l9 9" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>EducationBuilder <small>by 2x AI</small></a>
   <span class="navr"><button class="btn alt" id="svb">Save my progress</button><a class="btn" href="mailto:lukechristophersullivan@gmail.com?subject=2x%20AI">Contact 2x</a></span>
 </div></nav>
 
@@ -92,6 +92,7 @@ main{background:var(--deep);border-top:1px solid var(--line);padding:40px 0 56px
 .c:hover{background:#0f2148}.c b{font-weight:600}.c em{font-style:normal;color:var(--mute);font-size:14px;margin-left:12px;white-space:nowrap}.c small{grid-column:2/4;color:var(--mute);font-size:14px}
 .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;margin-top:38px;padding-top:30px;border-top:1px solid var(--line)}
 .more h3{font-size:20px;margin-bottom:10px}.more ul{margin:0;padding-left:18px;color:var(--soft)}.more li{margin:7px 0}
+.ht{font-size:clamp(24px,3.2vw,32px)}.how{list-style:none;counter-reset:n;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}.how li{counter-increment:n;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.how li::before{content:counter(n);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#17408c;font-weight:700;margin-bottom:14px}.how b{font:600 19px Sora,sans-serif}.how p{color:var(--soft);margin:8px 0 0}
 .wait{max-width:60ch;display:grid;gap:14px;justify-items:start}.wait h2{font-size:clamp(24px,3.4vw,34px)}.wait p{color:var(--mute)}
 .load{width:100%;height:6px;border-radius:9px;background:#12295a;overflow:hidden}.load::after{content:"";display:block;height:100%;width:35%;border-radius:9px;background:var(--sky);animation:mv 1.6s ease-in-out infinite alternate}@keyframes mv{to{transform:translateX(186%)}}
 @media(max-width:700px){.sems{grid-template-columns:minmax(0,1fr)}}
@@ -501,16 +502,17 @@ $('form2').addEventListener('submit',e=>{e.preventDefault();const t=$('topic').v
 
 /* ---- start ---- */
 const setHash=h=>{try{history.replaceState(null,'','#'+h)}catch(e){}};
-async function route(){const k=location.hash.slice(1)||FK;if(k===cur)return;if(k.startsWith('course-')){const c=await getCourse(k.slice(7));if(c)return openCourse(c.q);if(location.hash.slice(1)!==k)return}
+const home=()=>{cur='';view=null;$('out').innerHTML=`<h2 class="ht">How it works</h2><ol class="how"><li><b>Pick</b><p>Choose any college and major, or type anything you want to learn.</p></li><li><b>Get the whole plan</b><p>See every class, semester by semester, looked up from the school's own catalog.</p></li><li><b>Learn it</b><p>Click any class for full lessons, videos, graded exercises, quizzes and a final project.</p></li></ol>`};
+async function route(){const k=location.hash.slice(1);if(!k)return home();if(k===cur)return;if(k.startsWith('course-')){const c=await getCourse(k.slice(7));if(c)return openCourse(c.q);if(location.hash.slice(1)!==k)return}
   cur=k;
   if(!plans[k]){$('out').innerHTML='<div class="wait"><h2>Opening the plan</h2><div class="load"></div></div>';const p=await load('plans/'+k);if(p)setPlan(k,p)}
-  if(cur!==k||busy===k)return;if(!plans[k]){cur=FK;setHash(FK)}render(cur)}
+  if(cur!==k||busy===k)return;if(!plans[k]){try{history.replaceState(null,'',location.pathname)}catch(e){}return home()}render(cur)}
 addEventListener('hashchange',route);route();
 fetch('schools.json').then(r=>r.json()).then(d=>{schools=d}).catch(()=>{});
-const chips=a=>{$('saved').innerHTML='<span>Ready to open:</span>'+a.map(x=>`<a href="#${esc(x[0])}">${esc(x[1])}</a>`).join('')};
+const chips=a=>{$('saved').innerHTML='<span>Or look at an example:</span>'+a.map(x=>`<a href="#${esc(x[0])}">${esc(x[1])}</a>`).join('')};
 const READY=[["umich-edu-computer-science-bachelors", "Computer Science, Bachelor of Science in Engineering (BSE) at University of Michigan - Ann Arbor"], ["babson-edu-entrepreneurship-bachelors", "Entrepreneurship at Babson College"], ["nyu-edu-finance-bachelors", "Finance at New York University"], ["smc-edu-interaction-design-bachelors", "Interaction Design at Santa Monica College"], ["fordham-edu-marketing-and-finance-at-rose-hill-bachelors", "Marketing and Finance at Fordham University"], ["fordham-edu-marketing-and-finance-minor-economics-bachelors", "Marketing and Finance, with a minor in Economics at Fordham University"], ["howard-edu-nursing-bachelors", "Nursing at Howard University"], ["reed-edu-physics-bachelors", "Physics at Reed College"], ["unimelb-edu-psychology-bachelors", "Psychology at University of Melbourne"]];
-const first=[FK,'Marketing at Fordham University'];chips([first]);
-load('recent').then(r=>{const o=READY.filter(x=>!r?.some(y=>y[0]===x[0]));chips([first,...(r||[]).slice(0,4),...o].slice(0,9))});
+const pick=['nyu-edu-finance-bachelors','umich-edu-computer-science-bachelors','howard-edu-nursing-bachelors',FK,'babson-edu-entrepreneurship-bachelors'],ex=pick.map(k=>k===FK?[FK,'Marketing at Fordham University']:READY.find(x=>x[0]===k)).filter(Boolean).map(x=>[x[0],x[1].replace(/, Bachelor of [^)]*\)/,'')]);chips(ex);
+load('recent').then(r=>{if(r?.length)chips([...r.slice(0,3),...ex.filter(x=>!r.slice(0,3).some(y=>y[0]===x[0]))].slice(0,6))});
 }
 </script>
 </body></html>
