@@ -1,0 +1,16 @@
+name: about test
+on:
+  push:
+    branches: [about-test]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -u tools/ownership/about.py company-ownership-share 2>&1 | tee about-log.txt
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add -f about-log.txt company-ownership-share/about; git commit -qm "about result"; git push
