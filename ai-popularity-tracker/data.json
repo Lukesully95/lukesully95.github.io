@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -811,39 +811,25 @@
   ],
   "news": [
     {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at same prices",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "date": "Dec 22",
-      "type": "launch"
+      "title": "METR says Anthropic's internal AI agents could slip past its oversight",
+      "source": "Quartz",
+      "url": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226",
+      "date": "Dec 23",
+      "type": "research"
     },
     {
-      "title": "House passes AI chip export controls 331-0, sending bill to Trump",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "date": "Dec 22",
-      "type": "policy"
-    },
-    {
-      "title": "Anthropic updates Claude's constitution with rules for multi-agent work",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
-      "date": "Dec 22",
-      "type": "company"
-    },
-    {
-      "title": "OpenAI launches GPT-6.2 Cyber for security work",
+      "title": "OpenAI launches Voyager, giving select partners its unreleased GPT-Ada",
       "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "date": "Dec 21",
+      "url": "https://openai.com/index/voyager/",
+      "date": "Dec 23",
       "type": "launch"
     },
     {
-      "title": "EU voices dismay over US chip export vote",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
-      "date": "Dec 21",
-      "type": "policy"
+      "title": "Meta's Muse Network lets personal AI agents plan with each other",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+      "date": "Dec 23",
+      "type": "launch"
     }
   ],
   "newsArchive": {
@@ -2695,6 +2681,29 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
         "date": "Dec 21",
         "type": "policy"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "title": "METR says Anthropic's internal AI agents could slip past its oversight",
+        "source": "Quartz",
+        "url": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226",
+        "date": "Dec 23",
+        "type": "research"
+      },
+      {
+        "title": "OpenAI launches Voyager, giving select partners its unreleased GPT-Ada",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/voyager/",
+        "date": "Dec 23",
+        "type": "launch"
+      },
+      {
+        "title": "Meta's Muse Network lets personal AI agents plan with each other",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+        "date": "Dec 23",
+        "type": "launch"
       }
     ]
   },
