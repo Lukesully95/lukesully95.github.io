@@ -23,7 +23,7 @@ for s in cap:
     c=tick.get(s) or tick.get(s.replace('-',''))
     if c:cik.setdefault(c,s)
 rank={c:i for i,c in enumerate(cik)}
-box=json.load(open(cachef)) if os.path.exists(cachef) else {};st=box.get('_people') or {}
+box=json.load(open(cachef)) if os.path.exists(cachef) else {};st=box.get('_people2') or {}
 if st.get('src')!=ix['src']:st={'src':ix['src'],'done':{}}
 done=st['done'];today=dt.date.today();acc={}
 q+=1
@@ -90,7 +90,7 @@ with ThreadPoolExecutor(10) as ex:
             if n>0:l.append([nice(v['n']),role(v['r'],v['t']),int(n),round(n/total*100,2),d,f"{v['c']}/{a.replace('-','')}"])
             e[0]=max(len(l),e[0]+(n>0)-(old is not None));l.sort(key=lambda x:-x[2]);e[1]=l[:25];sh[s]=e;stat['updated' if old else 'added']+=1
 for k,v in shards.items():json.dump(v,open(f'{P}/{k}.json','w'),separators=(',',':'))
-ix['updated']=str(today);json.dump(ix,open(P+'/index.json','w'));box['_people']=st;json.dump(box,open(cachef,'w'))
+ix['updated']=str(today);json.dump(ix,open(P+'/index.json','w'));box.pop('_people',None);box['_people2']=st;json.dump(box,open(cachef,'w'))
 print(dict(stat),show,round(time.time()-t0),'s')
 for s in('AAPL','NVDA','META','AMZN','SPCX','ANT','MSFT'):
     v=shard(s).get(s);print(s,v and (v[0],[x[:5] for x in v[1][:4]]))

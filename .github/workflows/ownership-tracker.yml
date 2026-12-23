@@ -53,4 +53,9 @@ jobs:
           git add company-ownership-share
           git diff --staged --quiet && exit 0
           git commit -m "ownership tracker: $(date -u '+%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3; do git pull --rebase origin ${{ github.ref_name }} && git push && break; sleep 5; done
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin ${{ github.ref_name }} && git push && exit 0   # in a rebase, "theirs" is this run's fresh data
+            git rebase --abort || true
+            sleep 10
+          done
+          echo "could not save"; exit 1

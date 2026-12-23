@@ -53,8 +53,8 @@ for a,v in acc.items():
 need={}
 for (s,f),a in new.items():need[a]=min(need.get(a,9e9),rank[s])
 cache=json.load(open(cachef)) if os.path.exists(cachef) else {}
-people=cache.pop('_people',None)          # people_daily.py keeps its place in the same file
-save=lambda c:json.dump({**c,**({'_people':people} if people else {})},open(cachef,'w'))
+cache.pop('_people',None);people=cache.pop('_people2',None)          # people_daily.py keeps its place in the same file
+save=lambda c:json.dump({**c,**({'_people2':people} if people else {})},open(cachef,'w'))
 todo=sorted((a for a in need if a not in cache or 'err' in cache[a]),key=lambda a:need[a]);print('filings needed',len(need),'to fetch',len(todo),flush=True)
 ln=lambda e:e.tag.rsplit('}',1)[-1]
 def txt(e,pat):
