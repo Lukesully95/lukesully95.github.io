@@ -38,3 +38,41 @@ with open(os.path.join(out,'companies.csv'),'w',newline='') as f:
     w=csv.writer(f);w.writerow(['symbol','name','exchange','market_cap']);w.writerows(rows)
 json.dump({'updated':str(day),'classes':sorted(v[0] for k,v in best.items() if k in cls)},open(os.path.join(out,'meta.json'),'w'))
 print('UPDATED',day,'| companies',len(rows),'| with value',sum(r[3]>0 for r in rows),'| top',[r[0] for r in rows[:5]])
+
+# ---- value half of the daily "5 big moves" (owners.py adds the ownership half) ----
+D='/tmp/src_ravidn1224';now={r['symbol'].replace('/','-').replace('.','-'):r for r in U if r['type']=='Stock'};prev=None
+if not use_rs:
+    for h in g('-C',D,'log','--format=%H','--','universe.csv').split()[1:]:
+        try:old={r['symbol'].replace('/','-').replace('.','-'):r for r in csv.DictReader(g('-C',D,'show',h+':universe.csv').splitlines())}
+        except Exception:break
+        both=[s for s in now if s in old and num(now[s]['price']) and num(old[s]['price'])]
+        if sum(num(now[s]['price'])!=num(old[s]['price']) for s in both)>.6*len(both):prev=old;break   # the trading day before
+m=lambda v:f'${v/1e12:.2f} trillion' if v>=1e12 else f'${v/1e9:.0f} billion' if v>=1e10 else f'${v/1e9:.1f} billion'
+short=lambda n:re.sub(r',?\s+(Inc|Incorporated|Corp|Corporation|PBC|Ltd|Limited|plc|LLC|L\.?P|N\.?V|S\.?A|Company|Co|Holdings|Platforms)\.?$','',n,flags=re.I).strip(' ,') or n
+val=[]
+if prev:
+    mv=[]
+    for i,(s,n,e,c) in enumerate(rows):
+        a,b=now.get(s),prev.get(s)
+        if c<1e10 or not a or not b or not num(b['price']) or not num(b['market_cap']):continue
+        pc=num(a['price'])/num(b['price'])-1;cc=num(a['market_cap'])/num(b['market_cap'])-1
+        if abs(pc-cc)>.03 or abs(pc)>.6:continue                 # splits, new shares or bad data
+        mv.append((s,short(n),c,pc,c-c/(1+pc)))
+    used=set()
+    def put(x,h,sub):
+        used.add(x[0]);val.append({'s':x[0],'k':'value','h':h,'t':sub,'n':f"{x[3]*100:+.1f}%"})
+    for sign,word in((1,'gained'),(-1,'lost')):
+        x=max(mv,key=lambda x:sign*x[4])
+        if sign*x[4]>0:put(x,f"{x[1]} {word} {m(abs(x[4]))} in value",f"The biggest {'gain' if sign>0 else 'drop'} of any company. It's now worth {m(x[2])}.")
+    for sign,word in((1,'jumped'),(-1,'fell')):
+        l=[x for x in mv if x[0] not in used and sign*x[3]>0]
+        if l:
+            x=max(l,key=lambda x:sign*x[3]);put(x,f"{x[1]} {word} {abs(x[3])*100:.1f}%",f"The biggest percentage {'jump' if sign>0 else 'fall'} among companies worth over $10 billion. It's now worth {m(x[2])}.")
+    old=sorted(mv,key=lambda x:-(x[2]-x[4]))[:25];new=sorted(mv,key=lambda x:-x[2])[:25];pos={x[0]:i for i,x in enumerate(old)}
+    for i,x in enumerate(new):
+        if x[0] in pos and i<pos[x[0]] and x[0] not in used:
+            o=next((y for y in new[i+1:] if pos.get(y[0],99)<pos[x[0]]),None)
+            if o:put(x,f"{x[1]} passed {o[1]} in value",f"{x[1]} is now worth {m(x[2])}, and {o[1]} is worth {m(o[2])}.");break
+json.dump({'updated':str(day),'items':val},open(os.path.join(out,'news.json'),'w'))
+json.dump({s:num(r['price']) for s,r in now.items()},open('/tmp/prices.json','w'))
+print('NEWS',[v['h'] for v in val])

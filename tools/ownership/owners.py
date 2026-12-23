@@ -135,3 +135,45 @@ for s,l in res.items():
 ck={v:k for k,v in cik.items()}
 json.dump({'updated':str(today),'none':sorted(s for s in ck if s not in out and not pend[ck[s]]),'nocik':[r['symbol'] for r in rows if r['symbol'] not in ck],'hand':hand,'o':out},open(f'{site}/owners.json','w'),separators=(',',':'))
 print(dict(stat),'| companies with owners',len(out),'| none reported',len(ck)-len(out),'| top 60 covered',sum(r['symbol'] in out for r in rows[:60]))
+
+# ---- ownership half of the daily "5 big moves" ----
+try:
+    news=json.load(open(f'{site}/news.json'));price=json.load(open('/tmp/prices.json')) if os.path.exists('/tmp/prices.json') else {}
+    short=lambda n:re.sub(r',?\s+(Inc|Incorporated|Corp|Corporation|PBC|Ltd|Limited|plc|LLC|L\.?P|N\.?V|S\.?A|Company|Co|Holdings|Platforms)\.?$','',n,flags=re.I).strip(' ,') or n
+    name={r['symbol']:short(r['name']) for r in rows};cap={r['symbol']:float(r['market_cap'] or 0) for r in rows}
+    days=sorted({acc[a]['d'] for a in new.values()})[-2:]          # the two newest filing days
+    hist=collections.defaultdict(list)
+    for a,v in acc.items():
+        for s in v['c']:
+            for f in v['c']:
+                if s!=f and (s,f) in new:hist[(s,f)].append((v['d'],a))
+    cand=[]
+    for (s,f),a in new.items():
+        d=cache.get(a) or {}
+        if acc[a]['d'] not in days or d.get('i')!=s or not d.get('x') or not d.get('o') or not price.get(cik[s]):continue
+        z=max(d['o'],key=lambda x:(x[2],x[1]));cand.append((z[1]*price[cik[s]],s,f,a,z))
+    moves=[]
+    for v,s,f,a,z in sorted(cand,reverse=True)[:60]:
+        before=[x for x in sorted(hist[(s,f)]) if x[1]!=a and x<(acc[a]['d'],a)]
+        q=None
+        if before:
+            b=before[-1][1];bd=cache.get(b) or one(b)[1]
+            if 'err' in bd or not bd.get('o') or bd.get('i')!=s:continue
+            q=max(bd['o'],key=lambda x:(x[2],x[1]))
+        elif z[2]<5:continue
+        p=price[cik[s]];chg=(z[1]-(q[1] if q else 0))*p
+        if q and (abs(z[2]-q[2])<.3 or not q[1] or not .1<(z[1]/z[2] if z[2] else 1)/(q[1]/q[2] if q[2] else 1)*1<10):continue
+        if (z[2]-(q[2] if q else 0))*chg<=0 or abs(chg)>cap[cik[s]]:continue
+        moves.append((abs(chg),s,f,a,z,q))
+    big=lambda v:f'${v/1e9:.1f} billion' if v>=1e9 else f'${v/1e6:.0f} million'
+    own=[];seen=set()
+    for chg,s,f,a,z,q in sorted(moves,key=lambda x:-x[0]):
+        y=cik[s];w=tidy(z[0] or acc[a]['c'].get(f,''))
+        if y in seen or w in seen or chg<2e7:continue
+        seen|={y,w};up=not q or z[2]>q[2];gone=z[2]<5
+        h=(f"{w} reported a new {z[2]:g}% stake in {name[y]}" if not q or q[2]==0 else f"{w} raised its {name[y]} stake to {z[2]:g}%" if up else f"{w} cut its {name[y]} stake to {z[2]:g}%")
+        own.append({'s':y,'k':'owner','h':h,'t':(f"It was {q[2]:g}% in its last filing. " if q and q[2] else '')+f"The {'new stake' if not q or q[2]==0 else 'change'} is worth about {big(chg)}. Filed {dt.date.fromisoformat(acc[a]['d']).strftime('%B %-d')}.",'n':f"{z[2]-(q[2] if q else 0):+.1f} pts",'u':f"{s}/{a.replace('-','')}/{a}-index.htm"})
+        if len(own)==3:break
+    v=news['items'];k=min(len(own),max(2,5-len(v)));news['items']=v[:5-k]+own[:k]
+    json.dump(news,open(f'{site}/news.json','w'));print('NEWS',[x['h'] for x in news['items']])
+except Exception as x:print('news ownership part skipped:',repr(x))
