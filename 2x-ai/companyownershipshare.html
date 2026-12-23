@@ -34,7 +34,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 nav .btn{padding:10px 16px;min-height:44px;font-size:14px;border-radius:10px}
 </style>
 <nav><div class="wrap">
-  <a class="brand" href="#tsla"><svg width="34" height="34" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#05070d'/><path d='M22 62 L50 36 L78 62' fill='none' stroke='#3b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><path d='M22 84 L50 58 L78 84' fill='none' stroke='#3b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round' opacity='.45'/><path d='M22 40 L50 14 L78 40' fill='none' stroke='#7cc4ff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/></svg>2x AI <small>Company Ownership Share</small></a>
+  <a class="brand" href="#top"><svg width="34" height="34" aria-hidden="true" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#05070d'/><path d='M22 62 L50 36 L78 62' fill='none' stroke='#3b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><path d='M22 84 L50 58 L78 84' fill='none' stroke='#3b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round' opacity='.45'/><path d='M22 40 L50 14 L78 40' fill='none' stroke='#7cc4ff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/></svg>2x AI <small>Company Ownership Share</small></a>
   <a class="btn" href="mailto:lukechristophersullivan@gmail.com?subject=2x%20AI">Contact 2x</a>
 </div></nav>
 
@@ -189,7 +189,7 @@ function list(){const r=rows();
   $('list').innerHTML=r.map(c=>`<button data-s="${esc(c.s)}" aria-expanded="false"${c.v?'':' class="nov"'}><i>${c.v?c.k:''}</i><b>${esc(c.s)}</b><span>${esc(NAMES[c.s]||c.n)}</span><em>${money(c.v)}</em></button>`).join('')||'<p>No company matches that. Try the ticker.</p>';
   $('cnt').textContent=`${r.length.toLocaleString('en-US')} ${r.length===1?'company':'companies'}`;place()}
 $('ex').onchange=list;
-function route(){const h=location.hash.slice(1).toUpperCase(),on=find(h);$('q').value='';$('ex').value='';list();pick(on?h:'AAPL');if(on)$('list').querySelector(`[data-s="${on.s}"]`)?.scrollIntoView({block:'start'})}
+function route(){const h=location.hash.slice(1).toUpperCase(),on=find(h);$('q').value='';$('ex').value='';list();if(!on){cur='';place()}else pick(h);if(on)$('list').querySelector(`[data-s="${on.s}"]`)?.scrollIntoView({block:'start'})}
 addEventListener('hashchange',route);
 const base='https://lukesully95.github.io/company-ownership-share/';fetch(base+'news.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   if(!d.items?.length)return;const [y,mo,k]=(d.close||d.updated).split('-');
