@@ -205,7 +205,7 @@
       "metric": "Monthly",
       "users": 158170000,
       "prevUsers": 167000000,
-      "prevRank": 7,
+      "prevRank": 8,
       "asOf": "Sep 2026",
       "source": "QuestMobile (Q3 2026 AI app report)",
       "sourceUrl": "https://finance.sina.com.cn/stock/relnews/hk/2026-10-20/doc-inivvxct6517780.shtml",
@@ -241,7 +241,7 @@
       "metric": "Monthly",
       "users": 139080000,
       "prevUsers": 139080000,
-      "prevRank": 8,
+      "prevRank": 9,
       "asOf": "Jul 2026",
       "source": "Datarefs",
       "sourceUrl": "https://www.datarefs.com/insights/market-size/most-used-ai-chatbot/",
@@ -281,7 +281,7 @@
       "metric": "Monthly",
       "users": 117000000,
       "prevUsers": 117000000,
-      "prevRank": 9,
+      "prevRank": 10,
       "asOf": "Mar 2026",
       "source": "SpaceX IPO filing",
       "sourceUrl": "https://rctrl.com/blog/grok-statistics-2026",
@@ -300,7 +300,7 @@
       "metric": "Monthly",
       "users": 114000000,
       "prevUsers": 114000000,
-      "prevRank": 10,
+      "prevRank": 11,
       "asOf": "Feb 2026",
       "source": "Tencent (official)",
       "sourceUrl": "https://www-web.itiger.com/news/1119639272",
@@ -324,7 +324,7 @@
       "metric": "Monthly",
       "users": 45000000,
       "prevUsers": 45000000,
-      "prevRank": 11,
+      "prevRank": 14,
       "asOf": "Oct 2026",
       "source": "fatjoe",
       "sourceUrl": "https://fatjoe.com/blog/perplexity-ai-stats/",
@@ -352,7 +352,7 @@
       "metric": "Monthly",
       "users": 20000000,
       "prevUsers": 20000000,
-      "prevRank": 12,
+      "prevRank": 16,
       "asOf": "2024 (latest reported)",
       "source": "Sacra",
       "sourceUrl": "https://sqmagazine.co.uk/character-ai-statistics.md",
@@ -361,6 +361,318 @@
       "colors": [
         "#1f2937",
         "#6b7280"
+      ]
+    },
+    {
+      "id": "ernie",
+      "name": "ERNIE",
+      "maker": "Baidu",
+      "color": "#2932e1",
+      "metric": "Monthly",
+      "users": 202000000,
+      "prevUsers": 202000000,
+      "prevRank": 7,
+      "asOf": "Dec 2025",
+      "source": "Baidu Q4 2025 earnings",
+      "sourceUrl": "https://baidu.gcs-web.com/news-releases/news-release-details/baidu-announces-fourth-quarter-and-fiscal-year-2025-results",
+      "color2": "#4e6ef2",
+      "colors": [
+        "#2932e1",
+        "#4e6ef2"
+      ],
+      "history": [
+        {
+          "date": "2025-12",
+          "users": 202000000
+        }
+      ]
+    },
+    {
+      "id": "dola",
+      "name": "Dola",
+      "maker": "ByteDance",
+      "color": "#4f7cff",
+      "metric": "Monthly",
+      "users": 79360000,
+      "prevUsers": 79360000,
+      "prevRank": 12,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#8fd3ff",
+      "colors": [
+        "#4f7cff",
+        "#8fd3ff"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 79360000
+        }
+      ]
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "maker": "HubX",
+      "color": "#0f766e",
+      "metric": "Monthly",
+      "users": 59090000,
+      "prevUsers": 59090000,
+      "prevRank": 13,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#2dd4bf",
+      "colors": [
+        "#0f766e",
+        "#2dd4bf"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 59090000
+        }
+      ]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "maker": "Moonshot AI",
+      "color": "#16191e",
+      "metric": "Monthly",
+      "users": 22690000,
+      "prevUsers": 22690000,
+      "prevRank": 15,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#1783ff",
+      "colors": [
+        "#16191e",
+        "#1783ff"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 22690000
+        }
+      ]
+    },
+    {
+      "id": "ask-ai",
+      "name": "Ask AI",
+      "maker": "Codeway",
+      "color": "#059669",
+      "metric": "Monthly",
+      "users": 18750000,
+      "prevUsers": 18750000,
+      "prevRank": 17,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#34d399",
+      "colors": [
+        "#059669",
+        "#34d399"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 18750000
+        }
+      ]
+    },
+    {
+      "id": "emochi",
+      "name": "Emochi",
+      "maker": "FlowGPT",
+      "color": "#db2777",
+      "metric": "Monthly",
+      "users": 14890000,
+      "prevUsers": 14890000,
+      "prevRank": 18,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#f9a8d4",
+      "colors": [
+        "#db2777",
+        "#f9a8d4"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 14890000
+        }
+      ]
+    },
+    {
+      "id": "chaton",
+      "name": "ChatOn",
+      "maker": "AIBY",
+      "color": "#15803d",
+      "metric": "Monthly",
+      "users": 14110000,
+      "prevUsers": 14110000,
+      "prevRank": 19,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#86efac",
+      "colors": [
+        "#15803d",
+        "#86efac"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 14110000
+        }
+      ]
+    },
+    {
+      "id": "polybuzz",
+      "name": "PolyBuzz",
+      "maker": "Cloud Whale",
+      "color": "#7c3aed",
+      "metric": "Monthly",
+      "users": 13990000,
+      "prevUsers": 13990000,
+      "prevRank": 20,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#c4b5fd",
+      "colors": [
+        "#7c3aed",
+        "#c4b5fd"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 13990000
+        }
+      ]
+    },
+    {
+      "id": "luzia",
+      "name": "Luzia",
+      "maker": "Luzia",
+      "color": "#4338ca",
+      "metric": "Monthly",
+      "users": 11560000,
+      "prevUsers": 11560000,
+      "prevRank": 21,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#a5b4fc",
+      "colors": [
+        "#4338ca",
+        "#a5b4fc"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 11560000
+        }
+      ]
+    },
+    {
+      "id": "talkie",
+      "name": "Talkie",
+      "maker": "MiniMax",
+      "color": "#ea580c",
+      "metric": "Monthly",
+      "users": 11000000,
+      "prevUsers": 11000000,
+      "prevRank": 22,
+      "asOf": "Oct 2026 (estimate)",
+      "source": "Unique, via Reuters",
+      "sourceUrl": "https://ca.investing.com/news/stock-market-news/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns-4982071",
+      "color2": "#fdba74",
+      "colors": [
+        "#ea580c",
+        "#fdba74"
+      ],
+      "history": [
+        {
+          "date": "2026-10",
+          "users": 11000000
+        }
+      ]
+    },
+    {
+      "id": "genie",
+      "name": "Genie",
+      "maker": "AppNation",
+      "color": "#0369a1",
+      "metric": "Monthly",
+      "users": 8110000,
+      "prevUsers": 8110000,
+      "prevRank": 23,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#7dd3fc",
+      "colors": [
+        "#0369a1",
+        "#7dd3fc"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 8110000
+        }
+      ]
+    },
+    {
+      "id": "alice-ai",
+      "name": "Alice AI",
+      "maker": "Yandex",
+      "color": "#6d28d9",
+      "metric": "Monthly",
+      "users": 7970000,
+      "prevUsers": 7970000,
+      "prevRank": 24,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#e879f9",
+      "colors": [
+        "#6d28d9",
+        "#e879f9"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 7970000
+        }
+      ]
+    },
+    {
+      "id": "zhipu-qingyan",
+      "name": "Qingyan",
+      "maker": "Zhipu AI (Z.ai)",
+      "color": "#1d4ed8",
+      "metric": "Monthly",
+      "users": 4820000,
+      "prevUsers": 4820000,
+      "prevRank": 25,
+      "asOf": "Jun 2026 (app only, estimate)",
+      "source": "AICPB global app ranking",
+      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+      "color2": "#60a5fa",
+      "colors": [
+        "#1d4ed8",
+        "#60a5fa"
+      ],
+      "history": [
+        {
+          "date": "2026-06",
+          "users": 4820000
+        }
       ]
     }
   ],
