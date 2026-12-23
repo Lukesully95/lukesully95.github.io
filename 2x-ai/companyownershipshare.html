@@ -66,6 +66,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 .own i{width:14px;height:14px;border-radius:4px;background:#1b3360}
 .own b{font-weight:600;font-size:17px}.own strong{font:700 21px Sora,sans-serif}
 .own small{grid-column:2/4;font-size:14px;color:var(--mute)}
+.lnk{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.lnk a{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:9px 16px;font-size:14px;text-decoration:none}.lnk a:hover{border-color:var(--sky)}
 .fund{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}.fund h3{font-size:20px}.fund>p{color:var(--mute);font-size:14px;margin:6px 0 12px}
 .fund ul{list-style:none;margin:0;padding:0;columns:2;column-gap:36px}.fund li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;break-inside:avoid;font-size:15px}
 .fund li a{color:var(--soft);text-decoration:none}.fund li small{display:block;color:var(--mute);font-size:13px}.fund li a:hover{text-decoration:underline}.fund li b{white-space:nowrap}
@@ -197,7 +198,13 @@ async function more(s){
     co.append(el);
   }catch(e){}
 }
-async function pick(s){await pick0(s);if(cur===s)more(s)}
+function links(s){
+  if(co.querySelector('.lnk'))return;
+  const n='https://www.nasdaq.com/market-activity/stocks/'+encodeURIComponent(s.toLowerCase().replace('-','.')),el=document.createElement('div');el.className='lnk';
+  el.innerHTML=[['Stock price',n],['Latest news',n+'/news-headlines'],['SEC filings',edgar(s)]].map(([a,u])=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).join('');
+  co.prepend(el);
+}
+async function pick(s){await pick0(s);if(cur===s){links(s);more(s)}}
 async function pick0(s){
   if(!find(s))return;cur=s;place();
   if(D[s]){show(s,D[s]);try{await ownP;const f=own.hand?.[s];if(f&&cur===s){const d=fresh(s,D[s],f);if(d!==D[s])show(s,d)}}catch(e){}return}
