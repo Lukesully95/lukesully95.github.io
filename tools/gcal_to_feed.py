@@ -16,7 +16,7 @@ PRIVATE = re.compile(r"therap|doctor|dentist|dermat|psychiat|counsel|medic|pharm
 MASK = re.compile(r"\brice\b|\btherapy\b", re.I)
 
 CATS = [
-    (r"class|marketing|branding|operations|cross-cultural|consumer|analysis|exam|quiz|final|hutter|zile|fordham|lecture|study", "School"),
+    (r"class|anthropology|psychology|comparative cultures|promo comm|media studies|marketing|branding|operations|cross-cultural|consumer|analysis|exam|quiz|final|hutter|zile|fordham|lecture|study", "School"),
     (r"ai business|2x|client|meeting|call|interview|profound|work|pitch", "Work"),
     (r"gym|krav|workout|shower|run\b|lift|yoga|sleep", "Health"),
     (r"flight|travel|train|cape|trip|airport|nantucket|spain", "Travel"),
