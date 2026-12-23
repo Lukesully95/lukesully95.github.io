@@ -1,0 +1,18 @@
+name: Ownership funds test
+on:
+  push:
+    branches: [funds-test]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          python tools/ownership/values.py company-ownership-share
+          (timeout 1500 python -u tools/ownership/funds.py company-ownership-share 2>&1 || true) | tee funds.log
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f funds.log company-ownership-share && git commit -qm "funds test result" && git push
