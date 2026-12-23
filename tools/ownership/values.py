@@ -30,6 +30,7 @@ def add(s0,n,e,c):
 for r in U:
     if r['type']!='Stock':continue
     c=num(r['market_cap']);b=num(rs.get(r['symbol'],{}).get('MarketCap'))
+    if b and c>20*b:c=b                              # bad share count in the main list
     add(r['symbol'],r['name'],r['exchange'],b if (use_rs or not c) and b else c)
 if not any(r[0]=='ET' for r in best.values()) and 'ET' in rs:add('ET','Energy Transfer LP','NYSE',num(rs['ET']['MarketCap'])) # missing from the main list
 rows=sorted(best.values(),key=lambda x:(-x[3],x[1].lower()))
@@ -39,48 +40,19 @@ with open(os.path.join(out,'companies.csv'),'w',newline='') as f:
 json.dump({'updated':str(day),'classes':sorted(v[0] for k,v in best.items() if k in cls)},open(os.path.join(out,'meta.json'),'w'))
 print('UPDATED',day,'| companies',len(rows),'| with value',sum(r[3]>0 for r in rows),'| top',[r[0] for r in rows[:5]])
 
-# ---- value half of the daily "5 big moves" (owners.py adds the ownership half) ----
-D='/tmp/src_ravidn1224';now={r['symbol'].replace('/','-').replace('.','-'):r for r in U if r['type']=='Stock'};prev=None
-if not use_rs:
-    for h in g('-C',D,'log','--format=%H','--','universe.csv').split()[1:]:
-        try:old={r['symbol'].replace('/','-').replace('.','-'):r for r in csv.DictReader(g('-C',D,'show',h+':universe.csv').splitlines())}
-        except Exception:break
-        both=[s for s in now if s in old and num(now[s]['price']) and num(old[s]['price'])]
-        if sum(num(now[s]['price'])!=num(old[s]['price']) for s in both)>.6*len(both):prev=old;break   # the trading day before
-m=lambda v:f'${v/1e12:.2f} trillion' if v>=1e12 else f'${v/1e9:.0f} billion' if v>=1e10 else f'${v/1e9:.1f} billion'
-short=lambda n:re.sub(r',?\s+(Inc|Incorporated|Corp|Corporation|PBC|Ltd|Limited|plc|LLC|L\.?P|N\.?V|S\.?A|Company|Co|Holdings|Platforms)\.?$','',n,flags=re.I).strip(' ,') or n
-val=[]
-if prev:
-    mv=[]
-    for i,(s,n,e,c) in enumerate(rows):
-        a,b=now.get(s),prev.get(s)
-        if c<1e10 or not a or not b or not num(b['price']) or not num(b['market_cap']):continue
-        pc=num(a['price'])/num(b['price'])-1;cc=num(a['market_cap'])/num(b['market_cap'])-1
-        if abs(pc-cc)>.03 or abs(pc)>.6:continue                 # splits, new shares or bad data
-        mv.append((s,short(n),c,pc,c-c/(1+pc)))
-    used=set()
-    def put(x,h,sub):
-        used.add(x[0]);val.append({'s':x[0],'k':'value','h':h,'t':sub,'n':f"{x[3]*100:+.1f}%"})
-    for sign,word in((1,'gained'),(-1,'lost')):
-        x=max(mv,key=lambda x:sign*x[4])
-        if sign*x[4]>0:put(x,f"{x[1]} {word} {m(abs(x[4]))} in value",f"The biggest {'gain' if sign>0 else 'drop'} of any company. It's now worth {m(x[2])}.")
-    for sign,word in((1,'jumped'),(-1,'fell')):
-        l=[x for x in mv if x[0] not in used and sign*x[3]>0]
-        if l:
-            x=max(l,key=lambda x:sign*x[3]);put(x,f"{x[1]} {word} {abs(x[3])*100:.1f}%",f"The biggest percentage {'jump' if sign>0 else 'fall'} among companies worth over $10 billion. It's now worth {m(x[2])}.")
-    old=sorted(mv,key=lambda x:-(x[2]-x[4]))[:25];new=sorted(mv,key=lambda x:-x[2])[:25];pos={x[0]:i for i,x in enumerate(old)}
-    for i,x in enumerate(new):
-        if x[0] in pos and i<pos[x[0]] and x[0] not in used:
-            o=next((y for y in new[i+1:] if pos.get(y[0],99)<pos[x[0]]),None)
-            if o:put(x,f"{x[1]} passed {o[1]} in value",f"{x[1]} is now worth {m(x[2])}, and {o[1]} is worth {m(o[2])}.");break
-# which market close the prices are from
-OFF={'2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24'}
-ct=dt.datetime.fromisoformat(g('-C',D,'log','-1','--format=%cI','--','universe.csv').strip()).astimezone(NY);close=ct.date()
-if ct.hour<17:close-=dt.timedelta(1)
-while close.weekday()>4 or str(close) in OFF:close-=dt.timedelta(1)
-json.dump({'updated':str(day),'close':str(close),'items':val},open(os.path.join(out,'news.json'),'w'))
+# ---- value half of the daily "5 big moves" (owners.py adds the ownership half, news.py saves each day) ----
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import moves
+now={moves.key(r['symbol']):r for r in U if r['type']=='Stock'};names={r[0]:(r[1],r[3]) for r in rows}
+os.makedirs(os.path.join(out,'news'),exist_ok=True);val=[];close=None
+C=moves.closes('/tmp/src_ravidn1224','/tmp/src_lssee003',dt.date.today()-dt.timedelta(19))
+for d in sorted(C):                             # also fills in any day an earlier run missed
+    v=moves.items(C[d],C[moves.prior(d)],names) if moves.prior(d) in C else []
+    if len(v)<4:continue
+    val,close=v,d;f=os.path.join(out,'news',f'{d}.json')
+    if not os.path.exists(f):json.dump({'close':str(d),'items':v},open(f,'w'))
+if close:json.dump({'updated':str(day),'close':str(close),'items':val},open(os.path.join(out,'news.json'),'w'))
 px={s:num(r['price']) for s,r in now.items()}
 for s,*_ in rows:                               # companies only the backup source has
     if not px.get(s) and num(rs.get(s,{}).get('Price')):px[s]=num(rs[s]['Price'])
 json.dump(px,open('/tmp/prices.json','w'))
-print('NEWS',[v['h'] for v in val])
+print('NEWS',close,[v['h'] for v in val])
