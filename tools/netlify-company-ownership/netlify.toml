@@ -1,0 +1,4 @@
+# Serves companyownershipshare.netlify.app from GitHub Pages, so daily updates never need a new Netlify deploy.
+[build]
+  publish = "site"
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
