@@ -208,6 +208,11 @@ a.who{color:inherit; text-decoration:none}
 a.who:hover .nm,a.who:focus-visible .nm{color:var(--accent); text-decoration:underline; text-underline-offset:3px}
 a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--muted); font-weight:500}
 #lchart.few svg{min-width:0}
+.pf{font-size:11.5px; font-weight:700; color:var(--muted)}
+.pf::before{content:""; display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:5px; background:currentColor}
+.pf-official{color:var(--up)}
+.pf-reported{color:var(--accent)}
+.pf-estimate{color:#fbbf24}
 .gtabs{display:flex; flex-wrap:wrap; gap:6px}
 .gtabs button{font:600 12.5px var(--f-body); color:var(--muted); background:var(--panel-2); border:1px solid var(--line); border-radius:999px; padding:7px 12px; cursor:pointer}
 .gtabs button[aria-pressed="true"]{color:var(--accent); border-color:var(--accent)}
@@ -266,7 +271,7 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
 
 
   <footer>
-    Companies report users differently. Some give monthly users, OpenAI gives weekly users, and many of the smaller ones are outside estimates that count app users only. Tools are left out when no number is public or it is not clear who makes them. Business tools are ranked by customers because they rarely share users. Each row shows its metric, date and source so you can check it. The numbers are refreshed every morning from the latest public reports, and the page loads the newest set every time you open it.
+    Companies report users differently. Some give monthly users, OpenAI gives weekly users, and many of the smaller ones are outside estimates that count app users only. Tools are left out when no number is public or it is not clear who makes them. Business tools are ranked by customers because they rarely share users. Each row shows its metric, date and source so you can check it. Official means the number comes from the company, Reported means an article gave it, and Estimate means an outside tracker worked it out. The numbers are refreshed every morning from the latest public reports, and the page loads the newest set every time you open it.
     <div class="brand"><svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true" style="display:block;background:#05070d;border:1px solid #22406e;border-radius:6px;box-sizing:border-box;padding:2px"><path d="M22 62 L50 36 L78 62" fill="none" stroke="#3b82f6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 84 L50 58 L78 84" fill="none" stroke="#3b82f6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/><path d="M22 40 L50 14 L78 40" fill="none" stroke="#7cc4ff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mark">2x AI</span><span>Built by <b>2x AI</b>, an AI marketing studio for small businesses.</span></div>
   </footer>
 </div>
@@ -305,6 +310,8 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
     return u ? `<a class="who" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(b.name)}">${inner}</a>` : `<div class="who">${inner}</div>`;
   }
   const UNIT = {Monthly:"monthly users", Weekly:"weekly users", Daily:"daily users", Total:"total users", Customers:"customers"};
+  const PROOF = {Official:"From the company's own site or filings", Reported:"From an article or report, not the company's own page", Estimate:"An outside estimate"};
+  const tag = b => PROOF[b.proof] ? `<span class="pf pf-${b.proof.toLowerCase()}" title="${esc(PROOF[b.proof])}">${b.proof}</span>` : "";
   let LISTS = [], CUR = null, CGROUP = 0;
   const ACTIVE = ["Monthly","Weekly","Daily"];
   function overall(bots){
@@ -333,7 +340,7 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
       + groups.map(g => { const max = g.items[0]?.users || 1;
       return (groups.length > 1 ? `<div class="glabel">${esc(g.label)}</div>` : "") + g.items.map(b => {
         const url = safeUrl(b.sourceUrl), pct = Math.max(2, b.users / max * 100);
-        return `<div class="row"><div class="rank"><span class="n">${b.rank}</span></div>${who(b)}<div class="barcell"><div class="bar" role="img" aria-label="${esc(b.name)} at ${pct.toFixed(0)}% of the leader"><i style="width:${pct}%;background:${grad(b,"90deg")}"></i></div><div class="meta"><span class="chip">${esc(b.metric)}</span><span>${esc(b.asOf||"")}</span>${b.source ? `<span>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(b.source)}</a>` : esc(b.source)}</span>` : ""}</div></div><div class="users"><span class="big">${fmt(b.users)}</span>${change(b)}${spark(b.history)}</div></div>`;
+        return `<div class="row"><div class="rank"><span class="n">${b.rank}</span></div>${who(b)}<div class="barcell"><div class="bar" role="img" aria-label="${esc(b.name)} at ${pct.toFixed(0)}% of the leader"><i style="width:${pct}%;background:${grad(b,"90deg")}"></i></div><div class="meta"><span class="chip">${esc(b.metric)}</span>${tag(b)}<span>${esc(b.asOf||"")}</span>${b.source ? `<span>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(b.source)}</a>` : esc(b.source)}</span>` : ""}</div></div><div class="users"><span class="big">${fmt(b.users)}</span>${change(b)}${spark(b.history)}</div></div>`;
       }).join("");
     }).join("") + `</section>`;
     if (cg) $("#lchart").classList.toggle("few", cg.items.length <= 5);
@@ -491,7 +498,7 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
         ${who(b)}
         <div class="barcell">
           <div class="bar" role="img" aria-label="${esc(b.name)} at ${pct.toFixed(0)}% of the leader"><i style="width:${pct}%;background:${grad(b,"90deg")}"></i></div>
-          <div class="meta"><span class="chip">${esc(b.metric || "users")}</span>${b.asOf?`<span>${esc(b.asOf)}</span>`:""}${src?`<span>${src}</span>`:""}</div>
+          <div class="meta"><span class="chip">${esc(b.metric || "users")}</span>${tag(b)}${b.asOf?`<span>${esc(b.asOf)}</span>`:""}${src?`<span>${src}</span>`:""}</div>
         </div>
         <div class="users"><span class="big">${fmt(b.users)}</span>${dlHtml}${spark(b.history)}</div>
       </div>`;
