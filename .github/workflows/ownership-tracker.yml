@@ -12,7 +12,7 @@ on:
 
 concurrency:
   group: ownership-tracker
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   update:
@@ -33,7 +33,7 @@ jobs:
       - name: Market values
         run: python tools/ownership/values.py company-ownership-share
       - name: Owners
-        run: python tools/ownership/owners.py company-ownership-share filings-cache.json ${{ github.ref_name == 'ownership-test' && '150' || '' }} 2>&1 | tee owners.log
+        run: python tools/ownership/owners.py company-ownership-share filings-cache.json ${{ github.ref_name == 'ownership-test' && '200 4' || '' }} 2>&1 | tee owners.log
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"

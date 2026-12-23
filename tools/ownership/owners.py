@@ -1,9 +1,10 @@
 """Reads who owns 5%+ of each listed company from SEC Schedule 13D/13G filings.
-Usage: owners.py <site folder> <cache file> [max companies]"""
+Usage: owners.py <site folder> <cache file> [max companies] [max minutes of reading]"""
 import csv,json,re,sys,os,time,threading,datetime as dt,html,collections
 import urllib.request,urllib.error,xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 site,cachef=sys.argv[1:3];limit=int(sys.argv[3]) if len(sys.argv)>3 else 10**9
+mins=float(sys.argv[4]) if len(sys.argv)>4 else 300
 UA={'User-Agent':'2x AI Ownership Tracker lukechristophersullivan@gmail.com','Accept-Encoding':'identity'}
 lock=threading.Lock();nxt=[0.0]
 def get(u,tries=4):
@@ -36,17 +37,23 @@ while (y,q)<=(today.year,(today.month+2)//3):
             a=acc[p[4].rsplit('/',1)[-1][:-4]];a['c'][int(p[0])]=p[1];a['f']=p[2];a['d']=p[3];a['p']=p[4]
     q+=1
     if q>4:y,q=y+1,1
+# Banks and fund managers file about thousands of other companies. For their own page, only look at other big filers.
+seen_in=collections.Counter(c for v in acc.values() for c in v['c'])
+big={c for c,n in seen_in.items() if n>150}
+rank={c:i for i,c in enumerate(cik)}
 # newest filing for each (company, filer) pair
 new={}
 for a,v in acc.items():
     for s in v['c']:
         if s not in cik:continue
         for f in ([x for x in v['c'] if x!=s] or [s]):
+            if s in big and (f not in big or v['p'].split('/')[2]==str(f) and f in cik and seen_in[f]<seen_in[s]):continue
             k=(s,f);o=new.get(k)
             if not o or (v['d'],a)>(acc[o]['d'],o):new[k]=a
-need={a for a in new.values()}
+need={}
+for (s,f),a in new.items():need[a]=min(need.get(a,9e9),rank[s])
 cache=json.load(open(cachef)) if os.path.exists(cachef) else {}
-todo=[a for a in need if a not in cache];print('filings needed',len(need),'to fetch',len(todo),flush=True)
+todo=sorted((a for a in need if a not in cache or 'err' in cache[a]),key=lambda a:need[a]);print('filings needed',len(need),'to fetch',len(todo),flush=True)
 ln=lambda e:e.tag.rsplit('}',1)[-1]
 def txt(e,pat):
     for x in e.iter():
@@ -75,10 +82,13 @@ def one(a):
         return a,{'err':str(x)[:80]}
 t0=time.time();n=0
 with ThreadPoolExecutor(10) as ex:
-    for a,d in ex.map(one,todo):
-        cache[a]=d;n+=1
-        if n%1000==0:
-            json.dump(cache,open(cachef,'w'));print(n,round(time.time()-t0),'s',flush=True)
+    for i in range(0,len(todo),200):
+        if time.time()-t0>mins*60:print('time is up, the rest waits for the next run');break
+        for a,d in ex.map(one,todo[i:i+200]):cache[a]=d;n+=1
+        if n%2000==0:json.dump(cache,open(cachef,'w'))
+        print(n,round(time.time()-t0),'s',flush=True)
+errs=collections.Counter(d['err'][:40] for d in cache.values() if 'err' in d);print('errors',errs.most_common(5))
+pend=collections.Counter(s for (s,f),a in new.items() if a not in cache)
 json.dump({a:d for a,d in cache.items() if a in need and 'err' not in d},open(cachef,'w'))
 def day(s):
     for f in('%m/%d/%Y','%Y-%m-%d','%B %d, %Y','%B %d,%Y'):
@@ -116,5 +126,5 @@ for s,l in res.items():
     multi=int(any(re.search(r'class\s+[a-z]\b|series\s+[a-z]\b',x['c'],re.I) for x in l) or sum(x['p'] for x in l)>100)
     if l:out[cik[s]]=[multi,[[x['n'],x['s'],x['p'],x['d'],x['u'],x['g'],x['c'] if multi else ''] for x in l]]
 ck={v:k for k,v in cik.items()}
-json.dump({'updated':str(today),'none':sorted(ck[s] and s for s in ck if s not in out),'o':out},open(f'{site}/owners.json','w'),separators=(',',':'))
+json.dump({'updated':str(today),'none':sorted(s for s in ck if s not in out and not pend[ck[s]]),'o':out},open(f'{site}/owners.json','w'),separators=(',',':'))
 print(dict(stat),'| companies with owners',len(out),'| none reported',len(ck)-len(out),'| top 60 covered',sum(r['symbol'] in out for r in rows[:60]))
