@@ -1,0 +1,18 @@
+name: safari test
+on:
+  push:
+    branches: [safari-test]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo safaridriver --enable
+          python3 -m venv v && v/bin/pip -q install selenium
+          v/bin/python safari_test.py 2>&1 | tee safari-log.txt || true
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add -f safari-log.txt s*.png; git commit -qm "safari result"; git push
