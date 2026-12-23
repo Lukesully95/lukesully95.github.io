@@ -522,7 +522,8 @@
           "date": "2026-06",
           "users": 14890000
         }
-      ]
+      ],
+      "url": "https://emochi.com/"
     },
     {
       "id": "chaton",
@@ -621,7 +622,8 @@
           "date": "2026-10",
           "users": 11000000
         }
-      ]
+      ],
+      "url": "https://www.talkie-ai.com/"
     },
     {
       "id": "genie",
@@ -2611,7 +2613,13 @@
                 "#111827",
                 "#22d3ee"
               ],
-              "url": "https://www.capcut.com/"
+              "url": "https://www.capcut.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 736000000
+                }
+              ]
             },
             {
               "name": "Jimeng AI",
@@ -2625,6 +2633,17 @@
               "colors": [
                 "#2563eb",
                 "#22d3ee"
+              ],
+              "url": "https://jimeng.jianying.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 90370000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 87360000
+                }
               ]
             },
             {
@@ -2640,7 +2659,17 @@
                 "#7c3aed",
                 "#f472b6"
               ],
-              "url": "https://pixverse.ai/"
+              "url": "https://pixverse.ai/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 18650000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 17420000
+                }
+              ]
             },
             {
               "name": "VivaCut",
@@ -2654,6 +2683,17 @@
               "colors": [
                 "#db2777",
                 "#fb923c"
+              ],
+              "url": "https://apps.apple.com/app/id1489090374",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 11240000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 10620000
+                }
               ]
             },
             {
@@ -2669,13 +2709,44 @@
                 "#059669",
                 "#a3e635"
               ],
-              "url": "https://klingai.com/"
+              "url": "https://klingai.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 13180000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 10260000
+                }
+              ]
             }
           ]
         },
         {
           "label": "By total sign-ups (company claims)",
           "items": [
+            {
+              "name": "Runway",
+              "maker": "AI video studio",
+              "users": 60000000,
+              "metric": "Total",
+              "asOf": "Sep 2026 (company claim)",
+              "source": "AI Business Weekly",
+              "sourceUrl": "https://aibusinessweekly.net/p/runway-ai-statistics",
+              "color": "#18181b",
+              "colors": [
+                "#18181b",
+                "#52525b"
+              ],
+              "url": "https://runwayml.com/",
+              "history": [
+                {
+                  "date": "2026-09",
+                  "users": 60000000
+                }
+              ]
+            },
             {
               "name": "HeyGen",
               "maker": "AI avatar videos",
@@ -2689,32 +2760,57 @@
                 "#6d28d9",
                 "#38bdf8"
               ],
-              "url": "https://www.heygen.com/"
+              "url": "https://www.heygen.com/",
+              "history": [
+                {
+                  "date": "2026-06",
+                  "users": 30000000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 40000000
+                }
+              ]
             },
             {
               "name": "Higgsfield",
               "maker": "AI video studio",
-              "users": 30000000,
+              "users": 32000000,
               "metric": "Total",
-              "asOf": "Aug 2026 (company claim)",
-              "source": "WOWTALE",
-              "sourceUrl": "https://en.wowtale.net/2026/08/18/234760/",
+              "asOf": "Sep 2026 (company claim)",
+              "source": "note.com report",
+              "sourceUrl": "https://note.com/quiet_spirea2390/n/n08cb8dea20d8?hl=en",
               "color": "#3f6212",
               "colors": [
                 "#3f6212",
                 "#bef264"
               ],
-              "url": "https://higgsfield.ai/"
+              "url": "https://higgsfield.ai/",
+              "history": [
+                {
+                  "date": "2026-02",
+                  "users": 22000000
+                },
+                {
+                  "date": "2026-08-17",
+                  "users": 30000000
+                },
+                {
+                  "date": "2026-09-29",
+                  "users": 32000000
+                }
+              ]
             }
           ]
         }
-      ]
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "id": "image",
       "tab": "Image",
       "title": "Top AI image apps",
-      "note": "Ranked by monthly users. Midjourney is left out because it does not share a monthly number.",
+      "note": "Ranked by monthly users. Midjourney does not publish monthly users, so its estimated sign-ups are listed separately.",
       "groups": [
         {
           "label": "By monthly users",
@@ -2732,7 +2828,13 @@
                 "#e11d48",
                 "#f9a8d4"
               ],
-              "url": "https://www.meitu.com/"
+              "url": "https://www.meitu.com/",
+              "history": [
+                {
+                  "date": "2026-06",
+                  "users": 282000000
+                }
+              ]
             },
             {
               "name": "Canva",
@@ -2747,7 +2849,13 @@
                 "#00a5b5",
                 "#7d2ae8"
               ],
-              "url": "https://www.canva.com/"
+              "url": "https://www.canva.com/",
+              "history": [
+                {
+                  "date": "2025-12",
+                  "users": 265000000
+                }
+              ]
             },
             {
               "name": "Picsart",
@@ -2762,7 +2870,13 @@
                 "#c026d3",
                 "#fb7185"
               ],
-              "url": "https://picsart.com/"
+              "url": "https://picsart.com/",
+              "history": [
+                {
+                  "date": "2024-12",
+                  "users": 150000000
+                }
+              ]
             },
             {
               "name": "AI Mirror",
@@ -2776,6 +2890,17 @@
               "colors": [
                 "#4338ca",
                 "#c084fc"
+              ],
+              "url": "https://apps.apple.com/app/id6444888896",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 34880000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 34900000
+                }
               ]
             },
             {
@@ -2790,6 +2915,17 @@
               "colors": [
                 "#0f766e",
                 "#5eead4"
+              ],
+              "url": "https://play.google.com/store/apps/details?id=photo.editor.photoeditor.photoeditorpro",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 18350000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 18060000
+                }
               ]
             },
             {
@@ -2805,7 +2941,17 @@
                 "#b45309",
                 "#fcd34d"
               ],
-              "url": "https://www.faceapp.com/"
+              "url": "https://www.faceapp.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 18190000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 16760000
+                }
+              ]
             },
             {
               "name": "Remini",
@@ -2820,7 +2966,17 @@
                 "#be123c",
                 "#fda4af"
               ],
-              "url": "https://remini.ai/"
+              "url": "https://remini.ai/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 17320000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 15640000
+                }
+              ]
             },
             {
               "name": "Retake AI",
@@ -2834,6 +2990,17 @@
               "colors": [
                 "#0369a1",
                 "#7dd3fc"
+              ],
+              "url": "https://play.google.com/store/apps/details?id=com.codespaceapps.you",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 16060000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 15290000
+                }
               ]
             },
             {
@@ -2849,11 +3016,48 @@
                 "#5b21b6",
                 "#a78bfa"
               ],
-              "url": "https://www.photoroom.com/"
+              "url": "https://www.photoroom.com/",
+              "history": [
+                {
+                  "date": "2026-05",
+                  "users": 9210000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 8340000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "By total sign-ups (outside estimates)",
+          "items": [
+            {
+              "name": "Midjourney",
+              "maker": "AI image generator",
+              "users": 19830000,
+              "metric": "Total",
+              "asOf": "Jan 2026 (outside estimate)",
+              "source": "Morphed",
+              "sourceUrl": "https://morphed.app/stats/midjourney-statistics",
+              "color": "#1e293b",
+              "colors": [
+                "#1e293b",
+                "#94a3b8"
+              ],
+              "url": "https://www.midjourney.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 19830000
+                }
+              ]
             }
           ]
         }
-      ]
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "id": "coding",
@@ -2877,7 +3081,21 @@
                 "#0d0d0d",
                 "#4a4a4a"
               ],
-              "url": "https://chatgpt.com/codex/"
+              "url": "https://chatgpt.com/codex/",
+              "history": [
+                {
+                  "date": "2026-06-02",
+                  "users": 5000000
+                },
+                {
+                  "date": "2026-07-13",
+                  "users": 7000000
+                },
+                {
+                  "date": "2026-07-20",
+                  "users": 8000000
+                }
+              ]
             },
             {
               "name": "Claude Code",
@@ -2892,7 +3110,13 @@
                 "#d97757",
                 "#c15f3c"
               ],
-              "url": "https://www.claude.com/product/claude-code"
+              "url": "https://www.claude.com/product/claude-code",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 2000000
+                }
+              ]
             },
             {
               "name": "Cursor",
@@ -2907,7 +3131,13 @@
                 "#334155",
                 "#94a3b8"
               ],
-              "url": "https://cursor.com/"
+              "url": "https://cursor.com/",
+              "history": [
+                {
+                  "date": "2026-03",
+                  "users": 1000000
+                }
+              ]
             }
           ]
         },
@@ -2927,7 +3157,13 @@
                 "#6d28d9",
                 "#38bdf8"
               ],
-              "url": "https://github.com/features/copilot"
+              "url": "https://github.com/features/copilot",
+              "history": [
+                {
+                  "date": "2026-07",
+                  "users": 50000000
+                }
+              ]
             },
             {
               "name": "Replit",
@@ -2942,7 +3178,13 @@
                 "#ea580c",
                 "#fdba74"
               ],
-              "url": "https://replit.com/"
+              "url": "https://replit.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 50000000
+                }
+              ]
             },
             {
               "name": "Lovable",
@@ -2957,7 +3199,13 @@
                 "#e11d48",
                 "#fb923c"
               ],
-              "url": "https://lovable.dev/"
+              "url": "https://lovable.dev/",
+              "history": [
+                {
+                  "date": "2025-11",
+                  "users": 8000000
+                }
+              ]
             },
             {
               "name": "Bolt",
@@ -2972,7 +3220,17 @@
                 "#1d4ed8",
                 "#60a5fa"
               ],
-              "url": "https://bolt.new/"
+              "url": "https://bolt.new/",
+              "history": [
+                {
+                  "date": "2025-03",
+                  "users": 5000000
+                },
+                {
+                  "date": "2025-12",
+                  "users": 7000000
+                }
+              ]
             },
             {
               "name": "v0",
@@ -2987,7 +3245,13 @@
                 "#18181b",
                 "#71717a"
               ],
-              "url": "https://v0.app/"
+              "url": "https://v0.app/",
+              "history": [
+                {
+                  "date": "2026-02",
+                  "users": 4000000
+                }
+              ]
             },
             {
               "name": "Base44",
@@ -3002,11 +3266,18 @@
                 "#c2410c",
                 "#fbbf24"
               ],
-              "url": "https://base44.com/"
+              "url": "https://base44.com/",
+              "history": [
+                {
+                  "date": "2025-11",
+                  "users": 2000000
+                }
+              ]
             }
           ]
         }
-      ]
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "id": "marketing",
@@ -3030,7 +3301,13 @@
                 "#047857",
                 "#6ee7b7"
               ],
-              "url": "https://www.brevo.com/"
+              "url": "https://www.brevo.com/",
+              "history": [
+                {
+                  "date": "2026-10",
+                  "users": 600000
+                }
+              ]
             },
             {
               "name": "HubSpot",
@@ -3045,7 +3322,33 @@
                 "#ea580c",
                 "#fb923c"
               ],
-              "url": "https://www.hubspot.com/"
+              "url": "https://www.hubspot.com/",
+              "history": [
+                {
+                  "date": "2025-03-31",
+                  "users": 258258
+                },
+                {
+                  "date": "2025-06-30",
+                  "users": 267982
+                },
+                {
+                  "date": "2025-09-30",
+                  "users": 278880
+                },
+                {
+                  "date": "2026-03-31",
+                  "users": 299458
+                },
+                {
+                  "date": "2026-06-30",
+                  "users": 306446
+                },
+                {
+                  "date": "2026-09-30",
+                  "users": 311704
+                }
+              ]
             },
             {
               "name": "Klaviyo",
@@ -3060,7 +3363,25 @@
                 "#7f1d1d",
                 "#f87171"
               ],
-              "url": "https://www.klaviyo.com/"
+              "url": "https://www.klaviyo.com/",
+              "history": [
+                {
+                  "date": "2025-06-30",
+                  "users": 176000
+                },
+                {
+                  "date": "2026-03-31",
+                  "users": 196000
+                },
+                {
+                  "date": "2026-06-30",
+                  "users": 205000
+                },
+                {
+                  "date": "2026-09-30",
+                  "users": 211000
+                }
+              ]
             },
             {
               "name": "ActiveCampaign",
@@ -3075,7 +3396,13 @@
                 "#1d4ed8",
                 "#93c5fd"
               ],
-              "url": "https://www.activecampaign.com/"
+              "url": "https://www.activecampaign.com/",
+              "history": [
+                {
+                  "date": "2026-11",
+                  "users": 180000
+                }
+              ]
             },
             {
               "name": "Semrush",
@@ -3090,11 +3417,22 @@
                 "#c2410c",
                 "#fdba74"
               ],
-              "url": "https://www.semrush.com/"
+              "url": "https://www.semrush.com/",
+              "history": [
+                {
+                  "date": "2024-09-30",
+                  "users": 117000
+                },
+                {
+                  "date": "2025-06-30",
+                  "users": 116000
+                }
+              ]
             }
           ]
         }
-      ]
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "id": "crm",
@@ -3118,7 +3456,13 @@
                 "#b91c1c",
                 "#facc15"
               ],
-              "url": "https://www.zoho.com/crm/"
+              "url": "https://www.zoho.com/crm/",
+              "history": [
+                {
+                  "date": "2026-02",
+                  "users": 1000000
+                }
+              ]
             },
             {
               "name": "HubSpot",
@@ -3133,7 +3477,33 @@
                 "#ea580c",
                 "#fb923c"
               ],
-              "url": "https://www.hubspot.com/"
+              "url": "https://www.hubspot.com/",
+              "history": [
+                {
+                  "date": "2025-03-31",
+                  "users": 258258
+                },
+                {
+                  "date": "2025-06-30",
+                  "users": 267982
+                },
+                {
+                  "date": "2025-09-30",
+                  "users": 278880
+                },
+                {
+                  "date": "2026-03-31",
+                  "users": 299458
+                },
+                {
+                  "date": "2026-06-30",
+                  "users": 306446
+                },
+                {
+                  "date": "2026-09-30",
+                  "users": 311704
+                }
+              ]
             },
             {
               "name": "monday.com",
@@ -3148,7 +3518,13 @@
                 "#6d28d9",
                 "#f43f5e"
               ],
-              "url": "https://monday.com/crm"
+              "url": "https://monday.com/crm",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 250000
+                }
+              ]
             },
             {
               "name": "Salesforce",
@@ -3163,7 +3539,13 @@
                 "#0284c7",
                 "#7dd3fc"
               ],
-              "url": "https://www.salesforce.com/"
+              "url": "https://www.salesforce.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 150000
+                }
+              ]
             },
             {
               "name": "Pipedrive",
@@ -3178,7 +3560,13 @@
                 "#166534",
                 "#4ade80"
               ],
-              "url": "https://www.pipedrive.com/"
+              "url": "https://www.pipedrive.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 100000
+                }
+              ]
             },
             {
               "name": "Freshworks",
@@ -3193,11 +3581,18 @@
                 "#1e40af",
                 "#34d399"
               ],
-              "url": "https://www.freshworks.com/"
+              "url": "https://www.freshworks.com/",
+              "history": [
+                {
+                  "date": "2026-09",
+                  "users": 25498
+                }
+              ]
             }
           ]
         }
-      ]
+      ],
+      "checkedAt": "2026-12-23"
     },
     {
       "id": "finance",
@@ -3221,7 +3616,21 @@
                 "#0891b2",
                 "#67e8f9"
               ],
-              "url": "https://www.xero.com/"
+              "url": "https://www.xero.com/",
+              "history": [
+                {
+                  "date": "2025-09-30",
+                  "users": 4590000
+                },
+                {
+                  "date": "2026-03-31",
+                  "users": 4920000
+                },
+                {
+                  "date": "2026-09-30",
+                  "users": 5146000
+                }
+              ]
             },
             {
               "name": "BILL",
@@ -3236,7 +3645,17 @@
                 "#c2410c",
                 "#fdba74"
               ],
-              "url": "https://www.bill.com/"
+              "url": "https://www.bill.com/",
+              "history": [
+                {
+                  "date": "2026-06-30",
+                  "users": 479300
+                },
+                {
+                  "date": "2026-09-30",
+                  "users": 475300
+                }
+              ]
             },
             {
               "name": "Ramp",
@@ -3251,7 +3670,25 @@
                 "#3f6212",
                 "#d9f99d"
               ],
-              "url": "https://ramp.com/"
+              "url": "https://ramp.com/",
+              "history": [
+                {
+                  "date": "2025-11",
+                  "users": 50000
+                },
+                {
+                  "date": "2026-06-01",
+                  "users": 70000
+                },
+                {
+                  "date": "2026-10-01",
+                  "users": 85000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 100000
+                }
+              ]
             },
             {
               "name": "Brex",
@@ -3266,7 +3703,13 @@
                 "#9a3412",
                 "#fb923c"
               ],
-              "url": "https://www.brex.com/"
+              "url": "https://www.brex.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 25000
+                }
+              ]
             },
             {
               "name": "Navan",
@@ -3281,7 +3724,13 @@
                 "#5b21b6",
                 "#c4b5fd"
               ],
-              "url": "https://navan.com/"
+              "url": "https://navan.com/",
+              "history": [
+                {
+                  "date": "2026-01",
+                  "users": 12500
+                }
+              ]
             },
             {
               "name": "AlphaSense",
@@ -3296,11 +3745,204 @@
                 "#1e3a8a",
                 "#60a5fa"
               ],
-              "url": "https://www.alpha-sense.com/"
+              "url": "https://www.alpha-sense.com/",
+              "history": [
+                {
+                  "date": "2026-06",
+                  "users": 7000
+                },
+                {
+                  "date": "2026-10-06",
+                  "users": 8000
+                }
+              ]
             }
           ]
         }
-      ]
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "legal",
+      "tab": "Legal",
+      "title": "Top AI legal tools",
+      "note": "Some legal tools count people and others only count law firms, so they are ranked in two groups. CoCounsel also covers tax and accounting.",
+      "groups": [
+        {
+          "label": "By people using it",
+          "items": [
+            {
+              "name": "CoCounsel",
+              "maker": "Thomson Reuters",
+              "users": 1000000,
+              "metric": "Total",
+              "asOf": "Feb 2026",
+              "source": "Thomson Reuters",
+              "sourceUrl": "https://ir.thomsonreuters.com/static-files/251a6aea-1795-4744-bb13-dafffd47ce43",
+              "color": "#ea580c",
+              "colors": [
+                "#ea580c",
+                "#fdba74"
+              ],
+              "url": "https://www.thomsonreuters.com/en/cocounsel",
+              "history": [
+                {
+                  "date": "2026-02-24",
+                  "users": 1000000
+                }
+              ]
+            },
+            {
+              "name": "Clio",
+              "maker": "Law firm software with AI",
+              "users": 400000,
+              "metric": "Total",
+              "asOf": "Nov 2026 (over 400K)",
+              "source": "The Flywheel",
+              "sourceUrl": "https://wetheflywheel.com/en/guides/best-ai-legal-platforms/",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#60a5fa"
+              ],
+              "url": "https://www.clio.com/",
+              "history": [
+                {
+                  "date": "2026-11",
+                  "users": 400000
+                }
+              ]
+            },
+            {
+              "name": "Harvey",
+              "maker": "AI for lawyers",
+              "users": 200000,
+              "metric": "Total",
+              "asOf": "Oct 2026 (over 200K)",
+              "source": "Harvey",
+              "sourceUrl": "https://www.harvey.ai/customers",
+              "color": "#18181b",
+              "colors": [
+                "#18181b",
+                "#a8a29e"
+              ],
+              "url": "https://www.harvey.ai/",
+              "history": [
+                {
+                  "date": "2026-03",
+                  "users": 100000
+                },
+                {
+                  "date": "2026-07",
+                  "users": 142000
+                },
+                {
+                  "date": "2026-10",
+                  "users": 200000
+                }
+              ]
+            },
+            {
+              "name": "Legora",
+              "maker": "AI for lawyers",
+              "users": 150000,
+              "metric": "Total",
+              "asOf": "Dec 2026 (over 150K)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/legaltech-top-startups",
+              "color": "#7c2d12",
+              "colors": [
+                "#7c2d12",
+                "#fb923c"
+              ],
+              "url": "https://legora.com/",
+              "history": [
+                {
+                  "date": "2026-10",
+                  "users": 140000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 150000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "By law firms and legal teams",
+          "items": [
+            {
+              "name": "Spellbook",
+              "maker": "Contract drafting",
+              "users": 5000,
+              "metric": "Customers",
+              "asOf": "Nov 2026 (over 5,000)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/legal-ai-top-revenue",
+              "color": "#6d28d9",
+              "colors": [
+                "#6d28d9",
+                "#c4b5fd"
+              ],
+              "url": "https://spellbook.com/",
+              "history": [
+                {
+                  "date": "2026-09",
+                  "users": 4500
+                },
+                {
+                  "date": "2026-11",
+                  "users": 5000
+                }
+              ]
+            },
+            {
+              "name": "EvenUp",
+              "maker": "Injury claims",
+              "users": 2000,
+              "metric": "Customers",
+              "asOf": "Dec 2026 (over 2,000)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/legaltech-top-startups",
+              "color": "#0f766e",
+              "colors": [
+                "#0f766e",
+                "#5eead4"
+              ],
+              "url": "https://www.evenuplaw.com/",
+              "history": [
+                {
+                  "date": "2026-12",
+                  "users": 2000
+                }
+              ]
+            },
+            {
+              "name": "Eve",
+              "maker": "Plaintiff law firms",
+              "users": 2000,
+              "metric": "Customers",
+              "asOf": "Dec 2026 (nearly 2,000)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/legaltech-top-startups",
+              "color": "#be185d",
+              "colors": [
+                "#be185d",
+                "#f9a8d4"
+              ],
+              "url": "https://www.eve.legal/",
+              "history": [
+                {
+                  "date": "2026-12",
+                  "users": 2000
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-23"
     }
   ]
 }

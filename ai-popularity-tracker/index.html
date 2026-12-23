@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AI Tracker</title>
-<meta name="description" content="Daily AI news plus rankings of the most-used AI chatbots, video, image, coding, marketing, CRM and finance tools.">
-<meta property="og:title" content="AI Popularity Tracker"><meta property="og:description" content="Daily AI news plus rankings of the most-used AI chatbots, video, image, coding, marketing, CRM and finance tools.">
+<meta name="description" content="Daily AI news plus rankings of the most-used AI chatbots, video, image, coding, marketing, CRM, finance and legal tools.">
+<meta property="og:title" content="AI Popularity Tracker"><meta property="og:description" content="Daily AI news plus rankings of the most-used AI chatbots, video, image, coding, marketing, CRM, finance and legal tools.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://ai-popularity-tracker.netlify.app/"><meta property="og:image" content="https://ai-popularity-tracker.netlify.app/og2.jpg?v=202612230533"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI Popularity Tracker"><meta name="twitter:image" content="https://ai-popularity-tracker.netlify.app/og2.jpg?v=202612230533">
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
@@ -196,7 +196,7 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radi
 .ndays select:focus-visible{outline:2px solid var(--accent); outline-offset:1px}
 .cats{display:flex; gap:6px; overflow-x:auto; padding:5px; border-radius:14px; background:var(--panel); border:1px solid var(--line); scrollbar-width:none}
 .cats::-webkit-scrollbar{display:none}
-.cats button{flex:1 0 auto; font:700 14.5px var(--f-body); color:var(--muted); background:none; border:0; padding:11px 16px; border-radius:10px; cursor:pointer; white-space:nowrap}
+.cats button{flex:1 0 auto; font:700 14px var(--f-body); color:var(--muted); background:none; border:0; padding:11px 13px; border-radius:10px; cursor:pointer; white-space:nowrap}
 .cats button:hover{color:var(--fg)}
 .cats button[aria-selected="true"]{background:var(--accent-soft); color:var(--accent)}
 .cats button:focus-visible{outline:2px solid var(--accent); outline-offset:-2px}
@@ -207,6 +207,12 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radi
 a.who{color:inherit; text-decoration:none}
 a.who:hover .nm,a.who:focus-visible .nm{color:var(--accent); text-decoration:underline; text-underline-offset:3px}
 a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--muted); font-weight:500}
+#lchart.few svg{min-width:0}
+.gtabs{display:flex; flex-wrap:wrap; gap:6px}
+.gtabs button{font:600 12.5px var(--f-body); color:var(--muted); background:var(--panel-2); border:1px solid var(--line); border-radius:999px; padding:7px 12px; cursor:pointer}
+.gtabs button[aria-pressed="true"]{color:var(--accent); border-color:var(--accent)}
+.chk{white-space:nowrap; color:var(--accent)}
+.dl small{display:block; font-size:10.5px; color:var(--muted); font-weight:400}
 .users .un{font-family:var(--f-mono); font-size:11.5px; color:var(--muted)}
 </style>
 
@@ -299,27 +305,59 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
     return u ? `<a class="who" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(b.name)}">${inner}</a>` : `<div class="who">${inner}</div>`;
   }
   const UNIT = {Monthly:"monthly users", Weekly:"weekly users", Daily:"daily users", Total:"total users", Customers:"customers"};
-  let LISTS = [];
+  let LISTS = [], CUR = null, CGROUP = 0;
+  const ACTIVE = ["Monthly","Weekly","Daily"];
+  function overall(bots){
+    const all = bots.map(b => ({...b, maker:"Chatbot"}));
+    LISTS.forEach(l => l.groups.forEach(g => g.items.forEach(b => { if (ACTIVE.includes(b.metric)) all.push({...b, maker: l.tab}); })));
+    return {id:"overall", tab:"Top 25", title:"Top 25 AIs overall", checkedAt: LISTS[0] && LISTS[0].checkedAt,
+      note:"Chatbots, video, image and coding tools in one ranking, by active users. Tools that only share total sign-ups or customers are left out so the comparison stays fair. Canva, CapCut and Meitu count everyone using the app, not just its AI features.",
+      groups:[{label:"By active users", items: all.filter(b => isFinite(b.users)).sort((a,b) => b.users - a.users).slice(0, 25)}]};
+  }
+  function change(b){
+    const dl = delta(b);
+    const col = v => v > 0 ? "var(--up)" : v < 0 ? "var(--down)" : "var(--flat)", txt = v => (v > 0 ? "+" : "") + (v*100).toFixed(1) + "%";
+    if (num(dl)) return `<span class="dl" style="color:${col(dl)}">${txt(dl)}</span>`;
+    const lr = lastReport(b);
+    return num(lr) ? `<span class="dl" style="color:${col(lr)}" title="Change between the last two published numbers">${txt(lr)} <small>last report</small></span>`
+      : `<span class="dl" style="color:var(--flat)" title="Only one number has been published so far">no change yet</span>`;
+  }
   function renderList(l){
-    $("#p-other").innerHTML = `<section class="board" aria-labelledby="lh"><div class="board-head"><h2 id="lh">${esc(l.title)}</h2></div>${l.note ? `<p class="lnote">${esc(l.note)}</p>` : ""}` + l.groups.map(g => {
-      const items = g.items.filter(b => b && b.name && isFinite(b.users)).sort((a,b) => b.users - a.users), max = items[0]?.users || 1;
-      return (l.groups.length > 1 ? `<div class="glabel">${esc(g.label)}</div>` : "") + items.map((b,i) => {
+    CUR = l;
+    const groups = l.groups.map(g => { const items = g.items.filter(b => b && b.name && isFinite(b.users)).map(b => ({...b})).sort((a,b) => b.users - a.users); items.forEach((b,i) => b.rank = i + 1); return {label:g.label, items}; });
+    const charts = groups.filter(g => g.items.length > 1); if (CGROUP >= charts.length) CGROUP = 0;
+    const cg = charts[CGROUP], unit = g => g.items.every(b => b.metric === "Customers") ? "Customers" : "Users";
+    const chk = pdate(l.checkedAt), when = chk ? "Checked " + chk.toLocaleDateString("en-US",{month:"short",day:"numeric"}) : "";
+    $("#p-other").innerHTML = (cg ? `<section class="chartbox"><div class="hd"><h2>${unit(cg)} by tool</h2>${charts.length > 1 ? `<div class="gtabs">${charts.map((g,i) => `<button data-g="${i}" aria-pressed="${i===CGROUP}">${esc(g.label)}</button>`).join("")}</div>` : `<span class="note">${cg.items.length > 10 ? "Top 10" : "All " + cg.items.length}</span>`}</div><div class="chart-scroll" id="lchart"></div></section>` : "")
+      + `<section class="board" aria-labelledby="lh"><div class="board-head"><h2 id="lh">${esc(l.title)}</h2><div class="ptabs" aria-label="Change period">${Object.keys(PERIODS).map(p => `<button data-lp="${p}" aria-selected="${p===PERIOD}">${p[0].toUpperCase()+p.slice(1)}</button>`).join("")}</div></div><p class="lnote">${esc(l.note||"")}${when ? ` <span class="chk">${when}</span>` : ""}</p>`
+      + groups.map(g => { const max = g.items[0]?.users || 1;
+      return (groups.length > 1 ? `<div class="glabel">${esc(g.label)}</div>` : "") + g.items.map(b => {
         const url = safeUrl(b.sourceUrl), pct = Math.max(2, b.users / max * 100);
-        return `<div class="row"><div class="rank"><span class="n">${i+1}</span></div>${who(b)}<div class="barcell"><div class="bar" role="img" aria-label="${esc(b.name)} at ${pct.toFixed(0)}% of the leader"><i style="width:${pct}%;background:${grad(b,"90deg")}"></i></div><div class="meta"><span class="chip">${esc(b.metric)}</span><span>${esc(b.asOf||"")}</span>${b.source ? `<span>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(b.source)}</a>` : esc(b.source)}</span>` : ""}</div></div><div class="users"><span class="big">${fmt(b.users)}</span><span class="un">${UNIT[b.metric]||"users"}</span></div></div>`;
+        return `<div class="row"><div class="rank"><span class="n">${b.rank}</span></div>${who(b)}<div class="barcell"><div class="bar" role="img" aria-label="${esc(b.name)} at ${pct.toFixed(0)}% of the leader"><i style="width:${pct}%;background:${grad(b,"90deg")}"></i></div><div class="meta"><span class="chip">${esc(b.metric)}</span><span>${esc(b.asOf||"")}</span>${b.source ? `<span>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(b.source)}</a>` : esc(b.source)}</span>` : ""}</div></div><div class="users"><span class="big">${fmt(b.users)}</span>${change(b)}${spark(b.history)}</div></div>`;
       }).join("");
     }).join("") + `</section>`;
+    if (cg) $("#lchart").classList.toggle("few", cg.items.length <= 5);
+    if (cg) drawChart(cg.items.slice(0, 10), $("#lchart"), l.title);
   }
+  $("#p-other").addEventListener("click", e => {
+    const p = e.target.closest("[data-lp]"), g = e.target.closest("[data-g]");
+    if (p) document.querySelector(`#p-chatbots .ptabs [data-p="${p.dataset.lp}"]`).click();
+    if (g) CGROUP = +g.dataset.g;
+    if ((p || g) && CUR) renderList(CUR);
+  });
   function pick(id, push){
-    const l = LISTS.find(x => x.id === id);
-    if (!l) id = "chatbots";
+    const l = LISTS.find(x => x.id === id) || (id === "chatbots" ? null : LISTS[0]);
+    id = l ? l.id : "chatbots"; CGROUP = 0;
     document.querySelectorAll("#cats button").forEach(b => b.setAttribute("aria-selected", b.dataset.c === id ? "true" : "false"));
     $("#p-chatbots").hidden = !!l; $("#p-other").hidden = !l;
     if (l) renderList(l);
-    if (push) try { history.replaceState(null, "", id === "chatbots" ? location.pathname + location.search : "#" + id); } catch(_) {}
+    if (push) try { history.replaceState(null, "", "#" + id); } catch(_) {}
   }
-  function setupLists(lists){
+  function setupLists(lists, bots){
     LISTS = (Array.isArray(lists) ? lists : []).filter(l => l && l.id && Array.isArray(l.groups));
-    $("#cats").innerHTML = [{id:"chatbots",tab:"Chatbots"}, ...LISTS].map(l => `<button role="tab" data-c="${esc(l.id)}">${esc(l.tab)}</button>`).join("");
+    if (!LISTS.length) return;
+    LISTS.unshift(overall(bots || []));
+    $("#cats").innerHTML = [LISTS[0], {id:"chatbots",tab:"Chatbots"}, ...LISTS.slice(1)].map(l => `<button role="tab" data-c="${esc(l.id)}">${esc(l.tab)}</button>`).join("");
     $("#cats").addEventListener("click", e => { const b = e.target.closest("button"); if (b) pick(b.dataset.c, true); });
     pick(location.hash.slice(1), false);
   }
@@ -361,7 +399,7 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
     const f = raw / p;
     return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p;
   }
-  function drawChart(top){
+  function drawChart(top, el, label){
     const W = 960, H = 340, L = 56, R = 12, T = 28, B = 56;
     const iw = W - L - R, ih = H - T - B;
     const max = top[0].users;
@@ -376,13 +414,13 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
     const bars = top.map((b,i) => {
       const cx = L + slot * i + slot / 2, x = cx - bw / 2, yy = y(b.users), h = Math.max(2, T + ih - yy);
       const col = /^#[0-9a-f]{3,8}$/i.test(b.color||"") ? b.color : "#5b6b8c";
-      return `<g><title>${esc(b.name)}: ${fmt(b.users)} ${esc((b.metric||"").toLowerCase())} users</title>
+      return `<g><title>${esc(b.name)}: ${fmt(b.users)} ${UNIT[b.metric]||"users"}</title>
         <rect class="c-bar" x="${x}" y="${T+ih-h}" width="${bw}" height="${h}" rx="7" fill="${col}" style="animation-delay:${i*60}ms"/>
         <text class="c-val" x="${cx}" y="${T+ih-h-8}" text-anchor="middle">${fmt(b.users)}</text>
         <text class="c-name" x="${cx}" y="${T+ih+20}" text-anchor="middle">${esc(b.name)}</text>
         <text class="c-rank" x="${cx}" y="${T+ih+38}" text-anchor="middle">#${b.rank}</text></g>`;
     }).join("");
-    $("#chart").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart of users for the top 10 chatbots">${g}${bars}</svg>`;
+    (el || $("#chart")).innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart of ${esc(label || "users for the top 10 chatbots")}">${g}${bars}</svg>`;
   }
 
   function render(bots, status){
@@ -482,7 +520,7 @@ a.who .nm::after{content:"↗"; font-size:12px; margin-left:5px; color:var(--mut
         LAST = [d.bots || [], d.status || null];
         render(LAST[0].map(x => ({...x})), LAST[1]);
         renderNews(d.news || [], d.newsArchive, d.status);
-        setupLists(d.lists);
+        setupLists(d.lists, d.bots || []);
         return;
       } catch (_) {}
     }
