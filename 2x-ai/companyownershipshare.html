@@ -45,14 +45,13 @@ nav .btn{padding:10px 16px;min-height:44px;font-size:14px;border-radius:10px}
 header{padding:36px 0 22px}
 h1{font-size:clamp(32px,5vw,50px);font-weight:800}
 header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
-.search{position:relative;max-width:680px}
+.search{position:relative;margin-bottom:28px}
 .search input{width:100%;background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:18px}
 .search input::placeholder{color:#7f9ac2}
 </style>
 <header><div class="wrap">
   <h1>See who owns any public company</h1>
   <p>Click a company and its owners open right underneath, with how much each one holds.</p>
-  <div class="search"><input id="q" type="search" autocomplete="off" aria-label="Search by company or ticker" placeholder="Search a company or ticker"></div>
 </div></header>
 
 <style>
@@ -65,10 +64,12 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 .cap{font-size:14px;color:var(--mute);margin-top:12px}
 .own{list-style:none;margin:0;padding:0}
 .own li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}
+.own{counter-reset:r}.own li:not(.x) b::before{counter-increment:r;content:counter(r) ". ";color:var(--mute)}
 .own li:first-child{border-top:0;padding-top:0}
 .own i{width:14px;height:14px;border-radius:4px;background:#1b3360}
 .own b{font-weight:600;font-size:17px}.own strong{font:700 21px Sora,sans-serif}
 .own small{grid-column:2/4;font-size:14px;color:var(--mute)}
+.abt{font-size:17px;max-width:75ch;margin:0 0 18px;color:var(--soft)}.abt a{font-size:14px;white-space:nowrap}
 .lnk{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.lnk a{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:9px 16px;font-size:14px;text-decoration:none}.lnk a:hover{border-color:var(--sky)}
 .fund{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}.fund h3{font-size:20px}.fund>p{color:var(--mute);font-size:14px;margin:6px 0 12px}
 .fund ul{list-style:none;margin:0;padding:0;columns:2;column-gap:36px}.fund li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;break-inside:avoid;font-size:15px}
@@ -84,6 +85,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 <style>
 .news{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px);margin-bottom:36px}
 .news h2{font-size:clamp(22px,3vw,30px)}.news>p{color:var(--mute);font-size:14px;margin:6px 0 8px}
+.news ol:empty{min-height:var(--nh)}.news{--nh:760px}@media(max-width:600px){.news{--nh:1020px}}
 .news ol{list-style:none;margin:0;padding:0}
 .news li{border-top:1px solid var(--line)}
 .nh{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}.days{display:flex;gap:8px}.days>*{height:44px;border:1px solid var(--line);border-radius:12px;background:#0b1736;color:#fff;font:500 15px Inter,sans-serif}.days button{width:44px;font-size:22px;line-height:1}.days button:disabled{opacity:.35;cursor:default}.days select{padding:0 12px;min-width:0}
@@ -94,7 +96,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 .news span span{display:block;color:var(--mute);font-size:14px;margin-top:3px}
 @media(max-width:600px){.news li button{grid-template-columns:minmax(0,1fr);gap:4px}.news .nsrc{margin-left:0}.days{width:100%}.days select{flex:1}}
 </style>
-<section class="wrap" id="newsWrap" hidden><div class="news"><div class="nh"><h2 id="newsT">5 big moves in the market</h2><div class="days"><button id="dOld" aria-label="Day before">&#8249;</button><select id="dSel" aria-label="Pick a day"></select><button id="dNew" aria-label="Day after">&#8250;</button></div></div><p id="newsDay" aria-live="polite"></p><ol id="news"></ol></div></section>
+<section class="wrap" id="newsWrap"><div class="news"><div class="nh"><h2 id="newsT">5 big moves in the market</h2><div class="days"><button id="dOld" aria-label="Day before">&#8249;</button><select id="dSel" aria-label="Pick a day"></select><button id="dNew" aria-label="Day after">&#8250;</button></div></div><p id="newsDay" aria-live="polite">Loading the news…</p><ol id="news"></ol></div></section>
 
 <style>
 .all{padding:0 0 48px}
@@ -114,6 +116,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 .how h2{font-size:24px;margin-bottom:12px}.how p{color:var(--mute);max-width:70ch;margin-bottom:10px}
 </style>
 <section class="all"><div class="wrap">
+  <div class="search"><input id="q" type="search" autocomplete="off" aria-label="Search by company or ticker" placeholder="Search a company or ticker"></div>
   <div class="bar"><h2 id="cnt">All companies</h2><select id="ex" aria-label="Filter by exchange"><option value="">All exchanges</option><option>NASDAQ</option><option>NYSE</option><option>NYSE American</option></select></div>
   <p id="asof"></p>
   <div id="list"><p>Loading companies…</p></div><div id="end" style="height:1px"></div>
@@ -122,6 +125,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
   <h2>Where the numbers come from</h2>
   <p>Anyone who owns 5% or more of a US-listed company has to tell the SEC. This site reads those filings and links each one, so you can check any number. Below that are the executives and board members, and the funds that reported holding any amount. The people update daily and the funds every quarter, which is how often they report.</p>
   <p>For a few big companies, the numbers come from the yearly report instead, which also lists insiders under 5%. Owners only file again when their stake changes enough, so the dates are shown. Company values and new filings are checked every day.</p>
+  <p>Company descriptions marked "From Wikipedia" are the opening of that page, shortened, and free to reuse under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA</a>. The rest are written from the company's industry and home town.</p>
   <p>This is information, not investment advice. Made by 2x AI, lukechristophersullivan@gmail.com.</p>
 </div></section>
 
@@ -147,12 +151,12 @@ let all=Object.entries(NAMES).map(([s,n])=>({s,n,e:'',v:0})),cur='',busy='';
 const find=s=>all.find(c=>c.s===s),edgar=s=>'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK='+encodeURIComponent(s);
 const own={o:{},hand:{}},ownQ={},ownP=s=>{const k=(s+'_').slice(0,2);return ownQ[k]??=fetch('https://lukesully95.github.io/company-ownership-share/owners/'+k+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{Object.assign(own.o,d.o);Object.assign(own.hand,d.hand);return own.ok=ownQ[k].ok=1}).catch(e=>{delete ownQ[k];throw e})};
 function show(s,d){
-  const c=find(s),name=NAMES[s]||c.n,rows=d.o.map((r,i)=>({n:clean(r[0]),r:r[1],sh:r[2],p:r[3],x:r[4],u:r[5],c:COL[i%COL.length]}));
+  const c=find(s),name=NAMES[s]||c.n,rows=[...d.o].sort((a,b)=>(b[3]??-1)-(a[3]??-1)).map((r,i)=>({n:clean(r[0]),r:r[1],sh:r[2],p:r[3],x:r[4],u:r[5],c:COL[i%COL.length]}));
   const known=rows.reduce((a,r)=>a+(r.p??(d.out&&r.sh?r.sh/d.out*100:0)),0),rest=100-known-(d.rest?d.rest[1]:0),grid=!d.multi;
   let sq='';
   if(grid){const cells=[];rows.forEach(r=>{for(let k=Math.round(r.p||0);k>0&&cells.length<100;k--)cells.push(r.c)});if(d.rest)for(let k=Math.round(d.rest[1]);k>0&&cells.length<100;k--)cells.push('#5c7fc0');for(let i=0;i<100;i++)sq+=`<i${cells[i]?` style="background:${cells[i]}"`:''}></i>`}
   co.innerHTML=`<div class="view"${grid?'':' style="grid-template-columns:minmax(0,1fr)"'}>${grid?`<div><div class="sq" role="img" aria-label="100 squares, each one percent of ${esc(name)}, coloured by owner">${sq}</div><p class="cap">Each square is 1% of the company, rounded.</p></div>`:''}
-  <div><ul class="own">${rows.map(r=>`<li><i style="background:${r.c}"></i><b>${esc(r.n)}</b><strong>${r.p==null?'Under 1%':esc(r.p)+'%'}</strong><small>${[r.r,r.sh?Number(r.sh).toLocaleString('en-US')+' shares':'',r.x].filter(Boolean).map(esc).join('. ')}${r.u?`. <a href="${esc(r.u)}" target="_blank" rel="noopener">See the filing</a>`:''}</small></li>`).join('')}${d.rest?`<li><i style="background:#5c7fc0"></i><b>${d.rest[0]} more ${d.rest[0]===1?'fund':'funds'}</b><strong>${d.rest[1]}%</strong><small>Each one is listed below</small></li>`:''}${grid?`<li><i></i><b>Everyone else</b><strong>About ${Math.max(0,rest).toFixed(0)}%</strong><small>${d.funds?'Smaller funds and everyday people, whose shares are private':'Other funds, companies and everyday investors'}</small></li>`:''}</ul></div></div>
+  <div><ul class="own">${rows.map(r=>`<li><i style="background:${r.c}"></i><b>${esc(r.n)}</b><strong>${r.p==null?'Under 1%':esc(r.p)+'%'}</strong><small>${[r.r,r.sh?Number(r.sh).toLocaleString('en-US')+' shares':'',r.x].filter(Boolean).map(esc).join('. ')}${r.u?`. <a href="${esc(r.u)}" target="_blank" rel="noopener">See the filing</a>`:''}</small></li>`).join('')}${d.rest?`<li class="x"><i style="background:#5c7fc0"></i><b>${d.rest[0]} more ${d.rest[0]===1?'fund':'funds'}</b><strong>${d.rest[1]}%</strong><small>Each one is listed below</small></li>`:''}${grid?`<li class="x"><i></i><b>Everyone else</b><strong>About ${Math.max(0,rest).toFixed(0)}%</strong><small>${d.funds?'Smaller funds and everyday people, whose shares are private':'Other funds, companies and everyday investors'}</small></li>`:''}</ul></div></div>
   <div class="src">${d.multi?'<span>This company has more than one class of stock, so these percentages can be for just one class and don\'t add up to 100%.</span>':''}${d.note?`<span>${esc(d.note)}</span>`:''}${d.url?`<span>As of ${esc(d.asOf)}. Source: <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.src)}</a></span>`:`<span>Each number is from that owner's own SEC filing, and the dates can differ. <a href="${edgar(s)}" target="_blank" rel="noopener">See this company's filings</a></span>`}</div>`;
 }
 const say=(s,m)=>{co.innerHTML=`<div class="ask"><p>${esc(m)}</p><a href="${edgar(s)}" target="_blank" rel="noopener">Open its SEC filings</a></div>`};
@@ -230,7 +234,13 @@ function links(s){
   el.innerHTML=[['Stock price',n],['Latest news',n+'/news-headlines'],['SEC filings',edgar(s)]].map(([a,u])=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).join('');
   co.prepend(el);
 }
-async function pick(s){await pick0(s);if(cur===s){links(s);more(s)}}
+const ac={},aboutP=s=>{const k=(s+'_').slice(0,2);return ac[k]??=fetch('https://lukesully95.github.io/company-ownership-share/about/'+k+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{delete ac[k];return{}})};
+async function pick(s){
+  aboutP(s);await pick0(s);if(cur!==s)return;links(s);more(s);
+  const a=(await aboutP(s))[s];if(!a||cur!==s||co.querySelector('.abt'))return;
+  if(web(a[2])){const w=document.createElement('a');w.href=a[2];w.target='_blank';w.rel='noopener';w.textContent='Website';co.querySelector('.lnk')?.prepend(w)}
+  if(a[0]){const p=document.createElement('p');p.className='abt';p.innerHTML=esc(a[0])+(a[1]?` <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(a[1].replace(/ /g,'_'))}" target="_blank" rel="noopener">From Wikipedia</a>`:'');co.prepend(p)}
+}
 async function pick0(s){
   if(!find(s))return;cur=s;place();
   const slow=setTimeout(()=>{if(cur===s)say(s,'Loading owners…')},120);
@@ -248,7 +258,7 @@ function place(){
   co.remove();$('list').querySelector('[aria-expanded=true]')?.setAttribute('aria-expanded','false');
   if(!cur)return;const b=$('list').querySelector(`[data-s="${cur}"]`);if(b){b.setAttribute('aria-expanded','true');b.after(co)}
 }
-for(const ev of['pointerover','pointerdown'])$('list').addEventListener(ev,e=>{const b=e.target.closest('[data-s]');if(b&&cur!==b.dataset.s){const s=b.dataset.s;ownP(s).catch(()=>{});fundData(s).catch(()=>{})}},{passive:true});
+for(const ev of['pointerover','pointerdown'])$('list').addEventListener(ev,e=>{const b=e.target.closest('[data-s]');if(b&&cur!==b.dataset.s){const s=b.dataset.s;ownP(s).catch(()=>{});aboutP(s);fundData(s).catch(()=>{})}},{passive:true});
 const setHash=h=>{try{history.replaceState(null,'','#'+h)}catch(e){}};
 $('list').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const s=b.dataset.s;
   if(cur===s){cur='';place();return}
@@ -279,9 +289,9 @@ function nshow(d){const me=++nq,i=days.indexOf(d);$('dSel').value=d;$('dOld').di
     $('newsDay').textContent=nf(d,{weekday:'long',month:'long',day:'numeric',year:'numeric'})+(i?'. What happened that day.':'. The newest day we have. A new one is added every trading day.');
     $('news').innerHTML=o.items.map(x=>{const a=x.a&&web(x.a[2]);
       return `<li><button data-go="${esc(x.s)}"><strong class="${x.n.startsWith('-')?'dn':'up'}">${esc(x.n)}</strong><span><b>${esc(x.h)}</b><span>${esc(x.t)}</span></span></button><div class="nsrc">${a?`<a href="${esc(a)}" target="_blank" rel="noopener">${esc(x.a[0])}</a>${x.a[1]?`<i>News from ${esc(x.a[1])}</i>`:''}`:''}<a href="${x.u?'https://www.sec.gov/Archives/edgar/data/'+esc(x.u):'https://www.nasdaq.com/market-activity/stocks/'+esc(x.s.toLowerCase().replace('-','.'))}" target="_blank" rel="noopener">${x.u?'See the SEC filing':'Stock price'}</a></div></li>`}).join('');
-    $('newsWrap').hidden=false}).catch(()=>{if(me===nq&&!$('newsWrap').hidden)$('newsDay').textContent="That day didn't load. Try it again."})}
-fetch(base+'news/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>{days=l;if(!l.length)return;
-  $('dSel').innerHTML=l.map(d=>`<option value="${d}">${nf(d,{weekday:'short',month:'short',day:'numeric',year:'numeric'})}</option>`).join('');nshow(l[0])}).catch(()=>{});
+    }).catch(()=>{if(me===nq){if($('news').children.length)$('newsDay').textContent="That day didn't load. Try it again.";else $('newsWrap').hidden=true}})}
+fetch(base+'news/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>{days=l;if(!l.length)throw 0;
+  $('dSel').innerHTML=l.map(d=>`<option value="${d}">${nf(d,{weekday:'short',month:'short',day:'numeric',year:'numeric'})}</option>`).join('');nshow(l[0])}).catch(()=>{$('newsWrap').hidden=true});
 $('dSel').onchange=e=>nshow(e.target.value);$('dOld').onclick=()=>nshow(days[days.indexOf($('dSel').value)+1]);$('dNew').onclick=()=>nshow(days[days.indexOf($('dSel').value)-1]);
 $('news').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b||!find(b.dataset.go))return;const s=b.dataset.go;$('q').value='';$('ex').value='';list();reach(s);setHash(s.toLowerCase());pick(s);$('list').querySelector(`[data-s="${s}"]`)?.scrollIntoView({block:'start'})});
 

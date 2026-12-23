@@ -46,6 +46,9 @@ jobs:
       - name: Daily moves, saved by day, with news links
         continue-on-error: true
         run: python -u tools/ownership/news.py company-ownership-share
+      - name: What each company does (weekly)
+        continue-on-error: true
+        run: python -u tools/ownership/about.py company-ownership-share
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
