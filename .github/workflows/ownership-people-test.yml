@@ -1,0 +1,19 @@
+name: Ownership people test
+on:
+  push:
+    branches: [people-test]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          python tools/ownership/values.py company-ownership-share
+          (python -u tools/ownership/people_daily.py company-ownership-share cache.json 3 2>&1 || true) | tee people.log
+          (python -u tools/ownership/people_daily.py company-ownership-share cache.json 0 2>&1 || true) | tee -a people.log
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f people.log && git commit -qm "people test result" && git push

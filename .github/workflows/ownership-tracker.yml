@@ -38,6 +38,9 @@ jobs:
       - name: People (only does work when the SEC posts a new quarter)
         continue-on-error: true
         run: python -u tools/ownership/people.py company-ownership-share
+      - name: People, daily changes
+        continue-on-error: true
+        run: python -u tools/ownership/people_daily.py company-ownership-share filings-cache.json 90
       - name: Owners
         run: python -u tools/ownership/owners.py company-ownership-share filings-cache.json
       - name: Commit

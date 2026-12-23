@@ -53,6 +53,8 @@ for a,v in acc.items():
 need={}
 for (s,f),a in new.items():need[a]=min(need.get(a,9e9),rank[s])
 cache=json.load(open(cachef)) if os.path.exists(cachef) else {}
+people=cache.pop('_people',None)          # people_daily.py keeps its place in the same file
+save=lambda c:json.dump({**c,**({'_people':people} if people else {})},open(cachef,'w'))
 todo=sorted((a for a in need if a not in cache or 'err' in cache[a]),key=lambda a:need[a]);print('filings needed',len(need),'to fetch',len(todo),flush=True)
 ln=lambda e:e.tag.rsplit('}',1)[-1]
 def txt(e,pat):
@@ -85,11 +87,11 @@ with ThreadPoolExecutor(10) as ex:
     for i in range(0,len(todo),200):
         if time.time()-t0>mins*60:print('time is up, the rest waits for the next run');break
         for a,d in ex.map(one,todo[i:i+200]):cache[a]=d;n+=1
-        if n%2000==0:json.dump(cache,open(cachef,'w'))
+        if n%2000==0:save(cache)
         print(n,round(time.time()-t0),'s',flush=True)
 errs=collections.Counter(d['err'][:40] for d in cache.values() if 'err' in d);print('errors',errs.most_common(5))
 pend=collections.Counter(s for (s,f),a in new.items() if a not in cache)
-json.dump({a:d for a,d in cache.items() if a in need and 'err' not in d},open(cachef,'w'))
+save({a:d for a,d in cache.items() if a in need and 'err' not in d})
 def day(s):
     for f in('%m/%d/%Y','%Y-%m-%d','%B %d, %Y','%B %d,%Y'):
         try:return dt.datetime.strptime(s,f).date().isoformat()
