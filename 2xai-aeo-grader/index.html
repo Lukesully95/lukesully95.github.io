@@ -253,13 +253,20 @@ function drawAI(){
 async function runAI(){
   if(!profile||!profile.category){drawAI();return}
   aiState={loading:true};drawAI();
-  let res=null;
-  for(let i=0;i<2;i++){
-    try{const r=await fetch('/.netlify/functions/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(profile)});if(r.ok)res=await r.json();}catch(e){}
-    if(res&&(res.prompts||res.error==='rate_limited'))break;
-    await new Promise(w=>setTimeout(w,2500));
-  }
-  aiState=res&&res.prompts?res:{error:(res&&res.error)||'failed'};
+  const me=profile;
+  const ask=async set=>{
+    let res=null;
+    for(let i=0;i<2;i++){
+      try{const r=await fetch('/.netlify/functions/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...me,set})});if(r.ok)res=await r.json();}catch(e){}
+      if(res&&(res.prompts||res.error==='rate_limited'))break;
+      await new Promise(w=>setTimeout(w,2500));
+    }
+    return res;
+  };
+  const sets=await Promise.all([ask(1),ask(2)]);
+  if(me!==profile)return;
+  const seen=new Set(),prompts=sets.flatMap(s=>s&&s.prompts||[]).filter(p=>{const k=p.q.toLowerCase().replace(/[^a-z0-9]/g,'');return !seen.has(k)&&seen.add(k)});
+  aiState=prompts.length?{prompts,hits:prompts.filter(p=>p.mentioned).length}:{error:sets.map(s=>s&&s.error).find(Boolean)||'failed'};
   drawAI();
 }
 

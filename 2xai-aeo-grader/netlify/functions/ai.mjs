@@ -8,7 +8,7 @@ export default async (req) => {
   let b; try { b = await req.json(); } catch { return json({ error: 'bad_request' }, 400); }
   const name = clip(b.name, 80), cat = clip(b.category, 80), city = clip(b.location, 80);
   if (!name || !cat) return json({ error: 'missing' }, 400);
-  try { return json(await check(name, cat, city)); } catch (e) { return json({ error: String(e.message || e) }); }
+  try { return json(await check(name, cat, city, b.set === 2 ? 2 : 1)); } catch (e) { return json({ error: String(e.message || e) }); }
 };
 
 // ---- Gemini helpers ----
@@ -57,7 +57,13 @@ function sameBiz(a, b) {
   return longest >= 4 && shared >= longest - 1;
 }
 
-async function check(name, cat, city) {
+// The page asks for two sets of 5, side by side, so 10 questions still finish inside the time limit.
+const ANGLES = {
+  1: 'Make these the broad questions most people start with: the best or top options, the most trusted, who to pick first, good value.',
+  2: 'Make these specific: a particular need, occasion, budget, type of customer, or situation. Do not ask a plain "what is the best" question.'
+};
+
+async function check(name, cat, city, set) {
   const local = !!city;
   const d = await gemini(`You are a helpful AI assistant answering customers.
 What they want: ${cat}
@@ -65,12 +71,13 @@ ${local ? `Where they are: ${city}` : 'Location: not relevant (online, national 
 
 1. Write 5 realistic, different questions a customer would ask an AI assistant when looking for ${cat}${local ? ` in or near ${city}` : ''}.
    If "${cat}" is software, an app, a platform or a tool, ask about the best tools or platforms for that job, not agencies or local shops.
+   ${ANGLES[set]}
 2. Answer each the way you normally would, recommending up to 5 specific real businesses or products in order, best first.
 Only name businesses or products you actually know exist. Never invent names.
 
 Return ONLY JSON: {"prompts":[{"q":"...","top":["...","..."]}]}`, 0.4);
   if (!Array.isArray(d.prompts) || !d.prompts.length) throw new Error('parse');
-  const prompts = d.prompts.slice(0, 6).map(p => {
+  const prompts = d.prompts.slice(0, 5).map(p => {
     const top = (Array.isArray(p.top) ? p.top : []).slice(0, 5).map(t => clip(t, 80));
     const i = top.findIndex(t => sameBiz(t, name));
     return { q: clip(p.q, 200), top, mentioned: i >= 0, position: i >= 0 ? i + 1 : null };
