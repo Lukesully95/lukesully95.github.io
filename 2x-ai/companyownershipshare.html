@@ -192,17 +192,18 @@ const clean=n=>n.replace(/\s*\/\s*[a-z]{2,4}\/?\s*$/i,'').replace(/^Price T Rowe
 const firm=/\b(inc|llc|l\.?p|ltd|corp|co|company|group|management|partners|capital|fund|funds|trust|bank|holdings?|advis\w+|associates|invest\w*|plc|ag|sa|enterprises?|corporation|limited|foundation|estate)\b/i;
 // A founder and his own firm often report the same shares: show them once
 const isFirm=n=>firm.test(n)||/rowe|vanguard|blackrock|fmr|state street|fidelity|wellington|invesco|goldman|citadel|susquehanna/i.test(n);
-function once(o){const out=[];for(const r of o){const m=out.find(x=>x[3]&&r[3]&&x[2]&&Math.abs(x[3]-r[3])/x[3]<.1&&isFirm(x[0])!==isFirm(r[0]));if(m)m[4]=[m[4],'Same shares also reported by '+clean(r[0])].filter(Boolean).join('. ');else out.push([...r])}return out}
+function once(o){const out=[];for(const r of o){const m=out.find(x=>x[3]&&r[3]&&x[2]&&r[2]&&Math.abs(x[2]-r[2])/x[2]<.001&&isFirm(x[0])!==isFirm(r[0]));if(m)m[4]=[m[4],'Same shares also reported by '+clean(r[0])].filter(Boolean).join('. ');else out.push([...r])}return out}
 const fundData=async s=>{const k=(s+'_').slice(0,2),j=u=>fetch(fbase+u).then(r=>{if(!r.ok)throw 0;return r.json()});const [ix,d]=await Promise.all([fp??=j('index.json'),fc[k]??=j(k+'.json')]);return d[s]&&[ix,d[s]]};
 const fam=n=>{const w=n.toLowerCase().replace(/^the /,'').replace(/[^a-z0-9 ]/g,'').split(' ').filter(Boolean);if(w.includes('rowe'))return 't rowe';if(w[0]==='fidelity')return 'fmr';return w[0].length<3||['vanguard','capital','state','morgan','first','bank','american','goldman','royal','northern','wells'].includes(w[0])?w.slice(0,2).join(' '):w[0]};
 // Break "everyone else" down: add the funds under 5% to the main list and the squares
+const RUNS=[[/peltz/i,/^trian/i],[/icahn/i,/^icahn/i],[/ackman/i,/^pershing square/i],[/buffett/i,/^berkshire/i],[/\bloeb\b/i,/^third point/i],[/einhorn/i,/^greenlight|^dme/i]]; // people whose own fund reports the same shares
 async function blend(s,d){
   d={...d,o:once(d.o)};
   try{
     const g=await fundData(s);if(!g)return d;
     const [ix,[tot,l]]=g,have=new Set(d.o.map(r=>fam(r[0]))),day='Held as of '+when(ix.period);
     let sum=d.o.reduce((a,r)=>a+(r[3]??(d.out&&r[2]?r[2]/d.out*100:0)),0),rest=0,n=0;const add=[];
-    for(const r of l){const f=fam(r[0]);if(have.has(f)||f.startsWith('vanguard')&&have.has('vanguard group')||have.has('vanguard')&&f.startsWith('vanguard'))continue;
+    for(const r of l){const f=fam(r[0]);if(have.has(f)||RUNS.some(([a,b])=>b.test(r[0])&&d.o.some(o=>a.test(o[0])))||f.startsWith('vanguard')&&have.has('vanguard group')||have.has('vanguard')&&f.startsWith('vanguard'))continue;
       if(sum+r[2]>96)break;sum+=r[2];
       if(add.length<8&&r[2]>=.1)add.push([clean(r[0]),'Fund',r[1],r[2],day,'https://www.sec.gov/Archives/edgar/data/'+r[3]+'/']);else{rest+=r[2];n++}}
     const big=d.o.filter(r=>r[3]!=null),low=d.o.filter(r=>r[3]==null);
