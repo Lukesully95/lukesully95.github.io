@@ -73,6 +73,11 @@ if prev:
         if x[0] in pos and i<pos[x[0]] and x[0] not in used:
             o=next((y for y in new[i+1:] if pos.get(y[0],99)<pos[x[0]]),None)
             if o:put(x,f"{x[1]} passed {o[1]} in value",f"{x[1]} is now worth {m(x[2])}, and {o[1]} is worth {m(o[2])}.");break
-json.dump({'updated':str(day),'items':val},open(os.path.join(out,'news.json'),'w'))
+# which market close the prices are from
+OFF={'2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24'}
+ct=dt.datetime.fromisoformat(g('-C',D,'log','-1','--format=%cI','--','universe.csv').strip()).astimezone(NY);close=ct.date()
+if ct.hour<17:close-=dt.timedelta(1)
+while close.weekday()>4 or str(close) in OFF:close-=dt.timedelta(1)
+json.dump({'updated':str(day),'close':str(close),'items':val},open(os.path.join(out,'news.json'),'w'))
 json.dump({s:num(r['price']) for s,r in now.items()},open('/tmp/prices.json','w'))
 print('NEWS',[v['h'] for v in val])

@@ -84,7 +84,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 .news span span{display:block;color:var(--mute);font-size:14px;margin-top:3px}
 @media(max-width:600px){.news button{grid-template-columns:minmax(0,1fr);gap:4px}.news li>a{margin-left:0}}
 </style>
-<section class="wrap" id="newsWrap" hidden><div class="news"><h2>5 big moves today</h2><p id="newsDay"></p><ol id="news"></ol></div></section>
+<section class="wrap" id="newsWrap" hidden><div class="news"><h2>5 big moves in the market</h2><p id="newsDay"></p><ol id="news"></ol></div></section>
 
 <style>
 .all{padding:0 0 48px}
@@ -192,10 +192,10 @@ $('ex').onchange=list;
 function route(){const h=location.hash.slice(1).toUpperCase(),on=find(h);$('q').value='';$('ex').value='';list();pick(on?h:'AAPL');if(on)$('list').querySelector(`[data-s="${on.s}"]`)?.scrollIntoView({block:'start'})}
 addEventListener('hashchange',route);
 const base='https://lukesully95.github.io/company-ownership-share/';fetch(base+'news.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  if(!d.items?.length)return;const [y,mo,k]=d.updated.split('-');
-  $('newsDay').textContent='From the latest closing prices and SEC filings. Updated '+new Date(y,mo-1,k).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+'.';
+  if(!d.items?.length)return;const [y,mo,k]=(d.close||d.updated).split('-');
+  $('newsDay').textContent='Prices from the close on '+new Date(y,mo-1,k).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+', plus the newest SEC filings. New ones every trading day.';
   $('news').innerHTML=d.items.map(x=>`<li><button data-go="${esc(x.s)}"><strong class="${x.n.startsWith('-')?'dn':'up'}">${esc(x.n)}</strong><span><b>${esc(x.h)}</b><span>${esc(x.t)}</span></span></button><a href="${x.u?'https://www.sec.gov/Archives/edgar/data/'+esc(x.u):'https://www.nasdaq.com/market-activity/stocks/'+esc(x.s.toLowerCase().replace('-','.'))}" target="_blank" rel="noopener">${x.u?'See the SEC filing':'Check the price on Nasdaq'}</a></li>`).join('');
-  $('newsWrap').querySelector('h2').textContent=d.items.length+' big moves today';$('newsWrap').hidden=false;
+  $('newsWrap').querySelector('h2').textContent=d.items.length+' big moves in the market';$('newsWrap').hidden=false;
 }).catch(()=>{});
 $('news').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b||!find(b.dataset.go))return;const s=b.dataset.go;$('q').value='';$('ex').value='';list();setHash(s.toLowerCase());pick(s);$('list').querySelector(`[data-s="${s}"]`)?.scrollIntoView({block:'start'})});
 
