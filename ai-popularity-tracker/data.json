@@ -217,13 +217,22 @@
       "maker": "Microsoft",
       "color": "#a86edd",
       "metric": "Monthly",
-      "users": 212000000,
-      "prevUsers": 212000000,
+      "users": 150000000,
+      "prevUsers": 150000000,
       "prevRank": 6,
-      "asOf": "Nov 2025",
-      "source": "Datarefs",
-      "sourceUrl": "https://www.datarefs.com/insights/market-size/most-used-ai-chatbot/",
-      "history": [],
+      "asOf": "Oct 2025 (over 150M, all Copilot apps)",
+      "source": "Microsoft earnings, via Parsnipp",
+      "sourceUrl": "https://parsnipp.com/ai-chatbot-users/microsoft-copilot/",
+      "history": [
+        {
+          "date": "2025-07",
+          "users": 100000000
+        },
+        {
+          "date": "2025-10",
+          "users": 150000000
+        }
+      ],
       "color2": "#aad445",
       "colors": [
         "#a86edd",
@@ -232,7 +241,7 @@
         "#aad445"
       ],
       "url": "https://copilot.microsoft.com/",
-      "proof": "Estimate"
+      "proof": "Official"
     },
     {
       "id": "qwen",
@@ -278,32 +287,20 @@
       "maker": "DeepSeek",
       "color": "#4d6bfe",
       "metric": "Monthly",
-      "users": 139080000,
-      "prevUsers": 139080000,
+      "users": 123000000,
+      "prevUsers": 123000000,
       "prevRank": 9,
-      "asOf": "Jul 2026",
-      "source": "Datarefs",
-      "sourceUrl": "https://www.datarefs.com/insights/market-size/most-used-ai-chatbot/",
+      "asOf": "Sep 2026 (China app, estimate)",
+      "source": "QuestMobile, via 36Kr",
+      "sourceUrl": "https://eu.36kr.com/en/p/4064866450003849",
       "history": [
         {
-          "date": "2025-08",
-          "users": 143000000
-        },
-        {
-          "date": "2025-12",
-          "users": 135570000
-        },
-        {
-          "date": "2026-03",
-          "users": 127000000
-        },
-        {
-          "date": "2026-05",
+          "date": "2026-06",
           "users": 130000000
         },
         {
-          "date": "2026-07",
-          "users": 139080000
+          "date": "2026-09",
+          "users": 123000000
         }
       ],
       "color2": "#3a52d9",
@@ -350,16 +347,20 @@
       "maker": "Tencent",
       "color": "#00cc70",
       "metric": "Monthly",
-      "users": 114000000,
-      "prevUsers": 114000000,
+      "users": 37330000,
+      "prevUsers": 37330000,
       "prevRank": 11,
-      "asOf": "Feb 2026",
-      "source": "Tencent (official)",
-      "sourceUrl": "https://www-web.itiger.com/news/1119639272",
+      "asOf": "Sep 2026 (China app, estimate)",
+      "source": "QuestMobile, via 36Kr",
+      "sourceUrl": "https://eu.36kr.com/en/p/4064866450003849",
       "history": [
         {
-          "date": "2026-02",
-          "users": 114000000
+          "date": "2026-06",
+          "users": 49840000
+        },
+        {
+          "date": "2026-09",
+          "users": 37330000
         }
       ],
       "color2": "#00a85c",
@@ -368,7 +369,7 @@
         "#00a85c"
       ],
       "url": "https://yuanbao.tencent.com/",
-      "proof": "Official"
+      "proof": "Estimate"
     },
     {
       "id": "perplexity",
@@ -408,7 +409,7 @@
       "metric": "Monthly",
       "users": 12000000,
       "prevUsers": 20000000,
-      "prevRank": 17,
+      "prevRank": 21,
       "asOf": "Oct 2026",
       "source": "Tech Insider (company figure, via NPR)",
       "sourceUrl": "https://tech-insider.org/character-ai-bankruptcy-disney-20-million-2026/",
@@ -554,7 +555,7 @@
       "metric": "Monthly",
       "users": 18750000,
       "prevUsers": 18750000,
-      "prevRank": 18,
+      "prevRank": 17,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -584,7 +585,7 @@
       "metric": "Monthly",
       "users": 14890000,
       "prevUsers": 14890000,
-      "prevRank": 19,
+      "prevRank": 18,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -614,7 +615,7 @@
       "metric": "Monthly",
       "users": 14110000,
       "prevUsers": 14110000,
-      "prevRank": 20,
+      "prevRank": 19,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -644,7 +645,7 @@
       "metric": "Monthly",
       "users": 13990000,
       "prevUsers": 13990000,
-      "prevRank": 21,
+      "prevRank": 20,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -829,6 +830,20 @@
       "source": "The Next Web",
       "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
       "date": "Dec 23",
+      "type": "launch"
+    },
+    {
+      "title": "Trump says 'we'll see' on signing the AI chip export bill",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "date": "Dec 22",
+      "type": "policy"
+    },
+    {
+      "title": "AI pendant maker Friend adds an agent for $999 a month",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "Dec 22",
       "type": "launch"
     }
   ],
@@ -2704,6 +2719,20 @@
         "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
         "date": "Dec 23",
         "type": "launch"
+      },
+      {
+        "title": "Trump says 'we'll see' on signing the AI chip export bill",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "date": "Dec 22",
+        "type": "policy"
+      },
+      {
+        "title": "AI pendant maker Friend adds an agent for $999 a month",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "date": "Dec 22",
+        "type": "launch"
       }
     ]
   },
@@ -2849,6 +2878,32 @@
           "label": "By total sign-ups (company claims)",
           "items": [
             {
+              "name": "PixVerse",
+              "maker": "AI video generator",
+              "users": 150000000,
+              "metric": "Total",
+              "asOf": "Jul 2026 (over 150M)",
+              "source": "PixVerse",
+              "sourceUrl": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
+              "color": "#7c3aed",
+              "colors": [
+                "#7c3aed",
+                "#f472b6"
+              ],
+              "url": "https://pixverse.ai/",
+              "history": [
+                {
+                  "date": "2025-09",
+                  "users": 100000000
+                },
+                {
+                  "date": "2026-07",
+                  "users": 150000000
+                }
+              ],
+              "proof": "Official"
+            },
+            {
               "name": "Runway",
               "maker": "AI video studio",
               "users": 60000000,
@@ -2899,11 +2954,11 @@
             {
               "name": "Higgsfield",
               "maker": "AI video studio",
-              "users": 32000000,
+              "users": 40000000,
               "metric": "Total",
-              "asOf": "Sep 2026 (company claim)",
-              "source": "note.com report",
-              "sourceUrl": "https://note.com/quiet_spirea2390/n/n08cb8dea20d8?hl=en",
+              "asOf": "Oct 2026 (over 40M)",
+              "source": "Higgsfield",
+              "sourceUrl": "https://higgsfield.ai/about",
               "color": "#3f6212",
               "colors": [
                 "#3f6212",
@@ -2920,11 +2975,11 @@
                   "users": 30000000
                 },
                 {
-                  "date": "2026-09-29",
-                  "users": 32000000
+                  "date": "2026-10-23",
+                  "users": 40000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             }
           ]
         }
@@ -2965,11 +3020,11 @@
             {
               "name": "Canva",
               "maker": "Design with AI",
-              "users": 265000000,
+              "users": 260000000,
               "metric": "Monthly",
-              "asOf": "End of 2025",
-              "source": "Canva, via Wikipedia",
-              "sourceUrl": "https://en.wikipedia.org/wiki/Canva",
+              "asOf": "Dec 2025",
+              "source": "Canva",
+              "sourceUrl": "https://www.canva.com/newsroom/news/canva-2025-wrap/",
               "color": "#00a5b5",
               "colors": [
                 "#00a5b5",
@@ -2978,33 +3033,15 @@
               "url": "https://www.canva.com/",
               "history": [
                 {
-                  "date": "2025-12",
-                  "users": 265000000
-                }
-              ],
-              "proof": "Reported"
-            },
-            {
-              "name": "Picsart",
-              "maker": "AI photo editor",
-              "users": 150000000,
-              "metric": "Monthly",
-              "asOf": "Apr 2026 (company claim)",
-              "source": "ImgEzy",
-              "sourceUrl": "https://www.imgezy.com/posts/product-reviews/picsart-alternatives-2026",
-              "color": "#c026d3",
-              "colors": [
-                "#c026d3",
-                "#fb7185"
-              ],
-              "url": "https://picsart.com/",
-              "history": [
+                  "date": "2023-08",
+                  "users": 135000000
+                },
                 {
-                  "date": "2026-04",
-                  "users": 150000000
+                  "date": "2025-12",
+                  "users": 260000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Adobe Firefly and Express",
@@ -3031,6 +3068,28 @@
                 }
               ],
               "proof": "Reported"
+            },
+            {
+              "name": "Picsart",
+              "maker": "AI photo editor",
+              "users": 100000000,
+              "metric": "Monthly",
+              "asOf": "2026 (over 100M)",
+              "source": "Picsart",
+              "sourceUrl": "https://picsart.com/about-us/",
+              "color": "#c026d3",
+              "colors": [
+                "#c026d3",
+                "#fb7185"
+              ],
+              "url": "https://picsart.com/",
+              "history": [
+                {
+                  "date": "2026-12",
+                  "users": 100000000
+                }
+              ],
+              "proof": "Official"
             },
             {
               "name": "AI Mirror",
@@ -3432,8 +3491,8 @@
               "users": 40000000,
               "metric": "Total",
               "asOf": "Oct 2026 (over 40M)",
-              "source": "NewMarketPitch",
-              "sourceUrl": "https://newmarketpitch.com/blogs/news/ai-note-taker-top-revenue",
+              "source": "Otter",
+              "sourceUrl": "https://otter.ai/blog/general-catalyst-backs-otter-ais-voice-ai-ambitions-with-320m-growth-investment",
               "color": "#0284c7",
               "colors": [
                 "#0284c7",
@@ -3446,15 +3505,15 @@
                   "users": 25000000
                 },
                 {
-                  "date": "2026-04",
+                  "date": "2025-12",
                   "users": 35000000
                 },
                 {
-                  "date": "2026-10",
+                  "date": "2026-08",
                   "users": 40000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "ElevenLabs",
@@ -3810,8 +3869,8 @@
               "users": 50000000,
               "metric": "Total",
               "asOf": "Jul 2026",
-              "source": "Microsoft earnings",
-              "sourceUrl": "https://travishellstrom.com/ai-adoption/",
+              "source": "Microsoft Q4 FY26 earnings call",
+              "sourceUrl": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
               "color": "#6d28d9",
               "colors": [
                 "#6d28d9",
@@ -3836,16 +3895,16 @@
                   "users": 50000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Replit",
               "maker": "AI app builder",
               "users": 50000000,
               "metric": "Total",
-              "asOf": "Apr 2026 (over 50M)",
-              "source": "NewMarketPitch",
-              "sourceUrl": "https://newmarketpitch.com/blogs/news/ai-code-assistant-revenue-per-user",
+              "asOf": "Mar 2026 (over 50M)",
+              "source": "Replit",
+              "sourceUrl": "https://replit.com/blog/replit-raises-400-million-dollars",
               "color": "#ea580c",
               "colors": [
                 "#ea580c",
@@ -3862,11 +3921,11 @@
                   "users": 40000000
                 },
                 {
-                  "date": "2026-04",
+                  "date": "2026-03",
                   "users": 50000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Lovable",
@@ -5060,8 +5119,8 @@
               "users": 153100000,
               "metric": "Monthly",
               "asOf": "Sep 2026",
-              "source": "Duolingo Q3 2026, via Pomegra",
-              "sourceUrl": "https://pomegra.io/news/duolingo-q3-2026-shares-jump-11-on-user-beat",
+              "source": "Duolingo Q3 2026 letter",
+              "sourceUrl": "https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067",
               "color": "#16a34a",
               "colors": [
                 "#16a34a",
@@ -5070,15 +5129,23 @@
               "url": "https://www.duolingo.com/",
               "history": [
                 {
+                  "date": "2024-09",
+                  "users": 113100000
+                },
+                {
                   "date": "2025-09",
-                  "users": 135500000
+                  "users": 135300000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 140600000
                 },
                 {
                   "date": "2026-09",
                   "users": 153100000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Quizlet",
