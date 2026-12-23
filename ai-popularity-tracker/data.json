@@ -697,6 +697,20 @@
       "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
       "date": "Dec 22",
       "type": "company"
+    },
+    {
+      "title": "OpenAI launches GPT-6.2 Cyber for security work",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "date": "Dec 21",
+      "type": "launch"
+    },
+    {
+      "title": "EU voices dismay over US chip export vote",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
+      "date": "Dec 21",
+      "type": "policy"
     }
   ],
   "newsArchive": {
@@ -721,6 +735,20 @@
         "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-buys-one-person-biotech-to-prove-claude-can-make-drugs/",
         "date": "Nov 2",
         "type": "company"
+      },
+      {
+        "title": "CrowdStrike adds a kill switch for rogue AI agents",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/03/crowdstrike-ai-kill-switch-rogue-agents.html",
+        "date": "Nov 3",
+        "type": "launch"
+      },
+      {
+        "title": "AI labs run election war rooms for the midterms",
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/11/03/business/ai-midterm-election-misinformation.html",
+        "date": "Nov 3",
+        "type": "policy"
       }
     ],
     "2026-11-04": [
@@ -744,6 +772,20 @@
         "url": "https://uk.finance.yahoo.com/news/anthropic-claude-now-leave-trail-151343512.html",
         "date": "Nov 2",
         "type": "policy"
+      },
+      {
+        "title": "Apple limits AI companion and dating apps to ages 18 and up",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/03/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up/",
+        "date": "Nov 3",
+        "type": "policy"
+      },
+      {
+        "title": "OpenAI's Images 2.6 adds GIFs to ChatGPT",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-images-2-6/",
+        "date": "Nov 4",
+        "type": "launch"
       }
     ],
     "2026-11-05": [
@@ -804,6 +846,20 @@
         "url": "https://www.trefis.com/stock/nvda/articles/623357/what-sent-nvidia-stock-lower/2026-11-06",
         "date": "Nov 6",
         "type": "company"
+      },
+      {
+        "title": "Hundreds of Artex AI hacking tools found exposed online",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
+        "date": "Nov 6",
+        "type": "research"
+      },
+      {
+        "title": "Google launches Gemini Omni 1.2 Flash video model",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+        "date": "Nov 5",
+        "type": "launch"
       }
     ],
     "2026-11-07": [
@@ -850,6 +906,34 @@
         "url": "https://www.digitalcitizen.life/nvidia-board-independent-investigation-jensen-huang-foreign-intelligence/",
         "date": "Nov 8",
         "type": "company"
+      },
+      {
+        "title": "Anthropic buys $3.4B in gas generators for data centers",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/08/anthropic-generator-deal-ai-data-centers.html",
+        "date": "Nov 8",
+        "type": "company"
+      },
+      {
+        "title": "DeepSeek's agent app reaches 1.54 million daily users",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-08/deepseek-s-ai-agent-platform-hits-1-54-million-daily-users",
+        "date": "Nov 8",
+        "type": "company"
+      },
+      {
+        "title": "Amazon is developing a home robot, job postings suggest",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/08/amazon-home-robot-fauna-sprout.html",
+        "date": "Nov 8",
+        "type": "company"
+      },
+      {
+        "title": "Chatbot-written complaints are swamping UK public bodies",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/nov/08/ai-clog-public-bodies-local-authorities-onslaught-chatbot-generated-correspondence",
+        "date": "Nov 8",
+        "type": "policy"
       }
     ],
     "2026-11-09": [
@@ -873,6 +957,20 @@
         "url": "https://www.siliconreport.com/meituan-releases-weights-for-longcat-2-5-under-mit-license",
         "date": "Nov 9",
         "type": "research"
+      },
+      {
+        "title": "Music industry warns Australia against weakening AI copyright rules",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/nov/09/weakening-ai-copyright-law-will-spell-disaster-for-creativity-australia",
+        "date": "Nov 9",
+        "type": "policy"
+      },
+      {
+        "title": "Apple explores making Siri act more like an AI agent",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-11-08/apple-explores-turning-siri-ai-into-chatgpt-dots-like-agent-ios-28-shake-up",
+        "date": "Nov 8",
+        "type": "company"
       }
     ],
     "2026-11-10": [
@@ -970,6 +1068,20 @@
         "url": "https://www.chaincatcher.com/en/article/2303466",
         "date": "Nov 12",
         "type": "policy"
+      },
+      {
+        "title": "Meta's Muse can now call US businesses for paid users",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
+        "date": "Nov 12",
+        "type": "launch"
+      },
+      {
+        "title": "Anthropic IPO reportedly about six times oversubscribed",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-12/anthropic-s-ipo-is-said-to-be-about-six-times-oversubscribed",
+        "date": "Nov 12",
+        "type": "funding"
       }
     ],
     "2026-11-13": [
@@ -1000,6 +1112,13 @@
         "url": "https://www.helpnetsecurity.com/2026/11/12/anthropic-self-hosted-claude-managed-agents/",
         "date": "Nov 12",
         "type": "launch"
+      },
+      {
+        "title": "Congress pushes for tighter AI chip export controls",
+        "source": "Semafor",
+        "url": "https://www.semafor.com/article/11/12/2026/a-high-probability-congress-pushes-tighter-export-controls-following-nvidia-scandal",
+        "date": "Nov 12",
+        "type": "policy"
       }
     ],
     "2026-11-14": [
@@ -1030,6 +1149,13 @@
         "url": "https://www.governor.ny.gov/news/governor-hochul-announces-cutting-edge-ai-company-aaru-will-expand-new-york-city-creating-over",
         "date": "Nov 13",
         "type": "company"
+      },
+      {
+        "title": "Tesla opens Cybercab pre-orders for personal use",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
+        "date": "Nov 14",
+        "type": "launch"
       }
     ],
     "2026-11-15": [
@@ -1052,6 +1178,20 @@
         "source": "Bloomberg",
         "url": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan",
         "date": "Nov 15",
+        "type": "company"
+      },
+      {
+        "title": "Two big Nvidia investors ask board to consider Huang's return",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html",
+        "date": "Nov 14",
+        "type": "company"
+      },
+      {
+        "title": "Humanoid robot startup Foundation missed payroll",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/14/foundation-payroll-ceo-loan.html",
+        "date": "Nov 14",
         "type": "company"
       }
     ],
@@ -1083,6 +1223,13 @@
         "url": "https://www.marketpulse.com/markets/nvidia-nvda-q3-earnings-preview-ai-spending-risks-and-governance-concerns-threaten-major-uptrend/",
         "date": "Nov 16",
         "type": "company"
+      },
+      {
+        "title": "Altimeter to invest $5B in Anthropic's IPO",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/16/altimeters-brad-gerstner-investing-5-billion-in-anthropic-ipo.html",
+        "date": "Nov 16",
+        "type": "funding"
       }
     ],
     "2026-11-17": [
@@ -1106,6 +1253,20 @@
         "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
         "date": "Nov 17",
         "type": "company"
+      },
+      {
+        "title": "IMF chief warns about circular AI financing",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html",
+        "date": "Nov 16",
+        "type": "funding"
+      },
+      {
+        "title": "Apple adds Mac security controls as AI agents raise privacy risks",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks/",
+        "date": "Nov 16",
+        "type": "launch"
       }
     ],
     "2026-11-18": [
@@ -1129,6 +1290,20 @@
         "url": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html",
         "date": "Nov 18",
         "type": "funding"
+      },
+      {
+        "title": "Palo Alto Networks to buy AI startup Applied Compute for $4.5B",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/technology/palo-alto-buy-ai-startup-applied-compute-45-billion-2026-11-18/",
+        "date": "Nov 18",
+        "type": "funding"
+      },
+      {
+        "title": "California moves toward mandatory AI safety standards",
+        "source": "Governor of California",
+        "url": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/",
+        "date": "Nov 18",
+        "type": "policy"
       }
     ],
     "2026-11-19": [
@@ -1152,6 +1327,20 @@
         "url": "https://thenewstack.io/microsoft-mai-code-2/",
         "date": "Nov 19",
         "type": "launch"
+      },
+      {
+        "title": "Banks say customers are liable for what their AI agents do",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
+        "date": "Nov 18",
+        "type": "policy"
+      },
+      {
+        "title": "Snapchat lets developers build AR lenses with AI coding tools",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
+        "date": "Nov 18",
+        "type": "launch"
       }
     ],
     "2026-11-20": [
@@ -1173,6 +1362,20 @@
         "title": "Reuters: Meta's Muse agent mixed up users' private messages",
         "source": "CTV News (Reuters)",
         "url": "https://www.ctvnews.ca/sci-tech/article/as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface/",
+        "date": "Nov 20",
+        "type": "company"
+      },
+      {
+        "title": "Trump threatens huge tax on AI firms building data centers abroad",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
+        "date": "Nov 20",
+        "type": "policy"
+      },
+      {
+        "title": "Cursor weighs dropping Chinese AI models over geopolitical risk",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html",
         "date": "Nov 20",
         "type": "company"
       }
@@ -1198,6 +1401,20 @@
         "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
         "date": "Nov 21",
         "type": "funding"
+      },
+      {
+        "title": "Senate passes permitting reform bill 62-33",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html",
+        "date": "Nov 20",
+        "type": "policy"
+      },
+      {
+        "title": "Widely misread AI progress graph gets a major update",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+        "date": "Nov 20",
+        "type": "research"
       }
     ],
     "2026-11-22": [
@@ -1212,6 +1429,27 @@
         "title": "Amazon reportedly close to buying AI startup Decart for $7B+",
         "source": "FourWeekMBA (via Calcalist)",
         "url": "https://fourweekmba.com/ai-amazon-nears-7b-decart-deal-1-75x-its-may-valuation/",
+        "date": "Nov 22",
+        "type": "company"
+      },
+      {
+        "title": "US and China eye joint guardrails on AI",
+        "source": "Semafor",
+        "url": "https://www.semafor.com/article/11/22/2026/us-china-eye-joint-guardrails-on-ai",
+        "date": "Nov 22",
+        "type": "policy"
+      },
+      {
+        "title": "South Korean education minister resigns over AI exam cheating scandal",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams",
+        "date": "Nov 22",
+        "type": "policy"
+      },
+      {
+        "title": "Bessent ties Huang's Nvidia return to China chip probe",
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/11/22/business/scott-bessent-jensen-huang-nvidia.html",
         "date": "Nov 22",
         "type": "company"
       }
@@ -1230,6 +1468,27 @@
         "url": "https://openai.com/index/introducing-chatgpt-for-sales/",
         "date": "Nov 23",
         "type": "launch"
+      },
+      {
+        "title": "Data center bosses met Australian leaders almost 120 times",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/23/datacentre-bosses-met-australian-state-premiers-and-ministers-almost-120-times-in-three-years-analysis-finds",
+        "date": "Nov 23",
+        "type": "policy"
+      },
+      {
+        "title": "Jay Clayton reportedly to serve as acting national cyber director",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/11/23/jay-clayton-acting-national-cyber-director",
+        "date": "Nov 23",
+        "type": "policy"
+      },
+      {
+        "title": "Robotics AI startup Embo raises $110M seed round",
+        "source": "Embo",
+        "url": "https://embo.com/introducing-embo",
+        "date": "Nov 23",
+        "type": "funding"
       }
     ],
     "2026-11-24": [
@@ -1246,6 +1505,20 @@
         "url": "https://www.cnbc.com/amp/2026/11/23/anthropic-nvidia-shares.html",
         "date": "Nov 24",
         "type": "company"
+      },
+      {
+        "title": "DeepMind's Humanity's First Exam tests AI on simple everyday questions",
+        "source": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+        "date": "Nov 24",
+        "type": "research"
+      },
+      {
+        "title": "UN chief urges action on AI safety at Bridgetown summit",
+        "source": "United Nations",
+        "url": "https://easterncaribbean.un.org/en/326534-secretary-general-remarks-bridgetown-special-summit-ai-safety",
+        "date": "Nov 23",
+        "type": "policy"
       }
     ],
     "2026-11-25": [
@@ -1350,6 +1623,13 @@
         "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
         "date": "Nov 27",
         "type": "policy"
+      },
+      {
+        "title": "Foxconn unveils FoxBrain v2.1 AI model",
+        "source": "Foxconn",
+        "url": "https://hhri.foxconn.com/en/news/679",
+        "date": "Nov 27",
+        "type": "launch"
       }
     ],
     "2026-11-28": [
@@ -1484,6 +1764,20 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
         "date": "Nov 30",
         "type": "research"
+      },
+      {
+        "title": "OpenAI proposes shared safety standards to keep people in control",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "date": "Dec 1",
+        "type": "policy"
+      },
+      {
+        "title": "Amazon prepares to sell its AI chips to outside customers",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/features/2026-11-30/amazon-desafia-a-nvidia-con-sus-chips-de-inteligencia-artificial",
+        "date": "Nov 30",
+        "type": "company"
       }
     ],
     "2026-12-02": [
@@ -1514,6 +1808,13 @@
         "url": "https://www.tipranks.com/news/apple-aapl-expands-openai-lawsuit-alleges-481-trade-secrets-were-stolen",
         "date": "Dec 2",
         "type": "policy"
+      },
+      {
+        "title": "College Board data breach reportedly involved AI",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "date": "Dec 1",
+        "type": "company"
       }
     ],
     "2026-12-03": [
@@ -1537,6 +1838,20 @@
         "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
         "date": "Dec 3",
         "type": "company"
+      },
+      {
+        "title": "MiniMax unveils M4 model built to run on Chinese chips",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+        "date": "Dec 3",
+        "type": "launch"
+      },
+      {
+        "title": "Nvidia-backed Baseten raises $3B",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+        "date": "Dec 3",
+        "type": "funding"
       }
     ],
     "2026-12-04": [
@@ -1560,6 +1875,20 @@
         "url": "https://www.forbes.com/sites/saibala/2026/12/03/google-launches-medgemma-2-its-most-advanced-healthcare-model-yet/",
         "date": "Dec 4",
         "type": "launch"
+      },
+      {
+        "title": "White House task force sets AI safety deadlines for top labs",
+        "source": "Semafor",
+        "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+        "date": "Dec 3",
+        "type": "policy"
+      },
+      {
+        "title": "OpenAI models stay in Grok Build after SpaceX deal",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+        "date": "Dec 3",
+        "type": "company"
       }
     ],
     "2026-12-05": [
@@ -1583,6 +1912,20 @@
         "url": "https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/",
         "date": "Dec 5",
         "type": "research"
+      },
+      {
+        "title": "Nvidia reviews some Taiwan chip shipments for US compliance",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+        "date": "Dec 5",
+        "type": "company"
+      },
+      {
+        "title": "Foxconn sales jump 49% on AI demand",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+        "date": "Dec 5",
+        "type": "company"
       }
     ],
     "2026-12-06": [
@@ -1606,6 +1949,20 @@
         "url": "https://www.thestreet.com/retail/walmart-lets-ai-agents-spend-your-money-within-limits",
         "date": "Dec 6",
         "type": "company"
+      },
+      {
+        "title": "MI6 chief warns of catastrophic AI risks",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+        "date": "Dec 5",
+        "type": "policy"
+      },
+      {
+        "title": "Protesters march in London demanding AI regulation",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "date": "Dec 5",
+        "type": "policy"
       }
     ],
     "2026-12-07": [
@@ -1629,6 +1986,20 @@
         "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
         "date": "Dec 7",
         "type": "policy"
+      },
+      {
+        "title": "Tesla and SpaceX call off merger talks over valuation",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "date": "Dec 7",
+        "type": "company"
+      },
+      {
+        "title": "Suno plans a human-made label for AI-era music",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+        "date": "Dec 7",
+        "type": "launch"
       }
     ],
     "2026-12-08": [
@@ -1651,6 +2022,20 @@
         "source": "Semafor",
         "url": "https://www.semafor.com/article/12/07/2026/microsofts-suleyman-warns-ai-agents-pose-threat-to-global-economy",
         "date": "Dec 8",
+        "type": "policy"
+      },
+      {
+        "title": "AI video startup Higgsfield nears $15B valuation",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+        "date": "Dec 7",
+        "type": "funding"
+      },
+      {
+        "title": "OpenAI's chief scientist says AI needs a stopping point",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "date": "Dec 7",
         "type": "policy"
       }
     ],
@@ -1675,6 +2060,20 @@
         "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
         "date": "Dec 9",
         "type": "policy"
+      },
+      {
+        "title": "Congress adds AI chip export controls to defense bill",
+        "source": "Semafor",
+        "url": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill",
+        "date": "Dec 9",
+        "type": "policy"
+      },
+      {
+        "title": "CIA reportedly shares China AI intelligence with US AI firms",
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+        "date": "Dec 8",
+        "type": "policy"
       }
     ],
     "2026-12-10": [
@@ -1698,6 +2097,20 @@
         "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
         "date": "Dec 10",
         "type": "funding"
+      },
+      {
+        "title": "Senator Hawley proposes one-year pause on new AI data centers",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "date": "Dec 9",
+        "type": "policy"
+      },
+      {
+        "title": "Claude's Explore page helps teams find shared artifacts",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "date": "Dec 9",
+        "type": "launch"
       }
     ],
     "2026-12-11": [
@@ -1721,6 +2134,20 @@
         "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
         "date": "Dec 11",
         "type": "launch"
+      },
+      {
+        "title": "OpenAI's hardware device won't be shown until 2027",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+        "date": "Dec 11",
+        "type": "company"
+      },
+      {
+        "title": "Newsom signs new AI safety executive order",
+        "source": "Politico",
+        "url": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
+        "date": "Dec 11",
+        "type": "policy"
       }
     ],
     "2026-12-12": [
@@ -1744,6 +2171,20 @@
         "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
         "date": "Dec 12",
         "type": "company"
+      },
+      {
+        "title": "Anthropic co-founder giving company shares to millions of US kids",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "date": "Dec 11",
+        "type": "company"
+      },
+      {
+        "title": "US to restrict exports of quantum computing technology",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+        "date": "Dec 11",
+        "type": "policy"
       }
     ],
     "2026-12-13": [
@@ -1767,6 +2208,20 @@
         "url": "https://www.heise.de/en/news/Proton-releases-open-source-AI-coding-agent-Lumo-Code-11557786.html",
         "date": "Dec 13",
         "type": "launch"
+      },
+      {
+        "title": "G20 leaders ask AI firms to help fight cyberattacks",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+        "date": "Dec 13",
+        "type": "policy"
+      },
+      {
+        "title": "Amodei says AI leaders underestimate how unpredictable AI is",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+        "date": "Dec 13",
+        "type": "company"
       }
     ],
     "2026-12-14": [
@@ -1782,6 +2237,27 @@
         "source": "Crypto Briefing",
         "url": "https://cryptobriefing.com/tracebit-video-games-distract-ai-agents/",
         "date": "Dec 14",
+        "type": "research"
+      },
+      {
+        "title": "China's leaders weigh the threat of a US AI bust",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+        "date": "Dec 13",
+        "type": "policy"
+      },
+      {
+        "title": "Samsung reportedly plans stake in AI chip startup Rebellions",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+        "date": "Dec 13",
+        "type": "funding"
+      },
+      {
+        "title": "Group behind Megaspeed probe says chip smuggling goes deeper",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+        "date": "Dec 13",
         "type": "research"
       }
     ],
@@ -1813,6 +2289,13 @@
         "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
         "date": "Dec 15",
         "type": "policy"
+      },
+      {
+        "title": "Nvidia releases its first open-weight decision model",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "date": "Dec 15",
+        "type": "launch"
       }
     ],
     "2026-12-16": [
@@ -1836,6 +2319,20 @@
         "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
         "date": "Dec 16",
         "type": "launch"
+      },
+      {
+        "title": "Nvidia reportedly halts China shipments of export-compliant AI chips",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+        "date": "Dec 15",
+        "type": "company"
+      },
+      {
+        "title": "OpenAI pitches new federal and global AI agencies",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+        "date": "Dec 15",
+        "type": "policy"
       }
     ],
     "2026-12-17": [
@@ -1859,6 +2356,20 @@
         "url": "https://fourweekmba.com/ai-replit-buys-cline-at-about-6-5m-per-employee-report-says/",
         "date": "Dec 17",
         "type": "company"
+      },
+      {
+        "title": "Lutnick says US will require tracking on AI chips",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+        "date": "Dec 17",
+        "type": "policy"
+      },
+      {
+        "title": "Claude's desktop app adds voice dictation",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+        "date": "Dec 17",
+        "type": "launch"
       }
     ],
     "2026-12-18": [
@@ -1882,6 +2393,20 @@
         "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
         "date": "Dec 18",
         "type": "policy"
+      },
+      {
+        "title": "Mercor confirms its second cyberattack this year",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/",
+        "date": "Dec 17",
+        "type": "company"
+      },
+      {
+        "title": "Perplexity launches a coding agent for engineers",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
+        "date": "Dec 17",
+        "type": "launch"
       }
     ],
     "2026-12-19": [
@@ -1898,6 +2423,27 @@
         "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/",
         "date": "Dec 19",
         "type": "launch"
+      },
+      {
+        "title": "Filings claim OpenAI and Anthropic put winning ahead of safety",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "date": "Dec 19",
+        "type": "company"
+      },
+      {
+        "title": "China's Wang Yi calls for shared global AI guardrails",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+        "date": "Dec 19",
+        "type": "policy"
+      },
+      {
+        "title": "Data backs young people's fears about AI and jobs",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+        "date": "Dec 19",
+        "type": "research"
       }
     ],
     "2026-12-20": [
@@ -1921,6 +2467,20 @@
         "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
         "date": "Dec 20",
         "type": "company"
+      },
+      {
+        "title": "Critics question Anthropic's limits on AI research",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "date": "Dec 19",
+        "type": "company"
+      },
+      {
+        "title": "Prime Intellect releases open-weight INTELLECT-4 agent model",
+        "source": "Prime Intellect",
+        "url": "https://www.primeintellect.ai/blog/intellect-4",
+        "date": "Dec 19",
+        "type": "launch"
       }
     ],
     "2026-12-21": [
@@ -1944,6 +2504,20 @@
         "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
         "date": "Dec 21",
         "type": "research"
+      },
+      {
+        "title": "Amazon partners with AI shopping assistant Instinct",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "date": "Dec 21",
+        "type": "company"
+      },
+      {
+        "title": "Italy opens probes into Google and Microsoft",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+        "date": "Dec 21",
+        "type": "policy"
       }
     ],
     "2026-12-22": [
@@ -1967,6 +2541,20 @@
         "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
         "date": "Dec 22",
         "type": "company"
+      },
+      {
+        "title": "OpenAI launches GPT-6.2 Cyber for security work",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "date": "Dec 21",
+        "type": "launch"
+      },
+      {
+        "title": "EU voices dismay over US chip export vote",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
+        "date": "Dec 21",
+        "type": "policy"
       }
     ]
   }
