@@ -6,7 +6,11 @@ permissions:
   contents: write
 jobs:
   t:
-    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-14, macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -14,5 +18,7 @@ jobs:
           sudo safaridriver --enable
           python3 -m venv v && v/bin/pip -q install selenium
           v/bin/python safari_test.py 2>&1 | tee safari-log.txt || true
+          mkdir -p out/${{ matrix.os }}; cp safari-log.txt s*.png out/${{ matrix.os }}/
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add -f safari-log.txt s*.png; git commit -qm "safari result"; git push
+          git add -f out; git commit -qm "safari result"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push && break; sleep 3; done
