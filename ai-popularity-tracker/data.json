@@ -38,7 +38,8 @@
       "colors": [
         "#0d0d0d",
         "#4a4a4a"
-      ]
+      ],
+      "url": "https://chatgpt.com/"
     },
     {
       "id": "gemini",
@@ -76,7 +77,8 @@
         "#08b962",
         "#fabc12",
         "#f94543"
-      ]
+      ],
+      "url": "https://gemini.google.com/"
     },
     {
       "id": "meta-ai",
@@ -110,7 +112,8 @@
         "#5041ff",
         "#a555ff",
         "#e541ff"
-      ]
+      ],
+      "url": "https://www.meta.ai/"
     },
     {
       "id": "doubao",
@@ -155,7 +158,8 @@
         "#1e37fc",
         "#a569ff",
         "#37e1be"
-      ]
+      ],
+      "url": "https://www.doubao.com/"
     },
     {
       "id": "claude",
@@ -174,7 +178,8 @@
       "colors": [
         "#d97757",
         "#c15f3c"
-      ]
+      ],
+      "url": "https://claude.ai/"
     },
     {
       "id": "copilot",
@@ -195,7 +200,8 @@
         "#f2598a",
         "#ffb152",
         "#aad445"
-      ]
+      ],
+      "url": "https://copilot.microsoft.com/"
     },
     {
       "id": "qwen",
@@ -231,7 +237,8 @@
       "colors": [
         "#082dff",
         "#615ced"
-      ]
+      ],
+      "url": "https://qwen.ai/"
     },
     {
       "id": "deepseek",
@@ -271,7 +278,8 @@
       "colors": [
         "#4d6bfe",
         "#3a52d9"
-      ]
+      ],
+      "url": "https://www.deepseek.com/"
     },
     {
       "id": "grok",
@@ -290,7 +298,8 @@
       "colors": [
         "#0d0d0d",
         "#4a4a4a"
-      ]
+      ],
+      "url": "https://grok.com/"
     },
     {
       "id": "yuanbao",
@@ -314,7 +323,8 @@
       "colors": [
         "#00cc70",
         "#00a85c"
-      ]
+      ],
+      "url": "https://yuanbao.tencent.com/"
     },
     {
       "id": "perplexity",
@@ -342,7 +352,8 @@
       "colors": [
         "#22b8cd",
         "#1a8f9f"
-      ]
+      ],
+      "url": "https://www.perplexity.ai/"
     },
     {
       "id": "character-ai",
@@ -352,7 +363,7 @@
       "metric": "Monthly",
       "users": 20000000,
       "prevUsers": 20000000,
-      "prevRank": 16,
+      "prevRank": 17,
       "asOf": "2024 (latest reported)",
       "source": "Sacra",
       "sourceUrl": "https://sqmagazine.co.uk/character-ai-statistics.md",
@@ -361,7 +372,8 @@
       "colors": [
         "#1f2937",
         "#6b7280"
-      ]
+      ],
+      "url": "https://character.ai/"
     },
     {
       "id": "ernie",
@@ -385,7 +397,8 @@
           "date": "2025-12",
           "users": 202000000
         }
-      ]
+      ],
+      "url": "https://wenxin.baidu.com/"
     },
     {
       "id": "dola",
@@ -409,7 +422,8 @@
           "date": "2026-06",
           "users": 79360000
         }
-      ]
+      ],
+      "url": "https://www.dola.com/"
     },
     {
       "id": "nova",
@@ -433,7 +447,8 @@
           "date": "2026-06",
           "users": 59090000
         }
-      ]
+      ],
+      "url": "https://novaapp.ai/"
     },
     {
       "id": "kimi",
@@ -443,7 +458,7 @@
       "metric": "Monthly",
       "users": 22690000,
       "prevUsers": 22690000,
-      "prevRank": 15,
+      "prevRank": 16,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -457,7 +472,8 @@
           "date": "2026-06",
           "users": 22690000
         }
-      ]
+      ],
+      "url": "https://www.kimi.com/"
     },
     {
       "id": "ask-ai",
@@ -467,7 +483,7 @@
       "metric": "Monthly",
       "users": 18750000,
       "prevUsers": 18750000,
-      "prevRank": 17,
+      "prevRank": 18,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -481,7 +497,8 @@
           "date": "2026-06",
           "users": 18750000
         }
-      ]
+      ],
+      "url": "https://apps.apple.com/us/app/chat-ask-ai-by-codeway/id1668787639"
     },
     {
       "id": "emochi",
@@ -491,7 +508,7 @@
       "metric": "Monthly",
       "users": 14890000,
       "prevUsers": 14890000,
-      "prevRank": 18,
+      "prevRank": 19,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -515,7 +532,7 @@
       "metric": "Monthly",
       "users": 14110000,
       "prevUsers": 14110000,
-      "prevRank": 19,
+      "prevRank": 20,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -529,7 +546,8 @@
           "date": "2026-06",
           "users": 14110000
         }
-      ]
+      ],
+      "url": "https://apps.apple.com/app/id1661308505"
     },
     {
       "id": "polybuzz",
@@ -539,7 +557,7 @@
       "metric": "Monthly",
       "users": 13990000,
       "prevUsers": 13990000,
-      "prevRank": 20,
+      "prevRank": 21,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -553,7 +571,8 @@
           "date": "2026-06",
           "users": 13990000
         }
-      ]
+      ],
+      "url": "https://www.polybuzz.ai/"
     },
     {
       "id": "luzia",
@@ -563,7 +582,7 @@
       "metric": "Monthly",
       "users": 11560000,
       "prevUsers": 11560000,
-      "prevRank": 21,
+      "prevRank": 22,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -577,7 +596,8 @@
           "date": "2026-06",
           "users": 11560000
         }
-      ]
+      ],
+      "url": "https://www.luzia.com/en"
     },
     {
       "id": "talkie",
@@ -587,7 +607,7 @@
       "metric": "Monthly",
       "users": 11000000,
       "prevUsers": 11000000,
-      "prevRank": 22,
+      "prevRank": 23,
       "asOf": "Oct 2026 (estimate)",
       "source": "Unique, via Reuters",
       "sourceUrl": "https://ca.investing.com/news/stock-market-news/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns-4982071",
@@ -611,7 +631,7 @@
       "metric": "Monthly",
       "users": 8110000,
       "prevUsers": 8110000,
-      "prevRank": 23,
+      "prevRank": 24,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -625,7 +645,8 @@
           "date": "2026-06",
           "users": 8110000
         }
-      ]
+      ],
+      "url": "https://apps.apple.com/us/app/genie-ai-chatbot-assistant/id1658377526"
     },
     {
       "id": "alice-ai",
@@ -635,7 +656,7 @@
       "metric": "Monthly",
       "users": 7970000,
       "prevUsers": 7970000,
-      "prevRank": 24,
+      "prevRank": 25,
       "asOf": "Jun 2026 (app only, estimate)",
       "source": "AICPB global app ranking",
       "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
@@ -649,31 +670,33 @@
           "date": "2026-06",
           "users": 7970000
         }
-      ]
+      ],
+      "url": "https://alice.yandex.ru/"
     },
     {
-      "id": "zhipu-qingyan",
-      "name": "Qingyan",
-      "maker": "Zhipu AI (Z.ai)",
-      "color": "#1d4ed8",
+      "id": "muse",
+      "name": "Muse",
+      "maker": "Meta · AI agent",
+      "color": "#0064e0",
       "metric": "Monthly",
-      "users": 4820000,
-      "prevUsers": 4820000,
-      "prevRank": 25,
-      "asOf": "Jun 2026 (app only, estimate)",
-      "source": "AICPB global app ranking",
-      "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
-      "color2": "#60a5fa",
+      "users": 26000000,
+      "prevUsers": 26000000,
+      "prevRank": 15,
+      "asOf": "Dec 2026 (estimate)",
+      "source": "Latent Space, via Today for AI",
+      "sourceUrl": "https://todayforai.com/en/story/story-cc09ef55-c68",
+      "color2": "#a855f7",
       "colors": [
-        "#1d4ed8",
-        "#60a5fa"
+        "#0064e0",
+        "#a855f7"
       ],
       "history": [
         {
-          "date": "2026-06",
-          "users": 4820000
+          "date": "2026-12",
+          "users": 26000000
         }
-      ]
+      ],
+      "url": "https://muse.ai/"
     }
   ],
   "news": [
@@ -2564,5 +2587,720 @@
         "type": "policy"
       }
     ]
-  }
+  },
+  "lists": [
+    {
+      "id": "video",
+      "tab": "Video",
+      "title": "Top AI video apps",
+      "note": "Video tools count users in two different ways, so they are ranked in two groups.",
+      "groups": [
+        {
+          "label": "By monthly users",
+          "items": [
+            {
+              "name": "CapCut",
+              "maker": "ByteDance",
+              "users": 736000000,
+              "metric": "Monthly",
+              "asOf": "Jan 2026 (mobile, estimate)",
+              "source": "a16z / Sensor Tower",
+              "sourceUrl": "https://a16z.com/100-gen-ai-apps-6/",
+              "color": "#111827",
+              "colors": [
+                "#111827",
+                "#22d3ee"
+              ],
+              "url": "https://www.capcut.com/"
+            },
+            {
+              "name": "Jimeng AI",
+              "maker": "ByteDance",
+              "users": 87360000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#2563eb",
+              "colors": [
+                "#2563eb",
+                "#22d3ee"
+              ]
+            },
+            {
+              "name": "PixVerse",
+              "maker": "AI video generator",
+              "users": 17420000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#7c3aed",
+              "colors": [
+                "#7c3aed",
+                "#f472b6"
+              ],
+              "url": "https://pixverse.ai/"
+            },
+            {
+              "name": "VivaCut",
+              "maker": "AI video editor",
+              "users": 10620000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#db2777",
+              "colors": [
+                "#db2777",
+                "#fb923c"
+              ]
+            },
+            {
+              "name": "Kling AI",
+              "maker": "Kuaishou",
+              "users": 10260000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#059669",
+              "colors": [
+                "#059669",
+                "#a3e635"
+              ],
+              "url": "https://klingai.com/"
+            }
+          ]
+        },
+        {
+          "label": "By total sign-ups (company claims)",
+          "items": [
+            {
+              "name": "HeyGen",
+              "maker": "AI avatar videos",
+              "users": 40000000,
+              "metric": "Total",
+              "asOf": "2026 (company claim)",
+              "source": "Mean CEO",
+              "sourceUrl": "https://blog.mean.ceo/higgsfield-news-december-2026/",
+              "color": "#6d28d9",
+              "colors": [
+                "#6d28d9",
+                "#38bdf8"
+              ],
+              "url": "https://www.heygen.com/"
+            },
+            {
+              "name": "Higgsfield",
+              "maker": "AI video studio",
+              "users": 30000000,
+              "metric": "Total",
+              "asOf": "Aug 2026 (company claim)",
+              "source": "WOWTALE",
+              "sourceUrl": "https://en.wowtale.net/2026/08/18/234760/",
+              "color": "#3f6212",
+              "colors": [
+                "#3f6212",
+                "#bef264"
+              ],
+              "url": "https://higgsfield.ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "tab": "Image",
+      "title": "Top AI image apps",
+      "note": "Ranked by monthly users. Midjourney is left out because it does not share a monthly number.",
+      "groups": [
+        {
+          "label": "By monthly users",
+          "items": [
+            {
+              "name": "Meitu",
+              "maker": "All Meitu apps",
+              "users": 282000000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026",
+              "source": "Meitu 2026 interim results",
+              "sourceUrl": "https://corp-static.meitu.com/corp-new/20260916/Meitu%202026%20Interim%20Results%20English%20Transcript_vF.pdf",
+              "color": "#e11d48",
+              "colors": [
+                "#e11d48",
+                "#f9a8d4"
+              ],
+              "url": "https://www.meitu.com/"
+            },
+            {
+              "name": "Canva",
+              "maker": "Design with AI",
+              "users": 265000000,
+              "metric": "Monthly",
+              "asOf": "End of 2025",
+              "source": "Canva, via Wikipedia",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Canva",
+              "color": "#00a5b5",
+              "colors": [
+                "#00a5b5",
+                "#7d2ae8"
+              ],
+              "url": "https://www.canva.com/"
+            },
+            {
+              "name": "Picsart",
+              "maker": "AI photo editor",
+              "users": 150000000,
+              "metric": "Monthly",
+              "asOf": "2024 (latest reported)",
+              "source": "TechCrunch, via Wikipedia",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Picsart",
+              "color": "#c026d3",
+              "colors": [
+                "#c026d3",
+                "#fb7185"
+              ],
+              "url": "https://picsart.com/"
+            },
+            {
+              "name": "AI Mirror",
+              "maker": "AI photo effects",
+              "users": 34900000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#4338ca",
+              "colors": [
+                "#4338ca",
+                "#c084fc"
+              ]
+            },
+            {
+              "name": "Polish",
+              "maker": "AI photo editor",
+              "users": 18060000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#0f766e",
+              "colors": [
+                "#0f766e",
+                "#5eead4"
+              ]
+            },
+            {
+              "name": "FaceApp",
+              "maker": "AI face editor",
+              "users": 16760000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#b45309",
+              "colors": [
+                "#b45309",
+                "#fcd34d"
+              ],
+              "url": "https://www.faceapp.com/"
+            },
+            {
+              "name": "Remini",
+              "maker": "AI photo enhancer",
+              "users": 15640000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#be123c",
+              "colors": [
+                "#be123c",
+                "#fda4af"
+              ],
+              "url": "https://remini.ai/"
+            },
+            {
+              "name": "Retake AI",
+              "maker": "AI selfie editor",
+              "users": 15290000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#0369a1",
+              "colors": [
+                "#0369a1",
+                "#7dd3fc"
+              ]
+            },
+            {
+              "name": "Photoroom",
+              "maker": "AI product photos",
+              "users": 8340000,
+              "metric": "Monthly",
+              "asOf": "Jun 2026 (app only, estimate)",
+              "source": "AICPB global app ranking",
+              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
+              "color": "#5b21b6",
+              "colors": [
+                "#5b21b6",
+                "#a78bfa"
+              ],
+              "url": "https://www.photoroom.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding",
+      "tab": "Coding",
+      "title": "Top AI coding tools",
+      "note": "Some companies share active users and others only share a total, so they are ranked in two groups.",
+      "groups": [
+        {
+          "label": "By active users",
+          "items": [
+            {
+              "name": "Codex",
+              "maker": "OpenAI",
+              "users": 8000000,
+              "metric": "Weekly",
+              "asOf": "Jul 2026",
+              "source": "Panto",
+              "sourceUrl": "https://www.getpanto.ai/blog/codex-ai-statistics",
+              "color": "#0d0d0d",
+              "colors": [
+                "#0d0d0d",
+                "#4a4a4a"
+              ],
+              "url": "https://chatgpt.com/codex/"
+            },
+            {
+              "name": "Claude Code",
+              "maker": "Anthropic",
+              "users": 2000000,
+              "metric": "Weekly",
+              "asOf": "2026 (unofficial estimate)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/ai-code-assistant-revenue-per-user",
+              "color": "#d97757",
+              "colors": [
+                "#d97757",
+                "#c15f3c"
+              ],
+              "url": "https://www.claude.com/product/claude-code"
+            },
+            {
+              "name": "Cursor",
+              "maker": "Anysphere",
+              "users": 1000000,
+              "metric": "Daily",
+              "asOf": "Mar 2026 (over 1M)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/ai-code-assistant-revenue-per-user",
+              "color": "#334155",
+              "colors": [
+                "#334155",
+                "#94a3b8"
+              ],
+              "url": "https://cursor.com/"
+            }
+          ]
+        },
+        {
+          "label": "By total users",
+          "items": [
+            {
+              "name": "GitHub Copilot",
+              "maker": "Microsoft",
+              "users": 50000000,
+              "metric": "Total",
+              "asOf": "Jul 2026",
+              "source": "Microsoft earnings",
+              "sourceUrl": "https://travishellstrom.com/ai-adoption/",
+              "color": "#6d28d9",
+              "colors": [
+                "#6d28d9",
+                "#38bdf8"
+              ],
+              "url": "https://github.com/features/copilot"
+            },
+            {
+              "name": "Replit",
+              "maker": "AI app builder",
+              "users": 50000000,
+              "metric": "Total",
+              "asOf": "2026 (over 50M)",
+              "source": "NewMarketPitch",
+              "sourceUrl": "https://newmarketpitch.com/blogs/news/ai-code-assistant-revenue-per-user",
+              "color": "#ea580c",
+              "colors": [
+                "#ea580c",
+                "#fdba74"
+              ],
+              "url": "https://replit.com/"
+            },
+            {
+              "name": "Lovable",
+              "maker": "AI app builder",
+              "users": 8000000,
+              "metric": "Total",
+              "asOf": "Nov 2025 (nearly 8M)",
+              "source": "TechCrunch",
+              "sourceUrl": "https://techcrunch.com/2025/11/10/lovable-says-its-nearing-8-million-users-as-the-year-old-ai-coding-startup-eyes-more-corporate-employees/",
+              "color": "#e11d48",
+              "colors": [
+                "#e11d48",
+                "#fb923c"
+              ],
+              "url": "https://lovable.dev/"
+            },
+            {
+              "name": "Bolt",
+              "maker": "StackBlitz",
+              "users": 7000000,
+              "metric": "Total",
+              "asOf": "Dec 2025",
+              "source": "host0",
+              "sourceUrl": "https://host0.ai/blog/state-of-vibe-coding-2026",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#60a5fa"
+              ],
+              "url": "https://bolt.new/"
+            },
+            {
+              "name": "v0",
+              "maker": "Vercel",
+              "users": 4000000,
+              "metric": "Total",
+              "asOf": "Feb 2026",
+              "source": "Questera",
+              "sourceUrl": "https://www.questera.ai/blogs/vibe-coding-statistics-2026",
+              "color": "#18181b",
+              "colors": [
+                "#18181b",
+                "#71717a"
+              ],
+              "url": "https://v0.app/"
+            },
+            {
+              "name": "Base44",
+              "maker": "Wix",
+              "users": 2000000,
+              "metric": "Total",
+              "asOf": "Nov 2025",
+              "source": "Visionary Talks",
+              "sourceUrl": "https://visionarytalks.com/vibe-coding-by-market-share/",
+              "color": "#c2410c",
+              "colors": [
+                "#c2410c",
+                "#fbbf24"
+              ],
+              "url": "https://base44.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "tab": "Marketing",
+      "title": "Top AI marketing tools",
+      "note": "These are marketing platforms with AI built in. They sell to businesses, so they are ranked by customers.",
+      "groups": [
+        {
+          "label": "By customers",
+          "items": [
+            {
+              "name": "Brevo",
+              "maker": "Email and SMS",
+              "users": 600000,
+              "metric": "Customers",
+              "asOf": "Oct 2026 (company claim)",
+              "source": "TechnologyChecker",
+              "sourceUrl": "https://technologychecker.io/technology/brevo",
+              "color": "#047857",
+              "colors": [
+                "#047857",
+                "#6ee7b7"
+              ],
+              "url": "https://www.brevo.com/"
+            },
+            {
+              "name": "HubSpot",
+              "maker": "Marketing and CRM",
+              "users": 311704,
+              "metric": "Customers",
+              "asOf": "Sep 2026",
+              "source": "HubSpot Q3 2026 results",
+              "sourceUrl": "https://www.morningstar.com/news/business-wire/20261104002061/hubspot-reports-q3-2026-results",
+              "color": "#ea580c",
+              "colors": [
+                "#ea580c",
+                "#fb923c"
+              ],
+              "url": "https://www.hubspot.com/"
+            },
+            {
+              "name": "Klaviyo",
+              "maker": "Online store marketing",
+              "users": 211000,
+              "metric": "Customers",
+              "asOf": "Sep 2026",
+              "source": "Dynamic Business",
+              "sourceUrl": "https://dynamicbusiness.com/featured/tech-tuesday/tech-tuesday-the-best-generative-ai-tools-for-marketing-and-content-creation-in-2026.html",
+              "color": "#7f1d1d",
+              "colors": [
+                "#7f1d1d",
+                "#f87171"
+              ],
+              "url": "https://www.klaviyo.com/"
+            },
+            {
+              "name": "ActiveCampaign",
+              "maker": "Marketing automation",
+              "users": 180000,
+              "metric": "Customers",
+              "asOf": "Nov 2026",
+              "source": "Marketing Chief",
+              "sourceUrl": "https://marketingchief.com/about-us/top-10-ai-marketing-platforms",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#93c5fd"
+              ],
+              "url": "https://www.activecampaign.com/"
+            },
+            {
+              "name": "Semrush",
+              "maker": "Adobe · SEO and AI search",
+              "users": 116000,
+              "metric": "Customers",
+              "asOf": "Jun 2025",
+              "source": "Semrush Q2 2025 results",
+              "sourceUrl": "https://www.semrush.com/news/417318-semrush-announces-second-quarter-2025-financial-results/",
+              "color": "#c2410c",
+              "colors": [
+                "#c2410c",
+                "#fdba74"
+              ],
+              "url": "https://www.semrush.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crm",
+      "tab": "CRM",
+      "title": "Top AI CRMs",
+      "note": "These are customer-management platforms with AI built in, ranked by customers. Zoho and monday.com only share one number for all of their products.",
+      "groups": [
+        {
+          "label": "By customers",
+          "items": [
+            {
+              "name": "Zoho",
+              "maker": "All Zoho products",
+              "users": 1000000,
+              "metric": "Customers",
+              "asOf": "Feb 2026",
+              "source": "Zoho, via Command Linux",
+              "sourceUrl": "https://commandlinux.com/statistics/crm-market-share-salesforce-hubspot-zoho/",
+              "color": "#b91c1c",
+              "colors": [
+                "#b91c1c",
+                "#facc15"
+              ],
+              "url": "https://www.zoho.com/crm/"
+            },
+            {
+              "name": "HubSpot",
+              "maker": "Marketing and CRM",
+              "users": 311704,
+              "metric": "Customers",
+              "asOf": "Sep 2026",
+              "source": "HubSpot Q3 2026 results",
+              "sourceUrl": "https://www.morningstar.com/news/business-wire/20261104002061/hubspot-reports-q3-2026-results",
+              "color": "#ea580c",
+              "colors": [
+                "#ea580c",
+                "#fb923c"
+              ],
+              "url": "https://www.hubspot.com/"
+            },
+            {
+              "name": "monday.com",
+              "maker": "All monday.com products",
+              "users": 250000,
+              "metric": "Customers",
+              "asOf": "2026 (over 250K)",
+              "source": "Taskade",
+              "sourceUrl": "https://www.taskade.com/blog/best-ai-crm-software",
+              "color": "#6d28d9",
+              "colors": [
+                "#6d28d9",
+                "#f43f5e"
+              ],
+              "url": "https://monday.com/crm"
+            },
+            {
+              "name": "Salesforce",
+              "maker": "Agentforce AI",
+              "users": 150000,
+              "metric": "Customers",
+              "asOf": "2026 (over 150K)",
+              "source": "Taskade",
+              "sourceUrl": "https://www.taskade.com/blog/best-ai-crm-software",
+              "color": "#0284c7",
+              "colors": [
+                "#0284c7",
+                "#7dd3fc"
+              ],
+              "url": "https://www.salesforce.com/"
+            },
+            {
+              "name": "Pipedrive",
+              "maker": "Sales CRM",
+              "users": 100000,
+              "metric": "Customers",
+              "asOf": "2026 (over 100K)",
+              "source": "Taskade",
+              "sourceUrl": "https://www.taskade.com/blog/best-ai-crm-software",
+              "color": "#166534",
+              "colors": [
+                "#166534",
+                "#4ade80"
+              ],
+              "url": "https://www.pipedrive.com/"
+            },
+            {
+              "name": "Freshworks",
+              "maker": "Freddy AI",
+              "users": 25498,
+              "metric": "Customers",
+              "asOf": "Sep 2026 (only those paying over $5K a year)",
+              "source": "Freshworks Q3 2026",
+              "sourceUrl": "https://www.investing.com/news/company-news/freshworks-q3-2026-slides-30-margins-enterprise-push-drives-growth-93CH-4996929",
+              "color": "#1e40af",
+              "colors": [
+                "#1e40af",
+                "#34d399"
+              ],
+              "url": "https://www.freshworks.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "tab": "Finance",
+      "title": "Top AI finance tools",
+      "note": "These are business finance platforms with AI built in, ranked by customers.",
+      "groups": [
+        {
+          "label": "By customers",
+          "items": [
+            {
+              "name": "Xero",
+              "maker": "Accounting",
+              "users": 5146000,
+              "metric": "Customers",
+              "asOf": "Sep 2026",
+              "source": "Xero H1 FY27, via Kalkine",
+              "sourceUrl": "https://kalkine.com.au/news/technology/xero-asxxro-raises-fy27-revenue-forecast-as-melio-losses-weigh-on-profit",
+              "color": "#0891b2",
+              "colors": [
+                "#0891b2",
+                "#67e8f9"
+              ],
+              "url": "https://www.xero.com/"
+            },
+            {
+              "name": "BILL",
+              "maker": "Bills and expenses",
+              "users": 475300,
+              "metric": "Customers",
+              "asOf": "Sep 2026",
+              "source": "BILL Q1 FY27 results",
+              "sourceUrl": "https://www.bill.com/press-release/bill-reports-first-quarter-fiscal-year-2027-financial-results",
+              "color": "#c2410c",
+              "colors": [
+                "#c2410c",
+                "#fdba74"
+              ],
+              "url": "https://www.bill.com/"
+            },
+            {
+              "name": "Ramp",
+              "maker": "Cards and expenses",
+              "users": 100000,
+              "metric": "Customers",
+              "asOf": "Dec 2026 (over 100K)",
+              "source": "Finovate",
+              "sourceUrl": "https://finovate.com/ramp-lands-3-billion-to-fuel-its-ai-ambitions/",
+              "color": "#3f6212",
+              "colors": [
+                "#3f6212",
+                "#d9f99d"
+              ],
+              "url": "https://ramp.com/"
+            },
+            {
+              "name": "Brex",
+              "maker": "Cards and expenses",
+              "users": 25000,
+              "metric": "Customers",
+              "asOf": "Jan 2026",
+              "source": "Payments Dive, via 100xFounder",
+              "sourceUrl": "https://100xfounder.com/us-fintech-infrastructure-ramp-brex-2/",
+              "color": "#9a3412",
+              "colors": [
+                "#9a3412",
+                "#fb923c"
+              ],
+              "url": "https://www.brex.com/"
+            },
+            {
+              "name": "Navan",
+              "maker": "Travel and expenses",
+              "users": 12500,
+              "metric": "Customers",
+              "asOf": "Jan 2026",
+              "source": "Navan investor fact sheet",
+              "sourceUrl": "https://investors.navan.com/static-files/a1d7946a-fe2e-4768-98be-278b75ced15a",
+              "color": "#5b21b6",
+              "colors": [
+                "#5b21b6",
+                "#c4b5fd"
+              ],
+              "url": "https://navan.com/"
+            },
+            {
+              "name": "AlphaSense",
+              "maker": "AI market research",
+              "users": 8000,
+              "metric": "Customers",
+              "asOf": "Nov 2026",
+              "source": "AlphaSense",
+              "sourceUrl": "https://www.alpha-sense.com/resources/product-articles/what-is-alphasense/",
+              "color": "#1e3a8a",
+              "colors": [
+                "#1e3a8a",
+                "#60a5fa"
+              ],
+              "url": "https://www.alpha-sense.com/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
