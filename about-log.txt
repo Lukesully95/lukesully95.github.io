@@ -1,0 +1,4 @@
+companies 5792 in database 5753 websites 5543
+matched by ticker 1896
+matched in all 2172
+{'wikipedia': 2155, 'website': 5549, 'plain': 3562, 'none': 75}
