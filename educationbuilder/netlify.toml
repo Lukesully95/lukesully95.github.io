@@ -1,0 +1,11 @@
+[build]
+  publish = "public"
+  # Only build when something in this folder changed, so updates to other sites don't use up deploy credits.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"

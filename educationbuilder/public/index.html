@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EducationBuilder by 2x AI</title>
+<meta name="description" content="An AI learning site with two sides. Pick any school and major to see every class by semester, or type any topic to get a full course on it. Each course is taught unit by unit with written lessons, worked examples, exercises that are graded, quizzes you have to pass to unlock the next unit, and a graded final project. Dark navy and light blue design with the 2x stacked-chevron logo. Like a degree planner, online course platform or AI tutor.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2305070d'/%3E%3Cpath d='M11 21 20 12l9 9' fill='none' stroke='%237cc4ff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 30 20 21l9 9' fill='none' stroke='%233b82f6' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:title" content="EducationBuilder by 2x AI"><meta property="og:description" content="Pick any college and major, or any topic, and learn it with lessons, exercises, quizzes and a project."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--deep:#05070d;--card:#0a1630;--line:#22406e;--ink:#fff;--soft:#dbe7f7;--mute:#a9c3e6;--blue:#2f74e8;--sky:#7cc4ff;--major:#7cc4ff;--core:#ffb454;--gened:#b48cff;--elective:#5ee0b5;--second:#ff8fa3;--minor:#e8e16a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:linear-gradient(180deg,#0c2a66 0%,#06163a 55%,#05070d 100%) fixed;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.12;margin:0}
+a{color:var(--sky)}p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 20px;min-height:48px;font-weight:600;text-decoration:none}
+.btn:disabled{opacity:.6;cursor:wait}.btn.alt{background:none;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{border-bottom:1px solid var(--line);background:rgba(5,7,13,.6)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:700 19px Sora,sans-serif}
+.brand small{font:500 13px Inter,sans-serif;color:var(--mute);border-left:1px solid var(--line);padding-left:10px}
+nav .btn{padding:10px 16px;min-height:44px;font-size:14px;border-radius:10px;white-space:nowrap}
+</style>
+<nav><div class="wrap">
+  <a class="brand" href="#fordham-edu-marketing-bachelors"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x=".5" y=".5" width="39" height="39" rx="10" fill="#05070d" stroke="#22406e"/><path d="M11 21 20 12l9 9" fill="none" stroke="#7cc4ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 30 20 21l9 9" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>EducationBuilder <small>by 2x AI</small></a>
+  <a class="btn" href="mailto:lukechristophersullivan@gmail.com?subject=2x%20AI">Contact 2x</a>
+</div></nav>
+
+<style>
+header{padding:44px 0 34px}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800;max-width:18ch}
+header p{color:var(--mute);font-size:17px;margin:14px 0 24px;max-width:58ch}
+form{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.1fr) 170px auto;gap:12px;align-items:end;background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:18px}
+.tabs{display:inline-flex;gap:4px;background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:12px}.tabs button{background:none;border:0;border-radius:10px;padding:10px 18px;min-height:44px;font-weight:600;color:var(--mute)}.tabs [aria-pressed=true]{background:#17408c;color:#fff}
+.f{position:relative}.f label{display:block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:6px}
+.f input,.f select{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;height:50px}
+.f input::placeholder{color:#7f9ac2}form .btn{height:50px}
+#more{grid-column:1/-1;justify-self:start;background:none;border:0;color:var(--sky);font-weight:600;padding:4px 0;min-height:44px}
+.sug{position:absolute;z-index:5;left:0;right:0;top:100%;margin-top:6px;background:var(--deep);border:1px solid var(--sky);border-radius:12px;max-height:290px;overflow:auto;padding:6px}
+.sug button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:10px 12px;min-height:44px}
+.sug button small{color:var(--mute);flex:none}.sug button:hover,.sug button.on{background:#12295a}
+header #mh{font-size:14px;color:var(--soft);margin:12px 0 0;max-width:none}
+#saved{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;color:var(--mute);font-size:14px}
+#saved a{border:1px solid var(--line);border-radius:99px;padding:10px 14px;text-decoration:none;color:var(--soft);background:rgba(5,7,13,.45)}
+@media(max-width:860px){form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}header{padding-top:30px}.brand small{display:none}}
+</style>
+<header><div class="wrap">
+  <h1>Learn a whole degree, or just one thing.</h1>
+  <p>Get full lessons, graded exercises, quizzes you have to pass, and a real project at the end.</p>
+  <div class="tabs" role="group" aria-label="What to learn"><button id="tabC" aria-pressed="true">A college degree</button><button id="tabL" aria-pressed="false">Learn anything</button></div>
+  <form id="form2" autocomplete="off" hidden>
+    <div class="f"><label for="topic">What do you want to learn?</label><input id="topic" placeholder="Video editing, investing, Python, anything" maxlength="140" required></div>
+    <div class="f"><label for="goal">What for? (optional)</label><input id="goal" placeholder="To make ads for clients" maxlength="160"></div>
+    <div class="f"><label for="start">Starting from</label><select id="start"><option>Total beginner</option><option>Know the basics</option><option>Pretty advanced</option></select></div>
+    <button class="btn" id="go2">Teach me</button>
+  </form>
+  <form id="form" autocomplete="off">
+    <div class="f"><label for="school">School</label><input id="school" role="combobox" aria-expanded="false" aria-controls="ss" placeholder="Any college in the world" maxlength="120" required><div class="sug" id="ss" role="listbox" hidden></div></div>
+    <div class="f"><label for="major">Major</label><input id="major" role="combobox" aria-expanded="false" aria-controls="ms" placeholder="Any major" maxlength="90" required><div class="sug" id="ms" role="listbox" hidden></div></div>
+    <div class="f"><label for="level">Degree</label><select id="level"><option value="bachelors">Bachelor's</option><option value="masters">Master's</option><option value="associate">Associate</option></select></div>
+    <button class="btn" id="go">Build it</button>
+    <div class="f" id="cf" hidden><label for="campus">Campus</label><select id="campus"></select></div>
+    <button type="button" id="more" aria-expanded="false">+ Add a second major or minor</button>
+    <div class="f x" hidden><label for="major2">Second major (optional)</label><input id="major2" role="combobox" aria-expanded="false" aria-controls="m2s" placeholder="Leave empty for none" maxlength="90"><div class="sug" id="m2s" role="listbox" hidden></div></div>
+    <div class="f x" hidden><label for="minor">Minor (optional)</label><input id="minor" role="combobox" aria-expanded="false" aria-controls="mns" placeholder="Leave empty for none" maxlength="90"><div class="sug" id="mns" role="listbox" hidden></div></div>
+  </form>
+  <p id="mh" aria-live="polite" hidden></p>
+  <div id="saved"></div>
+</div></header>
+
+<style>
+main{background:var(--deep);border-top:1px solid var(--line);padding:40px 0 56px;min-height:420px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 28px;align-items:end}
+.head h2{font-size:clamp(26px,3.8vw,40px)}.head p{color:var(--mute);margin-top:8px}
+.sum{max-width:72ch;color:var(--soft);margin:18px 0}
+.src{border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--mute);margin:18px 0 26px;overflow-wrap:anywhere}
+.src b{color:#fff}.src.warn{border-color:var(--core)}.src a{margin-right:12px}
+.key{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--soft);margin-bottom:8px}
+.key span::before,.c::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;background:var(--k);margin-right:8px}
+.yr{padding:26px 0 6px}.yr h3{font-size:22px;margin-bottom:14px}
+.sems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.sem{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.sem h4{display:flex;justify-content:space-between;margin:0;padding:14px 18px;font:600 16px Sora,sans-serif;background:#12295a}.sem h4 span{font:400 14px Inter,sans-serif;color:var(--mute)}
+.c{display:grid;grid-template-columns:19px minmax(0,1fr) auto;gap:2px 0;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 18px;align-items:baseline}
+.c:hover{background:#0f2148}.c b{font-weight:600}.c em{font-style:normal;color:var(--mute);font-size:14px;margin-left:12px;white-space:nowrap}.c small{grid-column:2/4;color:var(--mute);font-size:14px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;margin-top:38px;padding-top:30px;border-top:1px solid var(--line)}
+.more h3{font-size:20px;margin-bottom:10px}.more ul{margin:0;padding-left:18px;color:var(--soft)}.more li{margin:7px 0}
+.wait{max-width:60ch;display:grid;gap:14px;justify-items:start}.wait h2{font-size:clamp(24px,3.4vw,34px)}.wait p{color:var(--mute)}
+.load{width:100%;height:6px;border-radius:9px;background:#12295a;overflow:hidden}.load::after{content:"";display:block;height:100%;width:35%;border-radius:9px;background:var(--sky);animation:mv 1.6s ease-in-out infinite alternate}@keyframes mv{to{transform:translateX(186%)}}
+@media(max-width:700px){.sems{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main><div class="wrap" id="out" aria-live="polite"></div></main>
+
+<style>
+.meta{color:var(--mute);font-size:14px}.note{font-size:14px;color:var(--mute);margin-top:18px}
+.back{display:inline-block;margin-bottom:18px;min-height:32px}
+.course{display:grid;grid-template-columns:280px minmax(0,1fr);gap:40px;align-items:start;margin-top:26px}
+.toc{display:grid;gap:6px;position:sticky;top:16px}
+.toc button{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;text-align:left;background:none;border:1px solid transparent;border-radius:12px;padding:10px 12px;min-height:44px;color:var(--soft)}
+.toc button i{font-style:normal;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;background:#12295a}
+.toc button.ok i{background:var(--elective);color:#04251a}.toc button[aria-current=true]{background:var(--card);border-color:var(--line);color:#fff}.toc button:disabled{color:#7f9ac2;cursor:not-allowed}
+.bar{height:8px;border-radius:9px;background:#12295a;overflow:hidden;margin:6px 0 12px}.bar i{display:block;height:100%;background:var(--elective)}
+.les h2{font-size:clamp(25px,3.2vw,34px);margin-bottom:10px}.les h3{font-size:21px;margin:34px 0 10px}.les p,.les li{max-width:70ch;color:var(--soft)}.les p{margin:0 0 14px}
+.les pre{background:#0a1630;border:1px solid var(--line);border-radius:12px;padding:14px;overflow-x:auto;font-size:14px}.les code{background:#12295a;border-radius:5px;padding:1px 5px;font-size:.92em}.les pre code{background:none;padding:0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px clamp(16px,3vw,26px);margin-top:30px}.box h3{margin-top:0}.box.lock{opacity:.75}
+.box textarea{width:100%;min-height:170px;background:var(--deep);color:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font:inherit;font-size:16px;resize:vertical;margin:6px 0 12px}
+dl{margin:0}dt{font-weight:600;color:var(--sky);margin-top:12px}dd{margin:0;color:var(--soft);max-width:70ch}
+fieldset{border:0;padding:0;margin:0 0 26px}legend{font-weight:600;padding:0;margin-bottom:8px;max-width:70ch}
+.op{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;border:1px solid var(--line);border-radius:11px;padding:11px 14px;margin:7px 0;cursor:pointer;color:var(--soft)}.op input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--sky)}.op:hover{border-color:var(--sky)}
+.op.y{border-color:var(--elective);background:#0b3a33}.op.x{border-color:#ff8fa3;background:#3b1830}
+.fb{border-left:0;border-top:1px solid var(--line);margin-top:16px;padding-top:16px}.fb strong{font:700 22px Sora,sans-serif;display:block;margin-bottom:8px}
+.uns{display:inline-block;border:1px solid var(--core);color:var(--core);border-radius:6px;padding:0 6px;font-size:13px;line-height:1.5;white-space:nowrap}
+.done{color:var(--elective);font-weight:600}.c.ok b::after{content:" Passed";color:var(--elective);font-size:13px}
+@media(max-width:860px){.course{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static}}
+footer{border-top:1px solid var(--line);background:var(--deep);color:var(--mute);font-size:14px;padding:26px 0}footer p{max-width:80ch;margin-bottom:8px}
+</style>
+<footer><div class="wrap"><p>Requirements change every year and depend on when you start. Confirm your plan with your school's advisor before you register.</p><p>2x AI is independent and isn't affiliated with any school listed here. Made by 2x AI, lukechristophersullivan@gmail.com.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70);
+const KIND={major:'Major classes',second:'Second major classes',minor:'Minor classes',core:'Required core',gened:'General education',elective:'Electives'};
+const LEVEL={bachelors:"Bachelor's",masters:"Master's",associate:'Associate'};
+const B='https://bulletin.fordham.edu/undergraduate/';
+// [semester, kind, code, title, credits, what it covers]
+const FORDHAM={school:'Fordham University',major:'Marketing',level:'bachelors',checked:true,credits:'At least 120 credits',college:'Gabelli School of Business, Lincoln Center',
+summary:"A 40-class business degree: 13 business core classes, 13 liberal arts core classes, 10 marketing classes and 4 liberal arts electives. You learn how a whole company runs first, then specialize in how people buy and how brands reach them.",
+sources:[{t:'Marketing major',u:B+'marketing/marketing-major/'},{t:'Business core',u:B+'gabelli-business/academic-curriculum/business-core/'},{t:'Liberal arts core',u:B+'gabelli-business/academic-curriculum/liberal-arts-core/'},{t:'Degree requirements',u:B+'gabelli-business/academic-curriculum/degree-requirements'},{t:'Marketing classes',u:'https://bulletin.fordham.edu/courses/mkbu/'}],
+rules:['You need a cumulative GPA of at least 2.0 to graduate.','Composition II, Statistics I and both economics classes have to be done in year one, before the business core.','Marketing Principles comes before nearly every other marketing class. Marketing Strategy also needs Marketing Research first.','A marketing elective can be any MKBU class numbered 3226 or higher. The four shown are suggestions.','At Rose Hill, Cross Cultural Consumer Insight is replaced by a fifth marketing elective.',"You can't get credit for COMC 3172 or PSYC 3320 as a marketing major."],
+careers:['Brand or product marketing','Digital and social media marketing','Market research and consumer insights','Advertising and media planning','Marketing analytics'],
+courses:[
+[1,'core','CBBU 1001','The Ground Floor',3,'Your introduction to business and to Gabelli.'],
+[1,'gened','ECON 1010','Principles of Microeconomics',3,'How people and companies make choices, set prices and compete.'],
+[1,'gened','ENGL 1102','Composition II',3,'College-level writing and argument.'],
+[1,'gened','MATH 1108','Math for Business: Finite',3,'The non-calculus math used in business problems.'],
+[1,'gened','THEO 1000','Faith and Critical Reason',3,'Big questions about religion, studied academically.'],
+[2,'gened','ECON 1020','Principles of Macroeconomics',3,'Growth, inflation, jobs and how whole economies move.'],
+[2,'gened','ECON 2140','Statistics I',4,'Describing data, probability and drawing conclusions from samples.'],
+[2,'gened','MATH 1109','Math for Business: Calculus',3,'Rates of change and optimization applied to business.'],
+[2,'gened','PHIL 1000','Philosophy of Human Nature',3,'What thinkers have said it means to be a person.'],
+[2,'gened','','Texts and Contexts',3,'Close reading of literature. You pick from an approved list.'],
+[2,'core','CBBU 1002','Consulting Challenge',1,'A one-credit integrated project.'],
+[3,'core','MKBU 3225','Marketing Principles',3,'Customer-focused strategy, segments, targeting, positioning and the four Ps.'],
+[3,'core','ACBU 2222','Principles of Financial Accounting',3,'Reading and building the statements companies report.'],
+[3,'core','SABU 2142','Statistics II',3,'The next step in statistics for business decisions.'],
+[3,'core','INSY 2299','Information Systems, part 1',1.5,'How companies use technology and data. First half.'],
+[3,'core','CMBU 2664','Business Communications, part 1',1.5,'Writing and presenting at work. First half.'],
+[3,'gened','','Understanding Historical Change',3,'A history class you pick from an approved list.'],
+[4,'core','ACBU 2223','Principles of Managerial Accounting',3,'Costs, budgets and the numbers managers use inside a company.'],
+[4,'core','FNBU 3221','Financial Management',3,'How companies value, raise and spend money.'],
+[4,'core','LPBU 3223','Principles of Management',3,'Leading people and organizing teams.'],
+[4,'core','INSY 2301','Information Systems, part 2',1.5,'Second half of the information systems class.'],
+[4,'core','CMBU 2666','Business Communications, part 2',1.5,'Second half of the communications class.'],
+[4,'gened','','Sacred Texts and Traditions',3,'A theology class you pick from an approved list.'],
+[4,'core','CBBU 1003','Career Exploration',1,'A one-credit class on finding your direction.'],
+[5,'major','MKBU 3441','Marketing Research',3,'Hands-on practice designing studies and analyzing the data for decisions.'],
+[5,'major','MKBU 3435','Consumer Behavior',3,'The psychology and culture behind why people buy.'],
+[5,'core','OPBU 3438','Operations and Supply Chain Management',3,'How products and services get made and delivered.'],
+[5,'core','BLBU 2234','Legal Framework of Business',3,'The law every business works inside.'],
+[5,'gened','PHIL 3000','Philosophical Ethics',3,'The main theories of right and wrong.'],
+[5,'core','CBBU 1005','Marketing Analytics Requirement',1,'A one-credit class marketing majors take junior year.'],
+[6,'major','MKBU 3459','Cross Cultural Consumer Insight',3,'Uses anthropology to understand customers across cultures.'],
+[6,'major','MKBU 4113','Digital Marketing',3,'Suggested marketing elective. Channel strategy and execution through a semester project.'],
+[6,'core','BLBU 3443','Ethics in Business',3,'Working through the moral side of company decisions.'],
+[6,'gened','','Fine Arts',3,'Art, music or theater from an approved list.'],
+[6,'elective','','Liberal arts elective',3,'Your choice.'],
+[7,'major','MKBU 3445','Marketing Analytics',3,'Suggested marketing elective. Excel and SQL on real data.'],
+[7,'major','MKBU 3439','Branding',3,'Suggested marketing elective. How brands gain value and keep it.'],
+[7,'major','','Marketing-related liberal arts elective',3,'For example Popular Culture, Social Psychology or Visual Thinking.'],
+[7,'major','','Business elective',3,'Any approved business class.'],
+[7,'elective','','Liberal arts elective',3,'Your choice.'],
+[8,'major','MKBU 4441','Marketing Strategy',3,'Senior capstone. Cases, simulations and a semester project that pull it all together.'],
+[8,'major','MKBU 4114','AI and Emerging Marketing Technologies',3,'Suggested marketing elective. Generative AI, ethics and building AI marketing tools.'],
+[8,'core','SABU 4441','Strategy',3,'How a whole company decides where to compete and how to win.'],
+[8,'elective','','Liberal arts elective',3,'Your choice.'],
+[8,'elective','','Liberal arts elective',3,'Your choice.'],
+[8,'core','CBBU 1006','Senior Seminar',1,'A one-credit senior class.']
+]};
+const MAJORS='Accounting,Actuarial Science,Advertising,Aerospace Engineering,African American Studies,Animation,Anthropology,Architecture,Art History,Artificial Intelligence,Astronomy,Biochemistry,Biology,Biomedical Engineering,Business Administration,Business Analytics,Chemical Engineering,Chemistry,Civil Engineering,Classics,Cognitive Science,Communications,Computer Engineering,Computer Science,Construction Management,Creative Writing,Criminal Justice,Cybersecurity,Dance,Data Science,Digital Media,Economics,Education,Electrical Engineering,English,Entrepreneurship,Environmental Science,Fashion Design,Film and Television,Finance,Fine Arts,French,Game Design,Geology,Graphic Design,History,Hospitality Management,Human Resources,Industrial Design,Industrial Engineering,Information Systems,Interior Design,International Business,International Relations,Journalism,Kinesiology,Linguistics,Management,Marketing,Mathematics,Mechanical Engineering,Music,Neuroscience,Nursing,Nutrition,Philosophy,Physics,Political Science,Psychology,Public Health,Public Policy,Public Relations,Real Estate,Religious Studies,Social Work,Sociology,Software Engineering,Spanish,Sports Management,Statistics,Studio Art,Supply Chain Management,Theater,Urban Studies'.split(',');
+
+const FK='fordham-edu-marketing-bachelors',plans={[FK]:FORDHAM},lessons={};
+let schools=[['Fordham University','US','fordham.edu']],chosen=null,cur='',busy='',timer=0;
+const load=async p=>{try{const r=await fetch('/api?p='+encodeURIComponent(p));return r.ok?await r.json():null}catch(e){return null}};
+const clip=(s,n)=>String(s??'').trim().slice(0,n);
+const list=(a,n,m)=>Array.isArray(a)?a.slice(0,n).map(x=>clip(x,m)).filter(Boolean):[];
+const web=u=>/^https:\/\//.test(u||'');
+// Everything that needs AI happens on the server. This sends a choice and waits for the finished answer.
+// where: the saved copy to look for if the connection drops while it is being made.
+async function api(op,b,where,step){
+  let r;try{r=await fetch('/api',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({op,...b})})}catch(e){throw{say:"Couldn't reach the site. Check your connection and try again."}}
+  if(r.status===429)throw{say:'Too many requests at once. Wait a minute and try again.'};
+  let out=null;
+  try{const rd=r.body.getReader(),de=new TextDecoder();let buf='';for(;;){const {done,value}=await rd.read();if(value)buf+=de.decode(value,{stream:true});const l=buf.split('\n');buf=done?'':l.pop();
+    for(const x of l){if(!x.trim())continue;const m=JSON.parse(x);if(m.step)step?.(m.step);else out=m}if(done)break}}catch(e){}
+  if(out?.ok)return out.ok;if(out)throw{say:out.say||'Something went wrong. Try again.',code:out.error};
+  if(where)for(let n=0;n<20;n++){await new Promise(z=>setTimeout(z,8000));const o=await load(where);if(o&&(op!=='check'||o.ok))return o}
+  throw{say:'The connection dropped before it finished. Try again.'}
+}
+const why=e=>e?.say||'Something went wrong. Try again.';
+const slugify=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const hash=s=>{let h=5381;for(const c of s)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
+const key=(s,n)=>{const t=slugify(s),odd=/[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(s)||/[+#*]/.test(s);return t.length>n||odd?(t.slice(0,n)+'-'+hash(s.toLowerCase())).replace(/^-/,''):t};
+const plain=(s,n)=>String(s??'').normalize('NFC').replace(/[^\p{L}\p{M}\p{N} &,.()'’\/+#:!?-]/gu,' ').replace(/\s+/g,' ').trim().slice(0,n);
+const planKey=q=>{const x=q.parts;return key(q.domain||q.school,70)+'-'+(x?key(x.major,40)+(x.second?'-and-'+key(x.second,40):'')+(x.minor?'-minor-'+key(x.minor,40):''):key(q.major,70))+(q.campus?'-at-'+key(q.campus,30):'')+'-'+q.level};
+const topicKey=q=>'learn-'+key(q.title,60)+'-'+key(q.level,20)+(q.goal?'-'+key(q.goal,30):'');
+
+/* ---- the curriculum ---- */
+function render(k){
+  const p=plans[k],n=Math.max(...p.courses.map(c=>c[0])),off=p.checked||p.official;
+  const years=[];for(let y=0;y<Math.ceil(n/2);y++)years.push([y*2+1,y*2+2]);
+  const sem=s=>{const cs=p.courses.map((c,i)=>[c,i]).filter(x=>x[0][0]===s);if(!cs.length)return'';const t=cs.reduce((a,x)=>a+(+x[0][4]||0),0);
+    return `<section class="sem"><h4>${s%2?'Fall':'Spring'} <span>${t?t+' credits':''}</span></h4>${cs.map(([c,i])=>`<button class="c" data-i="${i}" style="--k:var(--${c[1]})"><b>${esc(c[3])}</b><em>${esc(c[2])}</em><small>${esc(c[5])}${c[6]?' <span class="uns">not confirmed</span>':''}</small></button>`).join('')}</section>`};
+  $('out').innerHTML=`<div class="head"><div><h2>${esc(p.major)} at ${esc(p.school)}</h2><p>${[LEVEL[p.level],p.campus&&!p.college.includes(p.campus)?p.campus+' campus':'',p.college,p.credits].filter(Boolean).map(esc).join('. ')}.</p></div><button class="btn alt" id="copy">Copy the plan</button></div>
+  <p class="sum">${esc(p.summary)}</p>
+  ${p.combo?`<p class="sum"><b>Doing them together:</b> ${esc(p.combo)}</p>`:''}
+  <div class="src${off?'':' warn'}"><p><b>${p.checked?'Checked against the Fordham catalog on December 22, 2026.':p.official?(p.twice?`AI research from the school's own website, then every class checked a second time${p.fixed?`, with ${p.fixed} ${p.fixed===1?'change':'changes'}`:''}. Not checked by a person.`:"AI research that used the school's own website. Not checked by a person."):"Careful: this didn't come from the school's own website. Confirm it before you use it."}</b> ${p.ordered?.rules?`Class order follows ${p.ordered.rules} ${p.ordered.rules===1?'rule':'rules'} found in the catalog${p.ordered.moved?`, and ${p.ordered.moved} ${p.ordered.moved===1?'class was':'classes were'} moved to fit them`:''}. Ask an advisor before you register.`:'The semester order is a suggestion.'}</p><p>${p.sources.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(' ')}</p></div>
+  <div class="key">${Object.keys(KIND).filter(x=>p.courses.some(c=>c[1]===x)).map(x=>`<span style="--k:var(--${x})">${KIND[x]}</span>`).join('')}</div>
+  <p class="meta" id="deg"></p>
+  ${years.map((y,i)=>`<section class="yr"><h3>Year ${i+1}</h3><div class="sems">${y.map(sem).join('')}</div></section>`).join('')}
+  <div class="more">${p.rules.length?`<section><h3>Rules to know</h3><ul>${p.rules.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`:''}${p.careers.length?`<section><h3>Where it can lead</h3><ul>${p.careers.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`:''}</div>`;
+  marks(k);$('copy').onclick=async e=>{const b=e.currentTarget,t=`${p.major} at ${p.school}\n`+Array.from({length:n},(_,s)=>`\nYear ${Math.floor(s/2)+1} ${s%2?'Spring':'Fall'}\n`+p.courses.filter(c=>c[0]===s+1).map(c=>`- ${[c[2],c[3]].filter(Boolean).join(' ')}${c[4]?` (${c[4]} cr)`:''}`).join('\n')).join('\n');
+    try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(x){b.textContent="Couldn't copy"}setTimeout(()=>b.textContent='Copy the plan',1800)};
+}
+// The server reports the ordering rules it read. This moves the classes to fit them.
+function arrange(p,r){
+  const cs=p.courses,at=x=>{const c=String(x).trim().toLowerCase();return cs.findIndex(k=>k[2]&&k[2].toLowerCase()===c)},N=Math.max(...cs.map(c=>c[0])),S=cs.map(c=>c[0]),orig=[...S];
+  const pair=a=>a.map(x=>[at(x[0]),at(x[1])]).filter(x=>x[0]>=0&&x[1]>=0&&x[0]!==x[1]),num=a=>a.map(x=>[at(x[0]),+x[1]]).filter(x=>x[0]>=0);
+  const B=pair(r.before),T=pair(r.same),L=num(r.by),F=num(r.from).filter(x=>x[1]<=N);
+  const bad=()=>B.reduce((t,[a,b])=>t+(S[a]>=S[b]?1+S[a]-S[b]:0),0)+T.reduce((t,[a,b])=>t+(S[b]>S[a]?S[b]-S[a]:0),0)+L.reduce((t,[a,m])=>t+Math.max(0,S[a]-m),0)+F.reduce((t,[a,m])=>t+Math.max(0,m-S[a]),0);
+  const load=()=>{const w=Array(N+1).fill(0);cs.forEach((c,i)=>w[S[i]]+=+c[4]||0);return w},goal=load();
+  const cost=()=>{const w=load();return bad()*1000+w.reduce((t,x,i)=>t+Math.abs(x-goal[i])**2,0)*3+S.reduce((t,x,i)=>t+Math.abs(x-orig[i])*(orig[i]===1&&cs[i][1]==='core'?8:1),0)};
+  const start=bad();if(!start)return p.ordered={rules:B.length+T.length+L.length+F.length,moved:0,left:0};
+  let best=cost();
+  for(let round=0;round<60;round++){let top=null;
+    for(let i=0;i<cs.length;i++){
+      for(let j=i+1;j<cs.length;j++)if(S[i]!==S[j]){[S[i],S[j]]=[S[j],S[i]];const c=cost();if(c<best-1e-9){best=c;top=[i,j]}[S[i],S[j]]=[S[j],S[i]]}
+      const o=S[i];for(let n=1;n<=N;n++)if(n!==o){S[i]=n;const c=cost();if(c<best-1e-9){best=c;top=[i,-n]}}S[i]=o}
+    if(!top)break;const [i,j]=top;if(j<0)S[i]=-j;else[S[i],S[j]]=[S[j],S[i]]}
+  cs.forEach((c,i)=>c[0]=S[i]);
+  const left=B.filter(([a,b])=>S[a]>=S[b]).map(([a,b])=>`${cs[a][2]} has to come before ${cs[b][2]}, and this plan couldn't fit that.`);
+  p.rules.push(...left.slice(0,4));p.ordered={rules:B.length+T.length+L.length+F.length,moved:S.filter((x,i)=>x!==orig[i]).length,left:left.length};
+}
+// A plan from the server, with its classes put in order
+const setPlan=(k,p)=>{if(p.order&&!p.ordered)arrange(p,p.order);return plans[k]=p};
+function waiting(q){
+  waiting.step='';const t0=Date.now(),S=["Finding the school's catalog","Reading the major's requirements","Pulling the core and general education classes","Putting every class in order"];
+  $('out').innerHTML=`<div class="wait"><h2>Researching ${esc(q.major)} at ${esc(q.school)}</h2><div class="load"></div><p id="st"></p></div>`;
+  clearInterval(timer);const f=()=>{const e=$('st');if(!e)return clearInterval(timer);const s=Math.round((Date.now()-t0)/1000);e.textContent=`${waiting.step||S[Math.min(3,Math.floor(s/18))]}. ${s} seconds so far. A deep dive can take a few minutes.`};f();timer=setInterval(f,1000);
+}
+function fail(q,m){$('out').innerHTML=`<div class="wait"><h2>No plan for ${esc(q.major)} at ${esc(q.school)} yet</h2><p>${esc(m)}</p><button class="btn" id="again">Try again</button></div>`;$('again').onclick=()=>build(q)}
+async function build(q){
+  if(busy)return;
+  const k=!q.parts&&q.domain==='fordham.edu'&&/lincoln/i.test(q.campus||'')&&q.level==='bachelors'&&slug(q.major)==='marketing'?FK:planKey(q);cur=k;setHash(k);
+  busy=k;$('go').disabled=true;waiting(q);let m='';
+  try{
+    if(!plans[k])setPlan(k,await api('plan',{school:q.school,domain:q.domain,campus:q.campus,level:q.level,major:q.major,parts:q.parts},'plans/'+k,t=>waiting.step=t));
+  }catch(e){m=why(e)}
+  busy='';clearInterval(timer);$('go').disabled=false;
+  if(cur!==k)return;plans[k]?render(k):fail(q,m);
+}
+
+/* ---- courses: lesson, graded exercise, quiz, next unit, final project ---- */
+const PASS=80,LVL={"bachelors":'college undergraduate',masters:"master's student",associate:'college undergraduate'};
+const ls={get:k=>{try{return JSON.parse(localStorage.getItem('2x:'+k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem('2x:'+k,JSON.stringify(v))}catch(e){}}};
+const courses={},units={},checks={};let prog=ls.get('prog2')||{},view=null;
+const P=ck=>prog[ck]??={ex:{},qz:{},pj:0,at:0};
+const saveProg=ck=>{P(ck).at=Date.now();ls.set('prog2',prog)};
+async function getCourse(ck){if(courses[ck])return courses[ck];let c=ls.get('c:'+ck);if(c?.v!==2)c=await load('courses/'+ck);if(c?.v!==2)return;c.units.forEach(u=>u.title=u.title.replace(/^(unit\s*)?\d+[.:)]\s*/i,''));return courses[ck]=c}
+const total=c=>c.units.length+1,passed=(ck,c)=>c.units.filter((_,i)=>P(ck).qz[i]>=PASS).length+(P(ck).pj>=70?1:0);
+const complete=ck=>P(ck).full===true;
+const classKey=(k,c,i)=>(k+'-'+slug((c[2]||'slot '+i)+' '+c[3])).slice(0,150);
+function marks(k){const p=plans[k];let n=0;p.courses.forEach((c,i)=>{if(complete(classKey(k,c,i))){n++;$('out').querySelector(`[data-i="${i}"]`)?.classList.add('ok')}});
+  $('deg').textContent=`Click any class to take it. You've passed ${n} of ${p.courses.length}.`}
+// Text from the AI: escaped first, then paragraphs, lists, bold and code
+function md(t){return esc(t).split(/```/).map((x,i)=>i%2?`<pre><code>${x.replace(/^[a-z+#]*\n/i,'')}</code></pre>`:x.split(/\n\s*\n/).filter(y=>y.trim()).map(y=>{
+  const f=z=>z.replace(/`([^`\n]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>'),l=y.trim().split('\n');let h='',ul='';
+  for(const q of l){const m=q.match(/^\s*(?:[-•]|\d+[.)])\s+(.*)/);if(m)ul+=`<li>${f(m[1])}</li>`;else{if(ul){h+=`<ul>${ul}</ul>`;ul=''}h+=(h&&!h.endsWith('>')?'<br>':'')+f(q)}}
+  return (h?`<p>${h}</p>`:'')+(ul?`<ul>${ul}</ul>`:'')}).join('')).join('')}
+function openClass(i){const p=plans[cur],c=p.courses[i];openCourse({ck:classKey(cur,c,i),cls:true,code:c[2],i,title:c[3],desc:c[5],school:p.school,major:p.major,level:LVL[p.level]||'college undergraduate',from:cur});$('out').scrollIntoView({block:'start'})}
+const spin=(h,sub)=>`<div class="wait"><h2>${esc(h)}</h2><div class="load"></div><p id="bs">${esc(sub)}</p></div>`;
+const backTo=q=>q.from?`<a class="back" href="#${esc(q.from)}">Back to all classes</a>`:'';
+
+async function openCourse(q){
+  const ck=q.ck,h='course-'+ck;cur=h;view={ck,u:-1};setHash(h);
+  $('out').innerHTML=backTo(q)+spin(`Building your course on ${q.title}`,'Researching the subject and planning the units. This can take two or three minutes.');
+  try{
+    let c=await getCourse(ck);
+    if(!c){c=courses[ck]=await api('course',q.cls?{from:q.from,i:q.i}:{title:q.title,goal:q.goal,level:q.level},'courses/'+ck,t=>{if($('bs'))$('bs').textContent=t});ls.set('c:'+ck,c)}
+    if(cur!==h)return;drawCourse();$('out').scrollIntoView({block:'start'});
+  }catch(e){if(cur!==h)return;$('out').innerHTML=`${backTo(q)}<div class="wait"><h2>That course didn't build</h2><p>${esc(why(e))}</p><button class="btn" id="again">Try again</button></div>`;$('again').onclick=()=>openCourse(q)}
+}
+const open_=(ck,i)=>i===0||P(ck).qz[i-1]>=PASS;
+function drawCourse(){
+  const ck=view.ck,c=courses[ck],p=P(ck),n=passed(ck,c),N=c.units.length,next=c.units.findIndex((_,i)=>!(p.qz[i]>=PASS));
+  if(n===total(c)&&!p.full){p.full=true;saveProg(ck)}
+  $('out').innerHTML=`${backTo(c.q)}<div class="head"><div><h2>${esc(c.title)}</h2><p>${c.q.cls?esc([c.q.code,c.q.school].filter(Boolean).join(', ')):esc(c.q.level)}</p></div></div>
+  <div class="course"><div class="toc"><p class="meta">${n} of ${total(c)} passed</p><div class="bar"><i style="width:${n/total(c)*100}%"></i></div>
+  <button data-u="-1" ${view.u===-1?'aria-current="true"':''}><i>i</i><span>Overview</span></button>
+  ${c.units.map((u,i)=>`<button data-u="${i}" class="${p.qz[i]>=PASS?'ok':''}" ${view.u===i?'aria-current="true"':''} ${open_(ck,i)?'':'disabled title="Pass the quiz before this one to unlock it"'}><i>${p.qz[i]>=PASS?'✓':i+1}</i><span>${esc(u.title)}</span></button>`).join('')}
+  <button data-u="${N}" class="${p.pj>=70?'ok':''}" ${view.u===N?'aria-current="true"':''} ${open_(ck,N)?'':'disabled title="Pass every quiz to unlock it"'}><i>${p.pj>=70?'✓':'★'}</i><span>Final project</span></button></div>
+  <div class="les" id="les"></div></div>`;
+  if(view.u<0){
+    $('les').innerHTML=`${p.full?'<p class="done">You passed every quiz and the final project. This course is done.</p>':''}${md(c.intro)}
+    ${c.outcomes.length?`<h3>What you'll be able to do</h3><ul>${c.outcomes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+    <h3>How it works</h3><p>${c.audited?'The units were compared with real syllabi and textbooks to catch missing topics. ':''}Every unit has a lesson, a teacher you can ask anything, an exercise you write out and get graded on, and a quiz. You need ${PASS}% on the quiz to unlock the next unit. The final project opens after the last one.</p>
+    <button class="btn" id="start_">${n?(next<0?'Go to the final project':'Keep going'):'Start unit 1'}</button>
+    <h3>Final project: ${esc(c.project.title)}</h3>${md(c.project.brief)}
+    ${c.sources.length?`<h3>Built from</h3><ul>${c.sources.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('')}</ul>`:''}
+    <p class="note">Written and graded by AI${c.q.cls?", and not the professor's actual syllabus":''}. If something looks wrong, check it against the links.</p>`;
+    $('start_').onclick=()=>go(next<0?N:next);
+  }else if(view.u===N)drawProject();else drawUnit(view.u);
+}
+function go(i){view.u=i;drawCourse();$('les').scrollIntoView({block:'start'})}
+$('out').addEventListener('click',e=>{const t=e.target.closest('[data-u]');if(t&&!t.disabled)return go(+t.dataset.u);const b=e.target.closest('[data-i]');if(b)openClass(+b.dataset.i)});
+
+async function getUnit(ck,i){
+  const k=ck+'-w'+(i+1);if(units[k])return units[k];const u=ls.get('u:'+k)||await api('unit',{ck,i},'units/'+k);
+  units[k]=u;ls.set('u:'+k,u);return u;
+}
+// The fact-check and the quiz double-check, shared by every redraw. again: a new quiz after a miss.
+function ready(ck,i,again){const k=ck+'-w'+(i+1),u=units[k];if(u.ok&&u.fc&&!again)return Promise.resolve();
+  return checks[k]??=(async()=>{if(again)u.quiz=(await api('quiz',{ck,i})).quiz;else Object.assign(u,await api('check',{ck,i},'units/'+k));ls.set('u:'+k,u)})().finally(()=>delete checks[k])}
+
+async function drawUnit(i){
+  const ck=view.ck,c=courses[ck],here=()=>view.ck===ck&&view.u===i&&cur==='course-'+ck&&$('les');
+  if(!units[ck+'-w'+(i+1)])$('les').innerHTML=spin('Writing unit '+(i+1)+': '+c.units[i].title,'Checking facts and writing the full lesson. This can take a minute or two.');
+  let u;try{u=await getUnit(ck,i)}catch(e){if(here()){$('les').innerHTML=`<p>${esc(why(e))}</p><button class="btn" id="again">Try again</button>`;$('again').onclick=()=>drawUnit(i)}return}
+  if(!here())return;
+  $('les').innerHTML=`<p class="meta">Unit ${i+1} of ${c.units.length}</p><h2>${esc(c.units[i].title)}</h2><p>${esc(c.units[i].goal)}</p><p class="meta" id="fc"></p><div id="txt"></div>
+  <div class="box" id="tcb"></div><div class="box" id="exb"></div><div class="box" id="qzb"></div>
+  ${u.sources.length?`<h3>Go deeper</h3><ul>${u.sources.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('')}</ul>`:''}`;
+  const mk=t=>{for(const q of u.unsure||[])t=t.replace(q,()=>q+' [[?]]');return t},tag=h=>h.replaceAll('[[?]]','<span class="uns">not confirmed</span>');
+  const text=()=>{$('fc').textContent=u.fc?(u.fixed?`Fact-checked by AI ${u.fc>1?u.fc+' times':'once'}. ${u.fixed} ${u.fixed===1?'line was':'lines were'} corrected.`:'Fact-checked by AI. Nothing needed fixing.')+(u.unsure?.length?` ${u.unsure.length} ${u.unsure.length===1?"claim it couldn't back up is":"claims it couldn't back up are"} marked.`:''):'Fact-check running. You can start reading, and anything wrong gets corrected here.';
+  $('txt').innerHTML=`${u.sections.map(x=>`<h3>${esc(x.h)}</h3>${tag(md(mk(x.body)))}`).join('')}
+  ${u.ex?`<div class="box"><h3>Worked example</h3>${md(u.ex.p)}<ol>${u.ex.s.map(x=>`<li>${md(x.replace(/^\s*(step\s*)?\d+[.):]\s*/i,''))}</li>`).join('')}</ol>${md('**Answer:** '+u.ex.a)}</div>`:''}
+  ${u.ideas.length?`<h3>Key ideas</h3><dl>${u.ideas.map(x=>`<dt>${esc(x[0])}</dt><dd>${tag(esc(mk(x[1])))}</dd>`).join('')}</dl>`:''}
+  ${u.mis.length?`<h3>Mistakes to avoid</h3><ul>${u.mis.map(x=>`<li>${tag(md(mk(x)))}</li>`).join('')}</ul>`:''}`};text();
+  teacher(i,u,text);
+  grader($('exb'),{h:'Exercise',body:md(u.task),draft:ck+'-e'+i,min:40,score:P(ck).ex[i],need:60,button:'Grade my work',
+    send:t=>api('grade',{ck,i,t}),
+    on:v=>{if(v>=60){P(ck).ex[i]=v;saveProg(ck);if(here())quizBox(i)}}});
+  quizBox(i);if(!u.ok||!u.fc)ready(ck,i).then(()=>{if(here()){text();if($('qw'))quizBox(i)}}).catch(()=>{if(here()&&!u.fc)$('fc').textContent="The fact-check didn't finish. Double-check anything important."});
+}
+// Ask anything about the unit, or point out a mistake. A confirmed mistake is fixed in the lesson.
+function teacher(i,u,text){
+  const ck=view.ck,c=courses[ck],el=$('tcb'),log=[];
+  el.innerHTML=`<h3>Ask the teacher</h3><p>Stuck, want more detail, or think something is wrong? Ask here.</p><div id="tl" aria-live="polite"></div><label for="tq" class="meta">Your question</label><textarea id="tq" maxlength="2000" style="min-height:90px"></textarea><button class="btn">Ask</button>`;
+  const b=el.querySelector('.btn'),t=$('tq'),L=$('tl');
+  b.onclick=async()=>{const q=t.value.trim();if(!q)return;b.disabled=true;const d=document.createElement('div');d.className='fb';d.innerHTML=`<p><b>${esc(q)}</b></p><p class="a">Looking into it.</p>`;L.append(d);
+    try{const r=await api('ask',{ck,i,q,log:log.slice(-4)}),a=r.answer;let n=0;
+      for(const f of r.fixes)u.sections.forEach(x=>{if(x.body.includes(f.old)){x.body=x.body.replace(f.old,()=>f.new);n++}});
+      if(n){u.fixed=(u.fixed||0)+n;ls.set('u:'+ck+'-w'+(i+1),u);if(view.ck===ck&&view.u===i&&$('txt'))text()}
+      log.push([q,a]);t.value='';d.innerHTML=`<p><b>${esc(q)}</b></p>${md(a)}${n?'<p class="done">You were right. Your copy of the lesson has been corrected.</p>':''}${r.src.map(x=>`<p class="meta"><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></p>`).join('')}`;
+    }catch(e){d.querySelector('.a').textContent=why(e)}b.disabled=false};
+}
+function grader(el,o){
+  el.innerHTML=`<h3>${esc(o.h)}</h3>${o.body}<label for="ans" class="meta">Your work. Paste it or write it here.</label><textarea id="ans" maxlength="14000"></textarea><button class="btn">${esc(o.button)}</button>${o.score>=o.need?` <span class="done">Passed with ${o.score}</span>`:''}<div class="fb" hidden aria-live="polite"></div>`;
+  const t=el.querySelector('textarea'),b=el.querySelector('.btn'),f=el.querySelector('.fb');t.value=ls.get('d2:'+o.draft)||'';t.oninput=()=>ls.set('d2:'+o.draft,t.value);
+  b.onclick=async()=>{const v=t.value.trim();f.hidden=false;if(v.length<o.min){f.textContent='Write a bit more first, so there is something to grade.';return}
+    b.disabled=true;f.textContent='Grading your work.';
+    try{const d=await o.send(v),s=d.score;
+      f.innerHTML=`<strong>${s} out of 100. ${s>=o.need?'You passed.':`You need ${o.need}.`}</strong>${d.right?`<p><b>What works</b></p>${md(d.right)}`:''}${d.fix?`<p><b>What to fix</b></p>${md(d.fix)}`:''}`;o.on(s);
+    }catch(e){f.textContent=why(e)}b.disabled=false};
+}
+function quizBox(i){
+  const ck=view.ck,c=courses[ck],u=units[ck+'-w'+(i+1)],el=$('qzb'),best=P(ck).qz[i];el.classList.remove('lock');
+  const nextBtn=()=>`<button class="btn" id="nx">${i+1<c.units.length?'Go to unit '+(i+2):'Go to the final project'}</button>`;
+  if(!(P(ck).ex[i]>=60)){el.classList.add('lock');el.innerHTML='<h3>Quiz</h3><p>Pass the exercise to unlock it.</p>';return}
+  if(!u.ok||!u.fc){el.innerHTML='<h3>Quiz</h3><div id="qw"><p>Fact-checking the lesson and the quiz answers before you take it. This can take a few minutes, so keep reading.</p><div class="load"></div></div>';
+    ready(ck,i).then(()=>{if(view.ck===ck&&view.u===i&&$('qw'))quizBox(i)}).catch(e=>{if($('qw')){$('qw').innerHTML=`<p>${esc(why(e))}</p><button class="btn">Try again</button>`;$('qw').querySelector('button').onclick=()=>quizBox(i)}});return}
+  el.innerHTML=`<h3>Quiz</h3><p>${best>=PASS?`<span class="done">Passed with ${best}%.</span> `:''}${u.quiz.length} questions. You need ${PASS}% to move on.</p><form style="display:block;background:none;border:0;padding:0">${u.quiz.map((x,n)=>`<fieldset><legend>${n+1}. ${md(x.q).replace(/^<p>|<\/p>$/g,'')}</legend>${x.o.map((t,j)=>`<label class="op"><input type="radio" name="q${n}" value="${j}" required><span>${md(t).replace(/^<p>|<\/p>$/g,'')}</span></label>`).join('')}<div></div></fieldset>`).join('')}<button class="btn">Check my answers</button></form><div class="fb" hidden aria-live="polite"></div>${best>=PASS?nextBtn():''}`;
+  if($('nx'))$('nx').onclick=()=>go(i+1);
+  el.querySelector('form').onsubmit=e=>{e.preventDefault();const F=e.target;let r=0;
+    u.quiz.forEach((x,n)=>{const v=+F.elements['q'+n].value,fs=F.querySelectorAll('fieldset')[n],L=fs.querySelectorAll('.op');if(v===x.a)r++;else L[v].classList.add('x');L[x.a].classList.add('y');fs.lastElementChild.innerHTML=md(x.why);fs.disabled=true});
+    const s=Math.round(r/u.quiz.length*100),f=el.querySelector('.fb');F.querySelector('.btn').remove();$('nx')?.remove();
+    if(s>=PASS){P(ck).qz[i]=Math.max(s,P(ck).qz[i]||0);saveProg(ck);const t=document.querySelector(`.toc [data-u="${i+1}"]`);if(t)t.disabled=false;const m=document.querySelector(`.toc [data-u="${i}"]`);m?.classList.add('ok')}
+    f.hidden=false;f.innerHTML=`<strong>${r} of ${u.quiz.length} right, ${s}%. ${s>=PASS?'You passed.':'Not yet.'}</strong>${s>=PASS?nextBtn():'<p>Read why above, go back over the lesson, then take a new quiz with different questions.</p><button class="btn" id="rt">Take a new quiz</button>'}`;
+    if($('nx'))$('nx').onclick=()=>go(i+1);
+    if($('rt'))$('rt').onclick=async()=>{f.innerHTML='<p>Writing new questions and double-checking them.</p><div class="load"></div>';try{await ready(ck,i,true);if(view.ck===ck&&view.u===i){quizBox(i);$('qzb').scrollIntoView({block:'start'})}}catch(x){f.innerHTML=`<p>${esc(why(x))}</p>`}};
+    f.scrollIntoView({block:'center'})};
+}
+function drawProject(){
+  const ck=view.ck,c=courses[ck],p=c.project;
+  $('les').innerHTML=`<p class="meta">Last step</p><h2>${esc(p.title)}</h2>${md(p.brief)}${p.steps.length?`<h3>What to do</h3><ol>${p.steps.map(x=>`<li>${md(x.replace(/^\s*(step\s*)?\d+[.):]\s*/i,''))}</li>`).join('')}</ol>`:''}<h3>What it's graded on</h3><ul>${p.rubric.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="box" id="exb"></div>`;
+  grader($('exb'),{h:'Hand it in',body:"<p>If you made something that isn't text, describe what you made, the choices you made and how it turned out. You need 70 to pass, and you can hand it in as many times as you want.</p>",draft:ck+'-p',min:250,score:P(ck).pj,need:70,button:'Grade my project',
+    send:t=>api('grade',{ck,i:'p',t}),
+    on:v=>{if(v>=70){P(ck).pj=Math.max(v,P(ck).pj);if(passed(ck,c)===total(c))P(ck).full=true;saveProg(ck);const m=document.querySelector(`.toc [data-u="${c.units.length}"]`);m?.classList.add('ok')}}});
+}
+
+/* ---- pickers ---- */
+function combo(inp,box,find,pick){
+  let r=[],on=-1;
+  const shut=()=>{box.hidden=true;inp.setAttribute('aria-expanded',false);on=-1};
+  const draw=()=>{r=find(inp.value.trim().toLowerCase());if(!r.length)return shut();box.innerHTML=r.map((x,i)=>`<button type="button" role="option" tabindex="-1" data-n="${i}"${i===on?' class="on"':''}><span>${esc(x[0])}</span><small>${esc(x[1]&&x[1]!==$('school').value?x[1]:'')}</small></button>`).join('');box.hidden=false;inp.setAttribute('aria-expanded',true);box.querySelector('.on')?.scrollIntoView({block:'nearest'})};
+  const take=i=>{pick(r[i]);shut()};
+  inp.addEventListener('input',()=>{on=-1;draw()});inp.addEventListener('focus',draw);inp.addEventListener('blur',()=>setTimeout(shut,150));
+  inp.addEventListener('keydown',e=>{if(box.hidden)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();on=(on+(e.key==='ArrowDown'?1:-1)+r.length)%r.length;draw()}else if(e.key==='Enter'&&on>=0){e.preventDefault();take(on)}else if(e.key==='Escape')shut()});
+  box.addEventListener('mousedown',e=>{const b=e.target.closest('[data-n]');if(b){e.preventDefault();take(+b.dataset.n)}});
+}
+const US=c=>c[1]==='US'?0:1;
+function findSchool(q){if(q.length<2)return[];const o=[];
+  for(const s of schools){const n=s[0].toLowerCase(),d=s[2].toLowerCase();const v=n===q||d.split('.')[0]===q?0:n.startsWith(q)?1:n.includes(' '+q)?2:n.includes(q)||d.startsWith(q)?3:9;if(v<9)o.push([v*2+US(s),s])}
+  return o.sort((a,b)=>a[0]-b[0]||a[1][0].length-b[1][0].length).slice(0,8).map(x=>x[1])}
+combo($('school'),$('ss'),findSchool,s=>{if(chosen&&chosen[0]!==s[0])$('major').value=$('major2').value=$('minor').value='';chosen=s;$('school').value=s[0];$('major').focus();findMajors()});
+/* the majors this school really offers, looked up once per school and saved */
+const offered={},asking={},sites={};
+const showCampus=()=>{const q=schoolNow(),a=q&&sites[mkey(q)]||[],e=$('campus'),was=e.value;if(e.dataset.k!==a.join('|')){e.dataset.k=a.join('|');e.innerHTML=a.map(x=>`<option>${esc(x)}</option>`).join('');if(a.includes(was))e.value=was}$('cf').hidden=a.length<2};
+const schoolNow=()=>{const n=$('school').value.trim(),l=n.toLowerCase();if(!n)return null;
+  const s=chosen&&chosen[0]===n?chosen:schools.find(x=>x[0].toLowerCase()===l)||schools.find(x=>x[2].split('.')[0]===l);
+  return {school:s?s[0]:plain(n,120),domain:s?s[2]:'',known:!!s}};
+const mkey=q=>slug(q.domain||q.school)+'-'+$('level').value;
+const hint=t=>{$('mh').hidden=!t;$('mh').textContent=t||''};
+const redraw=()=>{if(document.activeElement===$('major'))$('major').dispatchEvent(new Event('input'))};
+async function findMajors(){
+  const q=schoolNow();showCampus();if(!q?.known)return hint('');
+  const k=mkey(q),lv=$('level').value,now=()=>{const c=schoolNow();return c&&mkey(c)===k};
+  const say=()=>{const m=offered[k];if(!now())return;showCampus();hint(m?.length?`${m.length} ${LEVEL[lv].toLowerCase()} ${m.length===1?'major':'majors'} found at ${q.school}. If yours is missing, type it in.`:`Couldn't load the majors at ${q.school}, so this is a general list. You can type any major.`);redraw()};
+  if(offered[k])return say();
+  hint(`Finding the majors ${q.school} offers. You can also just type one.`);
+  await (asking[k]??=(async()=>{
+    let m=ls.get('m2:'+k);if(!m)try{m=await api('majors',{school:q.school,domain:q.domain,level:lv},'majors/'+key(q.domain,70)+'-'+lv+'-v2');ls.set('m2:'+k,m)}catch(e){m=null}
+    if(m?.list){offered[k]=m.list;sites[k]=m.campuses||[]}
+  })().finally(()=>delete asking[k]));
+  say();
+}
+const majorsNow=()=>{const q=schoolNow();return q&&offered[mkey(q)]||null};
+const majorFind=q=>{const o=majorsNow();const c=schoolNow();if(!o&&c&&asking[mkey(c)])return[];return (o||MAJORS.map(m=>[m])).filter(m=>m[0].toLowerCase().includes(q)).sort((a,b)=>b[0].toLowerCase().startsWith(q)-a[0].toLowerCase().startsWith(q)).slice(0,o?400:8)};
+for(const [a,b] of [['major','ms'],['major2','m2s'],['minor','mns']])combo($(a),$(b),majorFind,m=>{$(a).value=m[0]});
+const extra=on=>{document.querySelectorAll('#form .x').forEach(e=>e.hidden=!on);$('more').setAttribute('aria-expanded',on);$('more').textContent=on?'Remove the second major and minor':'+ Add a second major or minor'};
+$('more').onclick=()=>{const on=$('more').getAttribute('aria-expanded')!=='true';extra(on);if(on)$('major2').focus();else $('major2').value=$('minor').value=''};
+$('level').addEventListener('change',()=>{const b=$('level').value==='bachelors';$('more').hidden=!b;if(!b){extra(false);$('major2').value=$('minor').value=''}});
+$('school').addEventListener('change',()=>findMajors());$('level').addEventListener('change',()=>findMajors());
+$('form').addEventListener('submit',e=>{e.preventDefault();const v=(i,n)=>plain($(i).value,n),n=v('school',120),m=v('major',90);if(n.length<2||m.length<2)return;
+  const q=schoolNow();$('school').value=q.school;
+  const low=m.toLowerCase(),m2=[v('major2',90)].filter(x=>x&&x.toLowerCase()!==low)[0]||'',mn=[v('minor',90)].filter(x=>x&&x.toLowerCase()!==low&&x.toLowerCase()!==m2.toLowerCase())[0]||'';
+  build({school:q.school,domain:q.domain,campus:$('cf').hidden?'':$('campus').value,parts:m2||mn?{major:m,second:m2,minor:mn}:null,major:m+(m2?' and '+m2:'')+(mn?`${m2?',':''} with a minor in ${mn}`:''),level:$('level').value});$('out').scrollIntoView({block:'start'})});
+
+const tab=l=>{$('form').hidden=l;$('form2').hidden=!l;$('tabC').setAttribute('aria-pressed',!l);$('tabL').setAttribute('aria-pressed',l)};
+$('tabC').onclick=()=>tab(false);$('tabL').onclick=()=>tab(true);
+$('form2').addEventListener('submit',e=>{e.preventDefault();const t=$('topic').value.trim(),g=$('goal').value.trim(),l=$('start').value;if(!t)return;
+  const q={title:plain(t,140),goal:plain(g,160),level:l};if(q.title.length<2)return;q.ck=topicKey(q);openCourse(q);$('out').scrollIntoView({block:'start'})});
+
+/* ---- start ---- */
+const setHash=h=>{try{history.replaceState(null,'','#'+h)}catch(e){}};
+async function route(){const k=location.hash.slice(1)||FK;if(k===cur)return;if(k.startsWith('course-')){const c=await getCourse(k.slice(7));if(c)return openCourse(c.q);if(location.hash.slice(1)!==k)return}
+  cur=k;
+  if(!plans[k]){$('out').innerHTML='<div class="wait"><h2>Opening the plan</h2><div class="load"></div></div>';const p=await load('plans/'+k);if(p)setPlan(k,p)}
+  if(cur!==k||busy===k)return;if(!plans[k]){cur=FK;setHash(FK)}render(cur)}
+addEventListener('hashchange',route);route();
+fetch('schools.json').then(r=>r.json()).then(d=>{schools=d}).catch(()=>{});
+const chips=a=>{$('saved').innerHTML='<span>Ready to open:</span>'+a.map(x=>`<a href="#${esc(x[0])}">${esc(x[1])}</a>`).join('')};
+const READY=[["umich-edu-computer-science-bachelors", "Computer Science, Bachelor of Science in Engineering (BSE) at University of Michigan - Ann Arbor"], ["babson-edu-entrepreneurship-bachelors", "Entrepreneurship at Babson College"], ["nyu-edu-finance-bachelors", "Finance at New York University"], ["smc-edu-interaction-design-bachelors", "Interaction Design at Santa Monica College"], ["fordham-edu-marketing-and-finance-at-rose-hill-bachelors", "Marketing and Finance at Fordham University"], ["fordham-edu-marketing-and-finance-minor-economics-bachelors", "Marketing and Finance, with a minor in Economics at Fordham University"], ["howard-edu-nursing-bachelors", "Nursing at Howard University"], ["reed-edu-physics-bachelors", "Physics at Reed College"], ["unimelb-edu-psychology-bachelors", "Psychology at University of Melbourne"]];
+const first=[FK,'Marketing at Fordham University'];chips([first]);
+load('recent').then(r=>{const o=READY.filter(x=>!r?.some(y=>y[0]===x[0]));chips([first,...(r||[]).slice(0,4),...o].slice(0,9))});
+}
+</script>
+</body></html>
