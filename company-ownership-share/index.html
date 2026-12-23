@@ -66,6 +66,11 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 .own i{width:14px;height:14px;border-radius:4px;background:#1b3360}
 .own b{font-weight:600;font-size:17px}.own strong{font:700 21px Sora,sans-serif}
 .own small{grid-column:2/4;font-size:14px;color:var(--mute)}
+.fund{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}.fund h3{font-size:20px}.fund>p{color:var(--mute);font-size:14px;margin:6px 0 12px}
+.fund ul{list-style:none;margin:0;padding:0;columns:2;column-gap:36px}.fund li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;break-inside:avoid;font-size:15px}
+.fund li a{color:var(--soft);text-decoration:none}.fund li a:hover{text-decoration:underline}.fund li b{white-space:nowrap}
+.fund button{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;min-height:44px}
+@media(max-width:760px){.fund ul{columns:1}}
 .src{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--mute);display:grid;gap:6px}
 .tag{color:#fff;font-weight:600}
 .ask{display:grid;gap:14px;justify-items:start;max-width:62ch;color:var(--soft)}
@@ -110,7 +115,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 </div></section>
 <section class="how"><div class="wrap">
   <h2>Where the numbers come from</h2>
-  <p>Anyone who owns 5% or more of a US-listed company has to tell the SEC. This site reads those filings and links each one, so you can check any number. Everyone under 5% is in "Everyone else".</p>
+  <p>Anyone who owns 5% or more of a US-listed company has to tell the SEC. This site reads those filings and links each one, so you can check any number. Below that is a list of the funds that reported holding any amount, which big funds do every quarter.</p>
   <p>For a few big companies, the numbers come from the yearly report instead, which also lists insiders under 5%. Owners only file again when their stake changes enough, so the dates are shown. Company values and new filings are checked every day.</p>
   <p>This is information, not investment advice. Made by 2x AI, lukechristophersullivan@gmail.com.</p>
 </div></section>
@@ -161,7 +166,22 @@ function fresh(s,d,f){
   o.sort((a,b)=>(b[3]||0)-(a[3]||0)||b[2]-a[2]);
   return {...d,o,note:[d.note,'Updated with newer SEC filings since that report.'].filter(Boolean).join(' ')};
 }
-async function pick(s){
+// Every fund that reported holding shares, under 5% included (SEC Form 13F)
+const fbase='funds/',fc={};let fp;
+async function more(s){
+  try{
+    const k=(s+'_').slice(0,2),j=u=>fetch(fbase+u).then(r=>{if(!r.ok)throw 0;return r.json()});
+    const [ix,d]=await Promise.all([fp??=j('index.json'),fc[k]??=j(k+'.json')]),v=d[s];
+    if(!v||cur!==s||co.querySelector('.fund'))return;
+    const [tot,l]=v,el=document.createElement('div');el.className='fund';
+    const li=r=>`<li><a href="https://www.sec.gov/Archives/edgar/data/${esc(r[3])}/" target="_blank" rel="noopener">${esc(r[0])}</a><b>${r[2]<.01?'Under 0.01':esc(r[2])}%</b></li>`;
+    el.innerHTML=`<h3>${tot.toLocaleString('en-US')} ${tot===1?'fund owns':'funds own'} some of it</h3><p>Big and small, from what they reported holding on ${when(ix.period)}.${tot>l.length?' These are the biggest.':''} The list above can be from a different date, so the same fund may show a different number. Percentages here are close estimates.</p><ul>${l.slice(0,10).map(li).join('')}</ul>${l.length>10?`<button>Show ${l.length-10} more</button>`:''}`;
+    const b=el.querySelector('button');if(b)b.onclick=()=>{el.querySelector('ul').innerHTML=l.map(li).join('');b.remove()};
+    co.append(el);
+  }catch(e){}
+}
+async function pick(s){await pick0(s);if(cur===s)more(s)}
+async function pick0(s){
   if(!find(s))return;cur=s;place();
   if(D[s]){show(s,D[s]);try{await ownP;const f=own.hand?.[s];if(f&&cur===s){const d=fresh(s,D[s],f);if(d!==D[s])show(s,d)}}catch(e){}return}
   if(!own)say(s,'Loading owners…');
