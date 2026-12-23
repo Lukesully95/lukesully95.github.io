@@ -14,8 +14,10 @@
 <link rel="preconnect" href="https://lukesully95.github.io" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:dark;--deep:#05070d;--card:#0a1630;--line:#22406e;--ink:#fff;--soft:#dbe7f7;--mute:#a9c3e6;--blue:#3b82f6;--sky:#7cc4ff}
+html{background:#06163a}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:linear-gradient(180deg,#0c2a66 0%,#06163a 55%,#05070d 100%) fixed;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:none;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#0c2a66 0%,#06163a 55%,#05070d 100%);transform:translateZ(0)}
 h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
 a{color:var(--sky)}p{margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
@@ -124,7 +126,7 @@ header p{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const COL=['#7cc4ff','#ffb454','#b48cff','#5ee0b5','#ff8fa3','#ffffff','#e8e16a','#f58be0'];
+const COL=['#7cc4ff','#ffb454','#b48cff','#5ee0b5','#ff8fa3','#ffffff','#e8e16a','#f58be0','#3b82f6','#c98a5a','#8fd14f','#9aa7ff','#d9b8a0','#4fc3c7'];
 const S='https://www.sec.gov/Archives/edgar/data/';
 // p = percent as reported; null = reported only as under 1%
 const D={
@@ -142,13 +144,13 @@ let all=Object.entries(NAMES).map(([s,n])=>({s,n,e:'',v:0})),cur='',busy='';
 const find=s=>all.find(c=>c.s===s),edgar=s=>'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK='+encodeURIComponent(s);
 let own=null;let ownQ;const ownP=()=>ownQ??=fetch('https://lukesully95.github.io/company-ownership-share/owners.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>own=d).catch(e=>{ownQ=null;throw e});
 function show(s,d){
-  const c=find(s),name=NAMES[s]||c.n,rows=d.o.map((r,i)=>({n:r[0],r:r[1],sh:r[2],p:r[3],x:r[4],u:r[5],c:COL[i%COL.length]}));
-  const known=rows.reduce((a,r)=>a+(r.p??(d.out&&r.sh?r.sh/d.out*100:0)),0),rest=100-known,grid=!d.multi;
+  const c=find(s),name=NAMES[s]||c.n,rows=d.o.map((r,i)=>({n:clean(r[0]),r:r[1],sh:r[2],p:r[3],x:r[4],u:r[5],c:COL[i%COL.length]}));
+  const known=rows.reduce((a,r)=>a+(r.p??(d.out&&r.sh?r.sh/d.out*100:0)),0),rest=100-known-(d.rest?d.rest[1]:0),grid=!d.multi;
   let sq='';
-  if(grid){const cells=[];rows.forEach(r=>{for(let k=Math.round(r.p||0);k>0&&cells.length<100;k--)cells.push(r.c)});for(let i=0;i<100;i++)sq+=`<i${cells[i]?` style="background:${cells[i]}"`:''}></i>`}
+  if(grid){const cells=[];rows.forEach(r=>{for(let k=Math.round(r.p||0);k>0&&cells.length<100;k--)cells.push(r.c)});if(d.rest)for(let k=Math.round(d.rest[1]);k>0&&cells.length<100;k--)cells.push('#5c7fc0');for(let i=0;i<100;i++)sq+=`<i${cells[i]?` style="background:${cells[i]}"`:''}></i>`}
   co.innerHTML=`<div class="view"${grid?'':' style="grid-template-columns:minmax(0,1fr)"'}>${grid?`<div><div class="sq" role="img" aria-label="100 squares, each one percent of ${esc(name)}, coloured by owner">${sq}</div><p class="cap">Each square is 1% of the company, rounded.</p></div>`:''}
-  <div><ul class="own">${rows.map(r=>`<li><i style="background:${r.c}"></i><b>${esc(r.n)}</b><strong>${r.p==null?'Under 1%':esc(r.p)+'%'}</strong><small>${[r.r,r.sh?Number(r.sh).toLocaleString('en-US')+' shares':'',r.x].filter(Boolean).map(esc).join('. ')}${r.u?`. <a href="${esc(r.u)}" target="_blank" rel="noopener">See the filing</a>`:''}</small></li>`).join('')}${grid?`<li><i></i><b>Everyone else</b><strong>About ${rest.toFixed(0)}%</strong><small>Other funds, companies and everyday investors</small></li>`:''}</ul></div></div>
-  <div class="src">${d.multi?'<span>This company has more than one class of stock, so these percentages can be for just one class and don\'t add up to 100%.</span>':''}${d.note?`<span>${esc(d.note)}</span>`:''}${d.url?`<span>As of ${esc(d.asOf)}. Source: <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.src)}</a></span>`:`<span>Each number is from that owner's own SEC filing. Only owners of 5% or more have to file. <a href="${edgar(s)}" target="_blank" rel="noopener">See this company's filings</a></span>`}</div>`;
+  <div><ul class="own">${rows.map(r=>`<li><i style="background:${r.c}"></i><b>${esc(r.n)}</b><strong>${r.p==null?'Under 1%':esc(r.p)+'%'}</strong><small>${[r.r,r.sh?Number(r.sh).toLocaleString('en-US')+' shares':'',r.x].filter(Boolean).map(esc).join('. ')}${r.u?`. <a href="${esc(r.u)}" target="_blank" rel="noopener">See the filing</a>`:''}</small></li>`).join('')}${d.rest?`<li><i style="background:#5c7fc0"></i><b>${d.rest[0]} more ${d.rest[0]===1?'fund':'funds'}</b><strong>${d.rest[1]}%</strong><small>Each one is listed below</small></li>`:''}${grid?`<li><i></i><b>Everyone else</b><strong>About ${Math.max(0,rest).toFixed(0)}%</strong><small>${d.funds?'Smaller funds and everyday people, whose shares are private':'Other funds, companies and everyday investors'}</small></li>`:''}</ul></div></div>
+  <div class="src">${d.multi?'<span>This company has more than one class of stock, so these percentages can be for just one class and don\'t add up to 100%.</span>':''}${d.note?`<span>${esc(d.note)}</span>`:''}${d.url?`<span>As of ${esc(d.asOf)}. Source: <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.src)}</a></span>`:`<span>Each number is from that owner's own SEC filing, and the dates can differ. <a href="${edgar(s)}" target="_blank" rel="noopener">See this company's filings</a></span>`}</div>`;
 }
 const say=(s,m)=>{co.innerHTML=`<div class="ask"><p>${esc(m)}</p><a href="${edgar(s)}" target="_blank" rel="noopener">Open its SEC filings</a></div>`};
 const when=d=>{const [y,m,k]=d.split('-');return new Date(y,m-1,k).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})};
@@ -185,14 +187,34 @@ async function people(s){
     co.append(el);
   }catch(e){}
 }
+const clean=n=>n.replace(/\s*\/\s*[a-z]{2,4}\/?\s*$/i,'').replace(/^Price T Rowe\b.*/i,'T. Rowe Price').replace(/\bJpmorgan\b/g,'JPMorgan').replace(/\bL\.p\b\.?/g,'L.P.').replace(/, L\.P\.$/,' L.P.');
+const firm=/\b(inc|llc|l\.?p|ltd|corp|co|company|group|management|partners|capital|fund|funds|trust|bank|holdings?|advis\w+|associates|invest\w*|plc|ag|sa|enterprises?|corporation|limited|foundation|estate)\b/i;
+// A founder and his own firm often report the same shares: show them once
+const isFirm=n=>firm.test(n)||/rowe|vanguard|blackrock|fmr|state street|fidelity|wellington|invesco|goldman|citadel|susquehanna/i.test(n);
+function once(o){const out=[];for(const r of o){const m=out.find(x=>x[3]&&r[3]&&x[2]&&Math.abs(x[3]-r[3])/x[3]<.1&&isFirm(x[0])!==isFirm(r[0]));if(m)m[4]=[m[4],'Same shares also reported by '+clean(r[0])].filter(Boolean).join('. ');else out.push([...r])}return out}
+const fundData=async s=>{const k=(s+'_').slice(0,2),j=u=>fetch(fbase+u).then(r=>{if(!r.ok)throw 0;return r.json()});const [ix,d]=await Promise.all([fp??=j('index.json'),fc[k]??=j(k+'.json')]);return d[s]&&[ix,d[s]]};
+const fam=n=>{const w=n.toLowerCase().replace(/^the /,'').replace(/[^a-z0-9 ]/g,'').split(' ').filter(Boolean);if(w.includes('rowe'))return 't rowe';if(w[0]==='fidelity')return 'fmr';return w[0].length<3||['vanguard','capital','state','morgan','first','bank','american','goldman','royal','northern','wells'].includes(w[0])?w.slice(0,2).join(' '):w[0]};
+// Break "everyone else" down: add the funds under 5% to the main list and the squares
+async function blend(s,d){
+  d={...d,o:once(d.o)};
+  try{
+    const g=await fundData(s);if(!g)return d;
+    const [ix,[tot,l]]=g,have=new Set(d.o.map(r=>fam(r[0]))),day='Held as of '+when(ix.period);
+    let sum=d.o.reduce((a,r)=>a+(r[3]??(d.out&&r[2]?r[2]/d.out*100:0)),0),rest=0,n=0;const add=[];
+    for(const r of l){const f=fam(r[0]);if(have.has(f)||f.startsWith('vanguard')&&have.has('vanguard group')||have.has('vanguard')&&f.startsWith('vanguard'))continue;
+      if(sum+r[2]>96)break;sum+=r[2];
+      if(add.length<8&&r[2]>=.1)add.push([clean(r[0]),'Fund',r[1],r[2],day,'https://www.sec.gov/Archives/edgar/data/'+r[3]+'/']);else{rest+=r[2];n++}}
+    const big=d.o.filter(r=>r[3]!=null),low=d.o.filter(r=>r[3]==null);
+    return {...d,o:[...big,...add].sort((a,b)=>b[3]-a[3]).concat(low),rest:rest>=.1?[n,Math.round(rest*10)/10]:null,funds:1};
+  }catch(e){return d}
+}
 async function more(s){
   await people(s);
   try{
-    const k=(s+'_').slice(0,2),j=u=>fetch(fbase+u).then(r=>{if(!r.ok)throw 0;return r.json()});
-    const [ix,d]=await Promise.all([fp??=j('index.json'),fc[k]??=j(k+'.json')]),v=d[s];
+    const g=await fundData(s);if(!g)return;const [ix,v]=g;
     if(!v||cur!==s||co.querySelector('.fnd'))return;
     const [tot,l]=v,el=document.createElement('div');el.className='fund fnd';
-    const li=r=>`<li><a href="https://www.sec.gov/Archives/edgar/data/${esc(r[3])}/" target="_blank" rel="noopener">${esc(r[0])}</a><b>${r[2]<.01?'Under 0.01':esc(r[2])}%</b></li>`;
+    const li=r=>`<li><a href="https://www.sec.gov/Archives/edgar/data/${esc(r[3])}/" target="_blank" rel="noopener">${esc(clean(r[0]))}</a><b>${r[2]<.01?'Under 0.01':esc(r[2])}%</b></li>`;
     el.innerHTML=`<h3>${tot.toLocaleString('en-US')} ${tot===1?'fund owns':'funds own'} some of it</h3><p>Big and small, from what they reported holding on ${when(ix.period)}.${tot>l.length?' These are the biggest.':''} The list above can be from a different date, so the same fund may show a different number. Percentages here are close estimates.</p><ul>${l.slice(0,10).map(li).join('')}</ul>${l.length>10?`<button>Show ${l.length-10} more</button>`:''}`;
     const b=el.querySelector('button');if(b)b.onclick=()=>{el.querySelector('ul').innerHTML=l.map(li).join('');b.remove()};
     co.append(el);
@@ -207,13 +229,16 @@ function links(s){
 async function pick(s){await pick0(s);if(cur===s){links(s);more(s)}}
 async function pick0(s){
   if(!find(s))return;cur=s;place();
-  if(D[s]){show(s,D[s]);try{await ownP();const f=own.hand?.[s];if(f&&cur===s){const d=fresh(s,D[s],f);if(d!==D[s])show(s,d)}}catch(e){}return}
   if(!own)say(s,'Loading owners…');
   try{await ownP()}catch(e){if(cur===s)say(s,"The owner list didn't load. Refresh to try again.");return}
   if(cur!==s)return;
-  const r=own.o[s];
-  if(!r)return say(s,own.none.includes(s)?"No current filing shows anyone owning 5% or more of this company. Smaller owners don't have to report.":own.nocik.includes(s)?"This company couldn't be matched to its SEC filings.":"This company's filings haven't been read yet. Check back soon.");
-  show(s,{multi:r[0],o:r[1].map(x=>[x[0],x[5]>1?'Filed with '+(x[5]-1)+' related owner'+(x[5]>2?'s':''):'',x[1],x[2],[(x[7]?'Held as of ':'Filed ')+when(x[3]),x[6]].filter(Boolean).join('. '),'https://www.sec.gov/Archives/edgar/data/'+x[4]])});
+  const r=own.o[s];let d;
+  if(D[s])d=own.hand?.[s]?fresh(s,D[s],own.hand[s]):D[s];
+  else if(r)d={multi:r[0],o:r[1].map(x=>[x[0],x[5]>1?'Filed with '+(x[5]-1)+' related owner'+(x[5]>2?'s':''):'',x[1],x[2],[(x[7]?'Held as of ':'Filed ')+when(x[3]),x[6]].filter(Boolean).join('. '),'https://www.sec.gov/Archives/edgar/data/'+x[4]])};
+  else d={o:[]};
+  d=await blend(s,d);if(cur!==s)return;
+  if(d.o.length)show(s,d);
+  else say(s,"No one has reported owning part of this company yet. It may be brand new, or too small for big funds.");
 }
 function place(){
   co.remove();$('list').querySelector('[aria-expanded=true]')?.setAttribute('aria-expanded','false');
