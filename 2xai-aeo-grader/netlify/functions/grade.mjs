@@ -67,16 +67,9 @@ const ORG_TYPES = new Set(('Organization Corporation LocalBusiness Restaurant Fo
   + 'School Preschool ElementarySchool MiddleSchool HighSchool CollegeOrUniversity EducationalOrganization NGO Airline Project ResearchOrganization Church PlaceOfWorship '
   + 'SoftwareApplication WebApplication MobileApplication Product Brand Person ProfilePage').split(' '));
 
-async function auditSite(site) {
-  const u = toUrl(site);
-  if (!u) return { ok: false, reason: 'bad_url' };
-  const origin = u.origin;
-  const [home, robots, sitemap] = await Promise.all([
-    get(u.href, 6000), get(origin + '/robots.txt', 4000), get(origin + '/sitemap.xml', 4000)
-  ]);
-  if (!home.ok || !/html/i.test(home.type || 'text/html')) return { ok: false, reason: home.status ? 'status_' + home.status : 'unreachable' };
-
-  const html = home.text, low = html.toLowerCase();
+// Everything AI could read from one page.
+function parsePage(r) {
+  const html = r.text, low = html.toLowerCase();
   const body = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>|<svg[\s\S]*?<\/svg>/gi, ' ');
   const text = body.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
   const words = text ? text.split(' ').filter(w => /\p{L}/u.test(w)).length : 0;
@@ -85,7 +78,7 @@ async function auditSite(site) {
   const title = decode(((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '')).replace(/\s+/g, ' ').trim();
   const desc = metaVal(/name\s*=\s*["']?description["'\s>]/i);
   const ogSite = metaVal(/property\s*=\s*["']?og:site_name/i);
-  const robotsMeta = metas.filter(m => /name\s*=\s*["']?(robots|googlebot)["'\s>]/i.test(m)).join(' ') + ' ' + home.xrobots;
+  const robotsMeta = metas.filter(m => /name\s*=\s*["']?(robots|googlebot)["'\s>]/i.test(m)).join(' ') + ' ' + r.xrobots;
   const noindex = /\b(noindex|none)\b/i.test(robotsMeta), nosnippet = /\bnosnippet\b|max-snippet\s*:\s*0\b/i.test(robotsMeta);
   const heads = [...body.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ lvl: +m[1], text: decode(m[2].replace(/<img\b[^>]*\balt\s*=\s*["']([^"']+)["'][^>]*>/gi, ' $1 ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim() })).filter(h => h.text);
   const h1 = heads.filter(h => h.lvl === 1), sub = heads.filter(h => h.lvl > 1);
@@ -98,6 +91,48 @@ async function auditSite(site) {
   const hasAbout = linkHrefs.some(l => /about|our[- ]story|who[- ]we[- ]are|\bteam\b|founder/.test(l));
   const hasContact = linkHrefs.some(l => /contact|tel:|mailto:|get[- ]in[- ]touch|\bbook(ing)?s?\b|locations?|directions/.test(l)) || /\(\d{3}\)\s?\d{3}-\d{4}|\b\d{3}[-.]\d{3}[-.]\d{4}\b/.test(text);
   const hasFaqText = /\bfaqs?\b|frequently asked/i.test(text) || linkHrefs.some(l => /faq/.test(l));
+  return { html, title, desc, ogSite, noindex, nosnippet, h1, sub, qHeads, types, hasOrg, hasAbout, hasContact, hasFaqText, words, text };
+}
+
+// Up to 9 more pages worth reading: the ones that tell customers (and AI) about the business come first.
+const SKIP = /\.(pdf|jpe?g|png|gif|svg|webp|zip|mp4|mp3|docx?|xlsx?|css|js|xml|json|ico)$|\/(cart|checkout|login|log-in|signin|sign-in|signup|sign-up|register|account|my-account|search|privacy[^/]*|terms[^/]*|cookies?[^/]*|legal|wp-admin|wp-login|wp-json|cdn-cgi|feed|tag|author)(\/|\.|$)/i;
+const BEST = [/about|our-story|who-we-are/i, /faq|questions/i, /contact|locations?|visit|hours/i, /services?|menu|pricing|plans|products?|shop|solutions|features|what-we-do|programs?/i, /team|reviews|testimonials|case-stud|customers/i];
+const bare = h => h.toLowerCase().replace(/^www\./, '');
+function pickPages(html, baseUrl, sitemapXml) {
+  const base = new URL(baseUrl), seen = new Set(['/', base.pathname.replace(/\/+$/, '') || '/']), out = [];
+  const take = href => {
+    let u; try { u = new URL(decode(href), base); } catch { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) !== bare(base.hostname) || (u.search && !/^\?page_id=/.test(u.search))) return;
+    const key = u.pathname.replace(/\/+$/, '') + u.search;
+    if (!key || seen.has(key) || SKIP.test(u.pathname)) return;
+    seen.add(key); const r = BEST.findIndex(b => b.test(u.pathname));
+    out.push({ url: u.origin + u.pathname + u.search, rank: (r < 0 ? 9 : r) + Math.min(4, u.pathname.split('/').filter(Boolean).length - 1) * 3, n: out.length });
+  };
+  let looked = 0;
+  for (const m of html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)/gi)) { if (out.length > 150 || looked++ > 600) break; take(m[1]); }
+  if (out.length < 9 && /<urlset\b/i.test(sitemapXml || '')) for (const m of sitemapXml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)) { if (out.length > 60) break; take(m[1]); }
+  return out.sort((a, b) => a.rank - b.rank || a.n - b.n).slice(0, 9).map(x => x.url);
+}
+
+// Short facts about one more page of the same site.
+export async function pageFacts(url) {
+  const u = toUrl(clip(url, 600)); if (!u) return { ok: false, reason: 'bad_url' };
+  const r = await get(u.href, 6000), path = u.pathname + u.search;
+  if (!r.ok || !/html/i.test(r.type || 'text/html') || (r.url && bare(new URL(r.url).hostname) !== bare(u.hostname))) return { ok: false, path, status: r.status };
+  const p = parsePage(r);
+  return { ok: true, path, words: p.words, title: clip(p.title, 90), desc: p.desc.length, noindex: p.noindex, h1: p.h1.length, q: p.qHeads, types: [...new Set(p.types)].slice(0, 8), org: p.hasOrg, contact: p.hasContact };
+}
+
+async function auditSite(site) {
+  const u = toUrl(site);
+  if (!u) return { ok: false, reason: 'bad_url' };
+  const origin = u.origin;
+  const [home, robots, sitemap] = await Promise.all([
+    get(u.href, 6000), get(origin + '/robots.txt', 4000), get(origin + '/sitemap.xml', 4000)
+  ]);
+  if (!home.ok || !/html/i.test(home.type || 'text/html')) return { ok: false, reason: home.status ? 'status_' + home.status : 'unreachable' };
+
+  const { html, title, desc, ogSite, noindex, nosnippet, h1, sub, qHeads, types, hasOrg, hasAbout, hasContact, hasFaqText, words, text } = parsePage(home);
 
   // robots / sitemap / llms
   const robotsTxt = robots.ok && !/html/i.test(robots.type) ? robots.text : '';
@@ -148,7 +183,7 @@ async function auditSite(site) {
     : blockedSearch.length === SEARCH_BOTS.length ? 'Your site blocks the main AI and search crawlers, so your score is capped at 39 until that changes.' : '';
   const raw = Math.round(C.reduce((a, c) => a + c.pts, 0)), score = cap ? Math.min(39, raw) : raw;
   return {
-    ok: true, url: home.url || u.href, score, cap, checks: C,
+    ok: true, url: home.url || u.href, score, cap, checks: C, more: pickPages(html, home.url || u.href, sitemap.ok ? sitemap.text : ''),
     page: { title, desc, ogSite, h1: h1.map(h => h.text).slice(0, 2), text: text.slice(0, 2500), host: u.hostname.replace(/^www\./, '') }
   };
 }

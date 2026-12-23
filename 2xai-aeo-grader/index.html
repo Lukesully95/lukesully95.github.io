@@ -73,7 +73,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
     <p class="lede">More customers now ask AI where to eat, who to call and what to buy, and they often never see a list of links. Enter your website and we'll check how easy it is for AI like ChatGPT, Gemini, Claude and Perplexity to find, read and understand it, then show you what to fix.</p>
     <ul class="how">
       <li><b>1</b><span>Enter your website.</span></li>
-      <li><b>2</b><span>We run 13 checks on what AI crawlers can read: access, business facts, content and basics.</span></li>
+      <li><b>2</b><span>We read your homepage and up to 9 more pages the way AI does: access, business facts, content and basics.</span></li>
       <li><b>3</b><span>You get two results: how well AI can read your site, and how often AI recommends you. Plus a fix list.</span></li>
     </ul>
   </div>
@@ -83,7 +83,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
     <div class="f"><label for="site">Your website</label><input id="site" inputmode="url" autocomplete="url" placeholder="yourbusiness.com"></div>
     <button class="go" id="go" type="submit">Get my AEO grade</button>
     <p class="err" id="err" role="alert"></p>
-    <p class="note" style="margin-top:4px">Free. Takes about 10 seconds. Every site is scored the same way.</p>
+    <p class="note" style="margin-top:4px">Free. Takes about 15 seconds. Every site is scored the same way.</p>
   </form>
 </div></header>
 
@@ -140,6 +140,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 .ck span{flex:1}.ck small{color:var(--mute);display:block;font-size:12px}
 .ck em{font-style:normal;color:var(--mute);white-space:nowrap}
 .grp{margin-bottom:18px}
+.hist{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:20px 26px;margin:20px 0 0}
+.hist:empty{display:none}.hist h3{margin:0 0 6px;font-size:18px}.hist p{margin:0;color:var(--mute)}
+.hb{display:flex;gap:14px;align-items:flex-end;margin-top:14px}
+.hb div{display:grid;justify-items:center;gap:4px;min-width:0}.hb b{font-family:Sora;font-size:15px}.hb i{display:block;width:26px;background:linear-gradient(180deg,#7cc4ff,#3b82f6);border-radius:6px 6px 0 0}.hb small{color:var(--mute);font-size:12px;white-space:nowrap}
 #rbox .lab{margin:0 0 6px;color:var(--sky);font-size:14px;font-weight:600}
 .rec{display:grid;grid-template-columns:170px minmax(0,1fr);gap:28px;align-items:center;background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:20px 0 0}
 .rec h2{font-size:clamp(20px,3vw,26px);margin:0 0 6px}
@@ -182,7 +186,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="mail">lukechristophersullivan@gmail.com</div>
   </div>
 </div></section>
-<footer><div class="wrap"><span>© 2x AI · AI marketing for small businesses</span><span>The score is how easy your homepage is for AI to read. Recommendations come from a sample of Gemini answers.</span></div></footer>
+<footer><div class="wrap"><span>© 2x AI · AI marketing for small businesses</span><span>The score is how easy your site is for AI to read. Recommendations come from a sample of Gemini answers.</span></div></footer>
 
 <script>
 {
@@ -209,12 +213,13 @@ function render(a){
   const fixes=a.checks.filter(c=>!c.ok).sort((x,y)=>(y.max-y.pts)-(x.max-x.pts)).map(c=>c.fix);
   if(!fixes.length)fixes.push('Nothing major to fix. Keep content fresh, add new FAQs as customers ask them, and re-check after site changes.');
   const g=gradeOf(a.score),host=a.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
-  $('rbox').innerHTML=`<div class="rtop">${ring(a.score)}<div><p class="lab">Can AI read your site?</p><span class="grade">Grade ${g}</span><h2>${esc(host)}: ${esc(verdict(a.score))}</h2><p>Based on ${a.checks.length} checks of what AI crawlers can read on your homepage right now.</p>${a.cap?`<p style="color:var(--bad)">${esc(a.cap)}</p>`:''}<div class="read" id="readAs"></div></div></div>
+  $('rbox').innerHTML=`<div class="rtop">${ring(a.score)}<div><p class="lab">Can AI read your site?</p><span class="grade">Grade ${g}</span><h2>${esc(host)}: ${esc(verdict(a.score))}</h2><p>Based on ${a.checks.length} checks across ${a.pages.filter(p=>p.ok).length+1} page${a.pages.some(p=>p.ok)?'s':''} of your site right now.</p>${a.cap?`<p style="color:var(--bad)">${esc(a.cap)}</p>`:''}<div class="read" id="readAs"></div></div></div>
   <div class="rec" id="recTop"></div>
+  <div class="hist" id="hist"></div>
   <div class="cols"><div class="panel"><h3>Score breakdown</h3>${breakdown}</div><div class="panel" id="fixPanel"></div></div>
-  <div class="cols" style="grid-template-columns:minmax(0,1fr)"><div class="panel" id="aiPanel"></div></div>`;
-  last={host,score:a.score,g,fixes:fixes.slice(0,8)};
-  drawFixes();drawRead();drawAI();
+  <div class="cols" style="grid-template-columns:minmax(0,1fr)"><div class="panel" id="aiPanel"></div>${pagesPanel(a)}</div>`;
+  last={host,score:a.score,g,fixes:fixes.concat(a.extra||[]).slice(0,10)};
+  remember(host,{s:a.score});drawHist();drawFixes();drawRead();drawAI();
   $('mailBtn').href=`mailto:${EMAIL}?subject=${encodeURIComponent(`AEO Grader: ${host} scored ${a.score} (${g})`)}`;
 }
 
@@ -226,6 +231,58 @@ function drawRead(){
     $('editBox').innerHTML=`<form class="edit" id="editForm"><input id="eName" aria-label="Business name" value="${esc(profile.name)}"><input id="eCat" aria-label="What you do" value="${esc(profile.category)}"><input id="eLoc" aria-label="Location (blank if online)" placeholder="Location (blank if online)" value="${esc(profile.location)}"><button type="submit">Update</button></form>`;
     $('editForm').addEventListener('submit',e=>{e.preventDefault();profile={name:$('eName').value.trim(),category:$('eCat').value.trim(),location:$('eLoc').value.trim()};drawRead();runAI();});
   });
+}
+
+// ---- whole site: read the other pages, then fold them into the homepage checks ----
+async function wholeSite(a){
+  const urls=a.more||[],pages=[];let done=0;
+  const say=()=>{const s=$('rbox').querySelector('.loading span');if(s)s.textContent=`Reading page ${Math.min(done+1,urls.length)+1} of ${urls.length+1} the way AI does…`};
+  if(urls.length)say();
+  let i=0;
+  const worker=async()=>{while(i<urls.length){const n=i++;try{const r=await fetch('/.netlify/functions/page',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({url:urls[n]})});if(r.ok)pages[n]=await r.json()}catch(e){}done++;say()}};
+  await Promise.all([worker(),worker(),worker()]);
+  a.pages=pages.filter(p=>p&&p.path);a.extra=[];
+  const good=a.pages.filter(p=>p.ok),c=id=>a.checks.find(x=>x.id===id),set=(x,f)=>{x.pts=Math.round(x.max*Math.max(0,Math.min(1,f))*10)/10;x.ok=f>=1};
+  const list=ps=>ps.slice(0,3).map(p=>p.path).join(', ')+(ps.length>3?` and ${ps.length-3} more`:'');
+  if(good.length){
+    const N=good.length,types=[...new Set(good.flatMap(p=>p.types))];
+    if(!c('schema').ok&&types.length){set(c('schema'),1);c('schema').detail='Found on another page'}
+    if(!c('schema_org').ok&&good.some(p=>p.org)){set(c('schema_org'),1);c('schema_org').detail='Found on another page'}
+    const q=good.find(p=>p.q>=2);if(!c('questions').ok&&q){set(c('questions'),1);c('questions').detail='Found on '+q.path}
+    const tr=c('trust'),ab=good.some(p=>/about|our-story|who-we-are/i.test(p.path)),noAb=/About|Neither/.test(tr.detail||''),noCt=/contact|Neither/.test(tr.detail||'');
+    if(!tr.ok){const A=!noAb||ab,C=!noCt||good.some(p=>p.contact);set(tr,(A?.5:0)+(C?.5:0));tr.detail=A&&C?'':A?'No contact info found':C?'No About page found':'Neither found';if(A&&!C)tr.fix='Show clear contact details: phone, address, email or booking.'}
+    // Homepage text is worth 15 of the 25 points, the other pages 10.
+    const d=c('depth'),f=d.pts/d.max;d.max=15;d.label='Homepage has enough text';set(d,d.ok?1:f);
+    const thin=good.filter(p=>p.words<150);
+    a.checks.splice(a.checks.indexOf(d)+1,0,{group:d.group,id:'pages_text',label:'Other pages have enough text',max:10,pts:Math.round(100*(1-thin.length/N))/10,ok:!thin.length,detail:thin.length?`${thin.length} of ${N} pages are thin`:`All ${N} pages look good`,fix:`Add more plain text to your thin pages (under 150 words): ${list(thin)}.`});
+    // Titles and descriptions: half homepage, half the rest.
+    const T=c('title'),D=c('desc'),cnt={};good.forEach(p=>cnt[p.title]=(cnt[p.title]||0)+1);
+    const badT=good.filter(p=>p.title.length<8||cnt[p.title]>1),badD=good.filter(p=>p.desc<50);
+    const mix=(x,bad,what)=>{const h=x.pts/x.max,ho=x.ok;set(x,(ho?.5:h/2)+.5*(1-bad.length/N));if(bad.length){const m=`${bad.length} of ${N} other pages need ${what}`;x.fix=ho?`Give these pages ${what}: ${list(bad)}.`:x.fix+` Also give these pages ${what}: ${list(bad)}.`;x.detail=(x.detail?x.detail+'. ':'')+m}};
+    mix(T,badT,'their own clear title');mix(D,badD,'a description');
+    const hid=good.filter(p=>p.noindex);if(hid.length)a.extra.push(`These pages tell search engines to leave them out: ${list(hid)}. If you want AI to find them, remove "noindex".`);
+  }
+  const broken=a.pages.filter(p=>p.status===404||p.status===410);if(broken.length)a.extra.push(`Fix these broken links: ${list(broken)}.`);
+  const raw=Math.round(a.checks.reduce((s,x)=>s+x.pts,0));a.score=a.cap?Math.min(39,raw):raw;
+  return a;
+}
+function pagesPanel(a){
+  if(!a.pages.length)return '';
+  return `<div class="panel" style="margin-top:20px"><h3>Pages we read</h3>${a.pages.map(p=>{
+    const bad=p.ok?[p.words<150&&'not much text',p.desc<50&&'no real description',p.noindex&&'hidden from search'].filter(Boolean):[p.status===404||p.status===410?'broken link':'couldn\'t be opened'];
+    return `<div class="ck"><i class="${!p.ok?'n':bad.length?'h':'y'}">${!p.ok?'✗':bad.length?'!':'✓'}</i><span style="overflow-wrap:anywhere">${esc(p.path)}<small>${esc(bad.join(', ')||'Looks good')}</small></span><em>${p.ok?p.words+' words':''}</em></div>`}).join('')}</div>`;
+}
+// ---- progress over time, kept in this browser only ----
+const HK='aeo-history-2',today=()=>new Date().toLocaleDateString('en-CA');
+const hist=()=>{try{return JSON.parse(localStorage.getItem(HK))||{}}catch(e){return {}}};
+function remember(host,o){try{const H=hist(),L=H[host]||(H[host]=[]);let e=L[L.length-1];if(!e||e.d!==today()){e={d:today()};L.push(e)}Object.assign(e,o);H[host]=L.slice(-24);const ks=Object.keys(H);if(ks.length>40)delete H[ks[0]];localStorage.setItem(HK,JSON.stringify(H))}catch(e){}}
+function drawHist(){
+  const B=$('hist');if(!B||!last)return;
+  const L=(hist()[last.host]||[]).filter(e=>e.s!=null);if(!L.length){B.innerHTML='';return}
+  const day=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  if(L.length<2){B.innerHTML='<h3>Your progress</h3><p>This is your first check. Fix a few things, come back another day, and we\'ll show if your score went up. It\'s saved in this browser only.</p>';return}
+  const a=L[L.length-2],b=L[L.length-1],ch=b.s-a.s;
+  B.innerHTML=`<h3>Your progress</h3><p><b style="color:${ch>0?'var(--good)':ch<0?'var(--bad)':'#fff'}">${ch>0?'Up '+ch:ch<0?'Down '+-ch:'No change'}</b> since ${day(a.d)}. Saved in this browser only.</p><div class="hb">${L.slice(-8).map(e=>`<div><b>${e.s}</b><i style="height:${Math.max(4,e.s*.6)}px"></i><small>${day(e.d)}</small><small>${e.n?`AI: ${e.h}/${e.n}`:'&nbsp;'}</small></div>`).join('')}</div>`;
 }
 
 function drawRec(){
@@ -267,6 +324,7 @@ async function runAI(){
   if(me!==profile)return;
   const seen=new Set(),prompts=sets.flatMap(s=>s&&s.prompts||[]).filter(p=>{const k=p.q.toLowerCase().replace(/[^a-z0-9]/g,'');return !seen.has(k)&&seen.add(k)});
   aiState=prompts.length?{prompts,hits:prompts.filter(p=>p.mentioned).length}:{error:sets.map(s=>s&&s.error).find(Boolean)||'failed'};
+  if(aiState.prompts&&last){remember(last.host,{h:aiState.hits,n:aiState.prompts.length});drawHist()}
   drawAI();
 }
 
@@ -300,14 +358,16 @@ $('form').addEventListener('submit',async e=>{
   $('results').scrollIntoView({behavior:'smooth',block:'start'});
   let res=null;
   try{const r=await fetch('/.netlify/functions/grade',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({site})});if(r.ok)res=await r.json();}catch(err){}
-  $('go').disabled=false;$('go').textContent='Get my AEO grade';
   if(!res||!res.audit||!res.audit.ok){
+    $('go').disabled=false;$('go').textContent='Get my AEO grade';
     const why=res&&res.audit&&res.audit.reason;
     $('rbox').innerHTML=`<div class="loading">${why==='bad_url'?'That doesn\'t look like a website address. Try something like yourbusiness.com.':why&&/status_40[13]/.test(why)?'That site blocked our check. Many AI crawlers get blocked the same way, which is worth fixing. Email us and we\'ll audit it by hand.':'We couldn\'t load that site. Check the address and try again.'}</div>`;
     return;
   }
   profile=res.profile&&res.profile.category?res.profile:null;
   aiState=null;
+  res.audit=await wholeSite(res.audit);
+  $('go').disabled=false;$('go').textContent='Get my AEO grade';
   render(res.audit);
   $('results').scrollIntoView({behavior:'smooth',block:'start'});
   runAI();

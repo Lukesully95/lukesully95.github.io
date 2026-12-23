@@ -7,7 +7,7 @@ out = pathlib.Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
 g = (root / 'netlify/functions/grade.mjs').read_text(encoding='utf-8')
 a = g.index('export default async'); b = g.index('function toUrl(')
 g = g[:a] + g[b:]
-g = g[:g.index('const MODELS = ')]
+g = g[:g.index('const MODELS = ')].replace('export async function pageFacts', 'async function pageFacts')
 worker = g + r"""
 const HOME = 'https://2xai-aeo-grader.netlify.app';
 const send = (path, body, type, ms) => fetch(HOME + path, { method: 'POST', headers: { 'content-type': type }, body, signal: AbortSignal.timeout(ms) });
@@ -29,6 +29,10 @@ export default {
       const [audit, profile] = await Promise.all([auditSite(site), readProfile(site)]);
       delete audit.page;
       return json(audit.ok ? { audit, profile } : { audit });
+    }
+    if (path === '/.netlify/functions/page') {
+      let b; try { b = JSON.parse(text) || {}; } catch { return json({ error: 'bad_request' }, 400); }
+      return json(await pageFacts(b.url));
     }
     if (path === '/.netlify/functions/ai') {
       try { const r = await send(path, text, 'application/json', 25000); return new Response(await r.text(), { status: r.status, headers: { 'content-type': 'application/json' } }); }
