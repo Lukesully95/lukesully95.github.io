@@ -14,7 +14,7 @@ print('MAIN',day,'| BACKUP',rday,'| median price gap %.4f'%gap)
 assert gap<.1,'the two sources disagree'
 use_rs=(rday-day).days>=2          # main source stalled: take values from the backup
 if use_rs:day=rday
-bad=re.compile(r'\bwarrants?\b|\brights?\b|preferred|preference|\bnotes?\b|debenture|\bdue 20|\bETFs?\b|\bETNs?\b|depository shares|\bstrats\b|\bcertificates?\b|\d%|1/\d+(th|st|nd)? (interest|of a share)|(?<!common )(?<!partnership )(?<!partner )\bunits?\b(?! (of|representing) (limited|beneficial))',re.I)
+bad=re.compile(r'\bwarrants?\b|\brights?\b|preferred|preference|\bnotes?\b|debenture|\bdue 20|\bETFs?\b|\bETNs?\b|depository shares|\bstrats\b|\bcertificates?\b|\bzones\b|collateral trust|mortgage bond|\btr ctf\b|gold trust|silver trust|tennessee valley|\d%|1/\d+(th|st|nd)? (interest|of a share)|(?<!common )(?<!partnership )(?<!partner )\bunits?\b(?! (of|representing) (limited|beneficial))',re.I)
 dep=re.compile(r'(?<!american )depositary shares?',re.I)
 def nice(n):
     n=re.split(r'\s+(?:-\s+)?(?:Class [A-Z]\b|Common\b|Ordinary\b|American Depos|ADS\b|Series [A-Z]\b|Capital Stock|Sponsored|Depositary|New York Registry|Registered|Subordinate|Shares of|\(each)',n,maxsplit=1,flags=re.I)[0]
@@ -79,5 +79,8 @@ ct=dt.datetime.fromisoformat(g('-C',D,'log','-1','--format=%cI','--','universe.c
 if ct.hour<17:close-=dt.timedelta(1)
 while close.weekday()>4 or str(close) in OFF:close-=dt.timedelta(1)
 json.dump({'updated':str(day),'close':str(close),'items':val},open(os.path.join(out,'news.json'),'w'))
-json.dump({s:num(r['price']) for s,r in now.items()},open('/tmp/prices.json','w'))
+px={s:num(r['price']) for s,r in now.items()}
+for s,*_ in rows:                               # companies only the backup source has
+    if not px.get(s) and num(rs.get(s,{}).get('Price')):px[s]=num(rs[s]['Price'])
+json.dump(px,open('/tmp/prices.json','w'))
 print('NEWS',[v['h'] for v in val])
