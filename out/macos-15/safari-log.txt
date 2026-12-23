@@ -1,0 +1,17 @@
+27.2 https://2xai-studio.netlify.app/companyownershipshare?v=31
+load 0 list ready ms 1648 nav timing [283, 741, 746]
+  files [['companies.csv', 417, 80], ['index.json', 418, 72], ['css2?family=Sora:wght@600;700;', 422, 206], ['meta.json', 740, 24], ['2026-12-21.json', 792, 37]]
+load 1 list ready ms 868 nav timing [87, 173, 174]
+  files [['css2?family=Sora:wght@600;700;', 171, 0], ['companies.csv', 171, 0], ['index.json', 171, 0], ['meta.json', 172, 364], ['2026-12-21.json', 204, 332]]
+load 2 list ready ms 233 nav timing [81, 164, 165]
+  files [['css2?family=Sora:wght@600;700;', 87, 0], ['companies.csv', 87, 0], ['index.json', 87, 0], ['meta.json', 148, 43], ['2026-12-21.json', 166, 25]]
+open GOOGL 113 ms 12
+open META 29 ms 12
+open JPM 25 ms 12
+open V 24 ms 12
+scroll slow [frames,median,p95,max,y] [240, 17, 17, 18, 3360]
+scroll fast [240, 17, 19, 59, 32160]
+blank rows on screen 0 rows 540
+search 19 ms
+pick day 276 ms
+errors []
