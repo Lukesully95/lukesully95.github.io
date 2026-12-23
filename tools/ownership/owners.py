@@ -106,7 +106,7 @@ def tidy(s,flip=False):
     s=re.sub(r'\s+',' ',s).strip(' .,')
     if s.isupper():s=' '.join(SMALL.get(w.capitalize(),w.capitalize()) for w in s.split());s=s[:1].upper()+s[1:]
     return s
-classes=set(json.load(open(f'{site}/meta.json')).get('classes',[]));res=collections.defaultdict(list);HAND={'TSLA','NVDA','AAPL','AMZN','MSFT','WMT','HUBS'};hand=collections.defaultdict(list)
+classes=set(json.load(open(f'{site}/meta.json')).get('classes',[]));res=collections.defaultdict(list);HAND={'TSLA','NVDA','AAPL','AMZN','MSFT','WMT','HUBS','ANT'};hand=collections.defaultdict(list)
 stat=collections.Counter()
 for (s,f),a in new.items():
     d=cache.get(a) or {}
@@ -136,6 +136,14 @@ for s,l in res.items():
     if l:out[cik[s]]=[multi,[[x['n'],x['s'],x['p'],x['d'],x['u'],x['g'],x['c'] if multi else '',x['h']] for x in l]]
 ck={v:k for k,v in cik.items()}
 json.dump({'updated':str(today),'none':sorted(s for s in ck if s not in out and not pend[ck[s]]),'nocik':[r['symbol'] for r in rows if r['symbol'] not in ck],'hand':hand,'o':out},open(f'{site}/owners.json','w'),separators=(',',':'))
+sh=collections.defaultdict(lambda:{'o':{},'hand':{}})                  # small files, so the page only loads the one it needs
+for r in rows:sh[(r['symbol']+'_')[:2]]
+for k,v in out.items():sh[(k+'_')[:2]]['o'][k]=v
+for k,v in hand.items():sh[(k+'_')[:2]]['hand'][k]=v
+os.makedirs(f'{site}/owners',exist_ok=True)
+for f in os.listdir(f'{site}/owners'):
+    if f[:-5] not in sh:os.remove(f'{site}/owners/{f}')
+for k,v in sh.items():json.dump(v,open(f'{site}/owners/{k}.json','w'),separators=(',',':'))
 print(dict(stat),'| companies with owners',len(out),'| none reported',len(ck)-len(out),'| top 60 covered',sum(r['symbol'] in out for r in rows[:60]))
 
 # ---- ownership half of the daily "5 big moves" ----

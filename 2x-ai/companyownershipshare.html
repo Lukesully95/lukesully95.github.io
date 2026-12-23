@@ -12,6 +12,7 @@
 <meta property="og:image" content="https://2xai-studio.netlify.app/companyownershipshare-og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://lukesully95.github.io" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="preload" as="fetch" crossorigin href="https://lukesully95.github.io/company-ownership-share/companies.csv"><link rel="preload" as="fetch" crossorigin href="https://lukesully95.github.io/company-ownership-share/news/index.json">
 <style>
 :root{color-scheme:dark;--deep:#05070d;--card:#0a1630;--line:#22406e;--ink:#fff;--soft:#dbe7f7;--mute:#a9c3e6;--blue:#3b82f6;--sky:#7cc4ff}
 html{background:#06163a}
@@ -137,13 +138,14 @@ AAPL:{asOf:'January 2, 2026',out:14697926000,url:S+'320193/000130817926000008/aa
 AMZN:{asOf:'February 24, 2026',out:10751236247,url:S+'1018724/000110465926041026/tm261382-1_def14a.htm',src:'Amazon 2026 proxy statement',o:[['Jeff Bezos','Founder and Executive Chair',950434581,8.8,'Includes 68,232,131 shares he can vote but not sell'],['The Vanguard Group','Fund manager',771052550,7.2,'Held as of December 31, 2023'],['BlackRock','Fund manager',630188686,5.9,'Held as of December 31, 2023'],['Andy Jassy','CEO',2313536,null]]},
 MSFT:{asOf:'the 2026 proxy statement',url:S+'789019/000119312526427849/d61756ddef14a1.pdf',src:'Microsoft 2026 proxy statement',note:'Only the 5%+ owners are shown for Microsoft.',o:[['Vanguard','Fund manager',555988240,7.48],['BlackRock','Fund manager',540020228,7.30]]},
 WMT:{asOf:'April 10, 2026',out:7970990515,url:S+'104169/000119312526173673/wmt-20260423.htm',src:'Walmart 2026 proxy statement',o:[['Walton Enterprises','Walton family',3516197849,44.11,'Includes 513,524,456 shares (6.44%) held by the Walton Family Holdings Trust'],['All directors and officers','Group of 24',7044961,null]]},
+ANT:{asOf:'its November 2026 stock market debut',out:13219642276,url:S+'2130357/000162828026074944/anthropicpbc-424b4.htm',src:'Anthropic final prospectus',note:'Amazon and Google hold shares that mostly can\'t vote. The founders\' counts include shares they still have to earn or buy.',o:[['Amazon','Investor',1936452353,14.6],['Google','Investor',1774959745,13.4],['Tom Brown','Co-founder',240794662,1.82],['Sam McCandlish','Co-founder',240005472,1.82],['Christopher Olah','Co-founder',239504042,1.81],['Jared Kaplan','Co-founder',238972792,1.81],['Jack Clark','Co-founder',238893462,1.81],['Daniela Amodei','Co-founder and President',238030562,1.80],['Dario Amodei','Co-founder and CEO',237259602,1.79]]},
 HUBS:{asOf:'March 1, 2026',out:52342215,url:S+'1404655/000119312526182210/hubs-20260427.htm',src:'HubSpot 2026 proxy statement',o:[['T. Rowe Price','Fund manager',5313859,10.2,'Held as of February 28, 2026'],['The Vanguard Group','Fund manager',5246734,10.0,'Held as of March 31, 2025'],['BlackRock','Fund manager',3328399,6.4,'Held as of March 31, 2025'],['Dharmesh Shah','Co-founder',1394159,2.6],['Brian Halligan','Co-founder',466552,null],['Yamini Rangan','CEO',80051,null]]}
 };
-const NAMES={TSLA:'Tesla',NVDA:'Nvidia',AAPL:'Apple',AMZN:'Amazon',MSFT:'Microsoft',WMT:'Walmart',HUBS:'HubSpot'};
+const NAMES={TSLA:'Tesla',NVDA:'Nvidia',AAPL:'Apple',AMZN:'Amazon',MSFT:'Microsoft',WMT:'Walmart',HUBS:'HubSpot',ANT:'Anthropic'};
 const co=document.createElement('section');co.id='co';co.setAttribute('aria-live','polite');
 let all=Object.entries(NAMES).map(([s,n])=>({s,n,e:'',v:0})),cur='',busy='';
 const find=s=>all.find(c=>c.s===s),edgar=s=>'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK='+encodeURIComponent(s);
-let own=null;let ownQ;const ownP=()=>ownQ??=fetch('https://lukesully95.github.io/company-ownership-share/owners.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>own=d).catch(e=>{ownQ=null;throw e});
+const own={o:{},hand:{}},ownQ={},ownP=s=>{const k=(s+'_').slice(0,2);return ownQ[k]??=fetch('https://lukesully95.github.io/company-ownership-share/owners/'+k+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{Object.assign(own.o,d.o);Object.assign(own.hand,d.hand);return own.ok=ownQ[k].ok=1}).catch(e=>{delete ownQ[k];throw e})};
 function show(s,d){
   const c=find(s),name=NAMES[s]||c.n,rows=d.o.map((r,i)=>({n:clean(r[0]),r:r[1],sh:r[2],p:r[3],x:r[4],u:r[5],c:COL[i%COL.length]}));
   const known=rows.reduce((a,r)=>a+(r.p??(d.out&&r.sh?r.sh/d.out*100:0)),0),rest=100-known-(d.rest?d.rest[1]:0),grid=!d.multi;
@@ -231,8 +233,8 @@ function links(s){
 async function pick(s){await pick0(s);if(cur===s){links(s);more(s)}}
 async function pick0(s){
   if(!find(s))return;cur=s;place();
-  if(!own)say(s,'Loading owners…');
-  try{await ownP()}catch(e){if(cur===s)say(s,"The owner list didn't load. Refresh to try again.");return}
+  const slow=setTimeout(()=>{if(cur===s)say(s,'Loading owners…')},120);
+  try{await ownP(s)}catch(e){if(cur===s)say(s,"The owner list didn't load. Refresh to try again.");return}finally{clearTimeout(slow)}
   if(cur!==s)return;
   const r=own.o[s];let d;
   if(D[s])d=own.hand?.[s]?fresh(s,D[s],own.hand[s]):D[s];
@@ -240,12 +242,13 @@ async function pick0(s){
   else d={o:[]};
   d=await blend(s,d);if(cur!==s)return;
   if(d.o.length)show(s,d);
-  else say(s,"No one has reported owning part of this company yet. It may be brand new, or too small for big funds.");
+  else say(s,"No one has reported owning part of this company yet. It's likely brand new to the stock market or very small. Owners will show here once they file.");
 }
 function place(){
   co.remove();$('list').querySelector('[aria-expanded=true]')?.setAttribute('aria-expanded','false');
   if(!cur)return;const b=$('list').querySelector(`[data-s="${cur}"]`);if(b){b.setAttribute('aria-expanded','true');b.after(co)}
 }
+for(const ev of['pointerover','pointerdown'])$('list').addEventListener(ev,e=>{const b=e.target.closest('[data-s]');if(b&&cur!==b.dataset.s){const s=b.dataset.s;ownP(s).catch(()=>{});fundData(s).catch(()=>{})}},{passive:true});
 const setHash=h=>{try{history.replaceState(null,'','#'+h)}catch(e){}};
 $('list').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const s=b.dataset.s;
   if(cur===s){cur='';place();return}
@@ -285,7 +288,7 @@ $('news').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(
 fetch('https://lukesully95.github.io/company-ownership-share/meta.json').then(r=>r.json()).then(m=>{const [y,mo,d]=m.updated.split('-');$('asof').textContent='Ranked by market value, the total worth of all its stock. Values last updated '+new Date(y,mo-1,d).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+'.'}).catch(()=>{});
 fetch('https://lukesully95.github.io/company-ownership-share/companies.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
   all=t.trim().split(/\r?\n/).slice(1).map(l=>{const m=l.match(/^([^,]*),(?:"((?:[^"]|"")*)"|([^,]*)),(.*)$/);if(!m)return null;const [e,v]=m[4].split(',');return {s:m[1],n:(m[2]??m[3]).replace(/""/g,'"'),e,v:+v||0}}).filter(Boolean);all.forEach((c,i)=>c.k=i+1);
-  $('q').placeholder=`Search ${all.length.toLocaleString('en-US')} companies`;route();setTimeout(()=>ownP().catch(()=>{}),1500);
+  $('q').placeholder=`Search ${all.length.toLocaleString('en-US')} companies`;route();
 }).catch(()=>{route();$('cnt').textContent='The full list didn\'t load. Refresh to try again.'});
 }
 </script>
