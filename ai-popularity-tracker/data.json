@@ -806,6 +806,43 @@
         "type": "company"
       }
     ],
+    "2026-11-07": [
+      {
+        "title": "Democrats plan wave of AI bills once they take Congress",
+        "source": "Reuters via West Hawaii Today",
+        "url": "https://www.westhawaiitoday.com/2026/11/07/nation-world-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress/",
+        "date": "Nov 7",
+        "type": "policy"
+      },
+      {
+        "title": "Report: US cleared Chinese firms with empty offices for Nvidia chips",
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/11/07/business/economy/nvidia-chips-chinese-firms.html",
+        "date": "Nov 7",
+        "type": "policy"
+      },
+      {
+        "title": "Eminem's publisher sues AI music generator Suno",
+        "source": "Detroit Free Press",
+        "url": "https://www.freep.com/story/entertainment/music/brian-mccollum/2026/11/07/eminem-publisher-suno-ai-lawsuit/92659897007/",
+        "date": "Nov 7",
+        "type": "company"
+      },
+      {
+        "title": "Meta's Dave Wehner to become CFO of AI startup Fireworks",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/07/dave-wehner-meta-fireworks-cfo.html",
+        "date": "Nov 7",
+        "type": "company"
+      },
+      {
+        "title": "Data center projects stall across Southeast Asia",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/nov/07/datacentres-southeast-asia",
+        "date": "Nov 7",
+        "type": "company"
+      }
+    ],
     "2026-11-08": [
       {
         "title": "Nvidia board opens independent probe into reports about Jensen Huang",
@@ -1218,6 +1255,34 @@
         "url": "https://aljazeera.com/news/2026/11/25/asias-stock-markets-dive-as-doubts-to-swirl-over-ai-boom",
         "date": "Nov 25",
         "type": "company"
+      },
+      {
+        "title": "ChatGPT merges Chat and Work limits, so heavy users may cap sooner",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+        "date": "Nov 25",
+        "type": "launch"
+      },
+      {
+        "title": "New York bans AI chatbot toys for five years",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
+        "date": "Nov 25",
+        "type": "policy"
+      },
+      {
+        "title": "State attorneys general fight Character.AI's sale of private chats",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+        "date": "Nov 25",
+        "type": "policy"
+      },
+      {
+        "title": "Chip curbs stall billions in Chinese data center loans",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-25/billions-in-data-center-deals-grind-to-halt-after-ai-chip-curbs",
+        "date": "Nov 25",
+        "type": "funding"
       }
     ],
     "2026-11-26": [
@@ -1234,6 +1299,27 @@
         "url": "https://www.foxnews.com/live-news/ai-news-iran-war-economy-china-11-25-26",
         "date": "Nov 26",
         "type": "company"
+      },
+      {
+        "title": "JPMorgan expects $450B in AI borrowing in 2027",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-25/jpmorgan-sees-450-billion-ai-debt-blitz-in-2027-before-plateau",
+        "date": "Nov 25",
+        "type": "funding"
+      },
+      {
+        "title": "Amazon and Meta reportedly discuss letting Muse agent shop Amazon",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+        "date": "Nov 25",
+        "type": "company"
+      },
+      {
+        "title": "ElevenLabs in early funding talks at $33B valuation",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-25/elevenlabs-in-early-talks-for-2027-funding-at-33-billion-value",
+        "date": "Nov 25",
+        "type": "funding"
       }
     ],
     "2026-11-27": [
@@ -1243,6 +1329,101 @@
         "url": "https://www.washingtonpost.com/technology/innovations/",
         "date": "Nov 27",
         "type": "policy"
+      },
+      {
+        "title": "OpenAI countersues Apple, alleging trade secret theft",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+        "date": "Nov 27",
+        "type": "company"
+      },
+      {
+        "title": "Japan outlines penalties in draft update to its AI law",
+        "source": "Nippon.com",
+        "url": "https://www.nippon.com/en/articles/-/58131",
+        "date": "Nov 27",
+        "type": "policy"
+      },
+      {
+        "title": "UK lawmakers ask Anthropic for unredacted METR safety report",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "date": "Nov 27",
+        "type": "policy"
+      }
+    ],
+    "2026-11-28": [
+      {
+        "title": "Anthropic denies Claude is trained to sabotage work",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "date": "Nov 28",
+        "type": "company"
+      },
+      {
+        "title": "AI booking bots cause chaos for UK restaurants",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+        "date": "Nov 28",
+        "type": "company"
+      },
+      {
+        "title": "AI data center boom drains US supply of skilled trades workers",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+        "date": "Nov 28",
+        "type": "company"
+      },
+      {
+        "title": "Musk says Google wants to rent more compute from SpaceX",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+        "date": "Nov 28",
+        "type": "company"
+      },
+      {
+        "title": "Sakana AI's CEO lays out plans for its homegrown models",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "date": "Nov 28",
+        "type": "launch"
+      }
+    ],
+    "2026-11-29": [
+      {
+        "title": "Samsung prepares to debut its first humanoid robot",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+        "date": "Nov 29",
+        "type": "launch"
+      },
+      {
+        "title": "Indian vibe-coding startup Rocket is shutting down",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "date": "Nov 29",
+        "type": "company"
+      },
+      {
+        "title": "Microchip Technology to spin off its data center business",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+        "date": "Nov 29",
+        "type": "company"
+      },
+      {
+        "title": "More people are asking chatbots for dating and life advice",
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+        "date": "Nov 29",
+        "type": "research"
+      },
+      {
+        "title": "Mathematicians look for meaning as AI solves more problems",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+        "date": "Nov 29",
+        "type": "research"
       }
     ],
     "2026-11-30": [
@@ -1266,6 +1447,43 @@
         "url": "https://cryptobriefing.com/retail-investors-pour-4b-into-nvidia-anthropic-shares-in-november/",
         "date": "Nov 30",
         "type": "company"
+      },
+      {
+        "title": "UK prime minister warns of huge risks from frontier AI",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/",
+        "date": "Nov 30",
+        "type": "policy"
+      },
+      {
+        "title": "FBI launches program to defend infrastructure from AI cyberattacks",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+        "date": "Nov 30",
+        "type": "policy"
+      }
+    ],
+    "2026-12-01": [
+      {
+        "title": "Anthropic delays its next model as Amodei calls for AI laws",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "date": "Nov 30",
+        "type": "company"
+      },
+      {
+        "title": "Nvidia tightens chip controls with new hires and tracking rules",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "date": "Nov 30",
+        "type": "company"
+      },
+      {
+        "title": "Mystery cryptography paper sparks panic in the AI world",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "date": "Nov 30",
+        "type": "research"
       }
     ],
     "2026-12-02": [
