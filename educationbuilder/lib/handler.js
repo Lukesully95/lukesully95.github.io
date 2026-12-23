@@ -5,8 +5,15 @@ const no=(code,say)=>Object.assign(new Error(code),{code,say});
 const SAY={rate_limited:'Too many people are using it right now. Wait a minute and try again.',day_limit:'The site has used up its free AI for today. Everything already built still opens. New plans and lessons work again tomorrow.',mine:"You've hit today's limit for one person. Everything already built still opens, and you can make more tomorrow.",
   bad:'The research came back incomplete, so nothing is shown. Try again.',slow:'That took too long. Try again.',no_key:"The site isn't finished setting up yet.",no_search:"Web search isn't switched on yet, and this site won't guess."};
 const STARTS=['Total beginner','Know the basics','Pretty advanced'],DAY_CALLS=90;
-const OK=/^(plans|courses|units|majors)\/[a-z0-9-]{3,190}$/;
+const OK=/^(plans|courses|units|majors|videos)\/[a-z0-9-]{3,190}$/;
 // store: {get(path)->object|null, set(path,object)}   schoolsText: ()->the schools.json text
+// A save code is the only way in to someone's progress: 80 random bits, stored only as a fingerprint.
+const CODE=/^[a-hjkmnp-z2-9]{16}$/,normCode=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('eb-save:'+s)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+const score=v=>Number.isFinite(+v)?Math.max(0,Math.min(100,Math.round(+v))):0;
+export function tidy(p){const o=Object.create(null);for(const [k,v] of Object.entries(p&&typeof p==='object'?p:{}).slice(0,300)){if(!/^[a-z0-9-]{3,150}$/.test(k)||!v||typeof v!=='object')continue;
+  const m=x=>Object.fromEntries(Object.entries(x&&typeof x==='object'?x:{}).filter(([i])=>/^\d{1,2}$/.test(i)).map(([i,s])=>[i,score(s)]));o[k]={ex:m(v.ex),qz:m(v.qz),pj:score(v.pj),at:+v.at||0,...(v.full===true?{full:true}:{})}}return o}
+export function merge(a,b){const o={...a};for(const k in b){const x=o[k],y=b[k];if(!x){o[k]=y;continue}const m=(p,q)=>{const r={...p};for(const i in q)r[i]=Math.max(r[i]||0,q[i]);return r};o[k]={ex:m(x.ex,y.ex),qz:m(x.qz,y.qz),pj:Math.max(x.pj,y.pj),at:Math.max(x.at,y.at),...(x.full||y.full?{full:true}:{})}}return o}
 export function makeHandler({env,store,seed,schoolsText,log=()=>{}}){
   const load=async p=>OK.test(p)?await store.get(p).catch(()=>null)||await seed(p).catch(()=>null):null;
   async function school(b){
@@ -20,6 +27,11 @@ export function makeHandler({env,store,seed,schoolsText,log=()=>{}}){
   const num=(v,n)=>{v=Math.floor(+v);if(!(v>=0&&v<n))throw no('bad_request');return v};
 
   const ops={
+    async sync(b){const c=normCode(b.code);if(!CODE.test(c))throw no('bad_code',"That code doesn't look right. It has 16 letters and numbers.");const k='prog/'+await sha(c),old=await store.get(k).catch(()=>{throw no('error')});
+      if(!old&&!b.make)throw no('bad_code',"No saved progress found for that code. Check it and try again.");const p=merge(tidy(old),tidy(b.prog));await store.set(k,p);return{prog:p}},
+    async videos(b,x){const c=await getCourse(b.ck),i=num(b.i,c.units.length),k='videos/'+c.q.ck+'-w'+(i+1);return await load(k)||x.save(k,await E.videos(x.ai,c,i))},
+    async report(b,x){const c=await getCourse(b.ck),i=num(b.i,c.units.length),k='units/'+c.q.ck+'-w'+(i+1),u=await load(k),l=clip(b.line,600);if(!u)throw no('gone','Open the unit again first.');
+      if(!E.hasLine(u,l))throw no('bad_request','Copy one full sentence from the lesson, exactly as it is written there.');const r=await E.recheckLine(x.ai,c,u,i,l);if(r.wrong){await x.save(k,u);r.unit=u}return r},
     async majors(b,x){const q={...await school(b),level:level(b)};if(!q.domain)throw no('bad_request');const k='majors/'+E.key(q.domain,70)+'-'+q.level+'-v2';
       return await load(k)||await x.save(k,await E.majors(x.ai,q))},
     async plan(b,x){const q={...await school(b),level:level(b),campus:plain(b.campus,50)},m=v=>plain(v,90);

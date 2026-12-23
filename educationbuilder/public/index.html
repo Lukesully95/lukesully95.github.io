@@ -29,7 +29,7 @@ nav .btn{padding:10px 16px;min-height:44px;font-size:14px;border-radius:10px;whi
 </style>
 <nav><div class="wrap">
   <a class="brand" href="#fordham-edu-marketing-bachelors"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x=".5" y=".5" width="39" height="39" rx="10" fill="#05070d" stroke="#22406e"/><path d="M11 21 20 12l9 9" fill="none" stroke="#7cc4ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 30 20 21l9 9" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>EducationBuilder <small>by 2x AI</small></a>
-  <a class="btn" href="mailto:lukechristophersullivan@gmail.com?subject=2x%20AI">Contact 2x</a>
+  <span class="navr"><button class="btn alt" id="svb">Save my progress</button><a class="btn" href="mailto:lukechristophersullivan@gmail.com?subject=2x%20AI">Contact 2x</a></span>
 </div></nav>
 
 <style>
@@ -119,9 +119,14 @@ fieldset{border:0;padding:0;margin:0 0 26px}legend{font-weight:600;padding:0;mar
 .uns{display:inline-block;border:1px solid var(--core);color:var(--core);border-radius:6px;padding:0 6px;font-size:13px;line-height:1.5;white-space:nowrap}
 .done{color:var(--elective);font-weight:600}.c.ok b::after{content:" Passed";color:var(--elective);font-size:13px}
 @media(max-width:860px){.course{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static}}
+dialog{background:var(--deep);color:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;max-width:min(460px,calc(100vw - 32px))}dialog::backdrop{background:rgba(2,6,16,.75)}dialog h2{font-size:26px}dialog p{color:var(--soft);margin:12px 0}dialog label{display:block;margin-top:22px;color:var(--mute);font-size:14px}dialog input{width:100%;background:var(--card);color:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:16px;margin:6px 0 12px}
+.code{font:700 22px ui-monospace,Menlo,monospace;color:var(--sky)!important;overflow-wrap:anywhere}.x2{background:none;border:0;color:var(--mute);text-decoration:underline;min-height:44px;padding:0;display:block}.navr{display:flex;gap:10px;align-items:center}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}.vids b,.vids small{display:block;font-size:14px;margin-top:6px;overflow-wrap:anywhere}.vids small{color:var(--mute);margin-top:2px}.vid{position:relative;display:block;width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#12295a}.vid img{width:100%;height:100%;object-fit:cover;display:block}.vid i{position:absolute;inset:0;margin:auto;width:52px;height:52px;border-radius:50%;background:rgba(5,7,13,.8);color:#fff;display:grid;place-items:center;font-style:normal}.vids iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+@media(max-width:560px){.navr a{display:none}}dialog .btn{margin:0 6px 8px 0}
 footer{border-top:1px solid var(--line);background:var(--deep);color:var(--mute);font-size:14px;padding:26px 0}footer p{max-width:80ch;margin-bottom:8px}
 </style>
-<footer><div class="wrap"><p>Requirements change every year and depend on when you start. Confirm your plan with your school's advisor before you register.</p><p>2x AI is independent and isn't affiliated with any school listed here. Made by 2x AI, lukechristophersullivan@gmail.com.</p></div></footer>
+<dialog id="sv" aria-label="Save your progress"></dialog>
+<footer><div class="wrap"><p>Lessons are written and checked by AI, and it can still be wrong. If something looks off, use the box at the bottom of the lesson.</p><p>Requirements change every year and depend on when you start. Confirm your plan with your school's advisor before you register.</p><p>2x AI is independent and isn't affiliated with any school listed here. Made by 2x AI, lukechristophersullivan@gmail.com.</p></div></footer>
 
 <script>
 {
@@ -272,7 +277,7 @@ const PASS=80,LVL={"bachelors":'college undergraduate',masters:"master's student
 const ls={get:k=>{try{return JSON.parse(localStorage.getItem('2x:'+k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem('2x:'+k,JSON.stringify(v))}catch(e){}}};
 const courses={},units={},checks={};let prog=ls.get('prog2')||{},view=null;
 const P=ck=>prog[ck]??={ex:{},qz:{},pj:0,at:0};
-const saveProg=ck=>{P(ck).at=Date.now();ls.set('prog2',prog)};
+const saveProg=ck=>{P(ck).at=Date.now();ls.set('prog2',prog);syncSoon()};
 async function getCourse(ck){if(courses[ck])return courses[ck];let c=ls.get('c:'+ck);if(c?.v!==2)c=await load('courses/'+ck);if(c?.v!==2)return;c.units.forEach(u=>u.title=u.title.replace(/^(unit\s*)?\d+[.:)]\s*/i,''));return courses[ck]=c}
 const total=c=>c.units.length+1,passed=(ck,c)=>c.units.filter((_,i)=>P(ck).qz[i]>=PASS).length+(P(ck).pj>=70?1:0);
 const complete=ck=>P(ck).full===true;
@@ -298,6 +303,18 @@ async function openCourse(q){
   }catch(e){if(cur!==h)return;$('out').innerHTML=`${backTo(q)}<div class="wait"><h2>That course didn't build</h2><p>${esc(why(e))}</p><button class="btn" id="again">Try again</button></div>`;$('again').onclick=()=>openCourse(q)}
 }
 const open_=(ck,i)=>i===0||P(ck).qz[i-1]>=PASS;
+/* ---- college credit: exams a school may accept. Names and links from clep.collegeboard.org ---- */
+const CLEP=[[/micro-?economics/i,'Principles of Microeconomics'],[/macro-?economics/i,'Principles of Macroeconomics'],[/(principles|introduct\w*|fundamentals) (of|to) marketing|marketing principles/i,'Principles of Marketing'],[/(principles|introduct\w*|fundamentals) (of|to) management|management principles/i,'Principles of Management'],[/financial accounting/i,'Financial Accounting'],[/business law|legal framework of business|legal environment of business/i,'Introductory Business Law'],[/information systems/i,'Information Systems'],
+[/(introduct\w*|general|principles).*psychology/i,'Introductory Psychology'],[/educational psychology/i,'Introduction to Educational Psychology'],[/human growth|lifespan development|human development/i,'Human Growth and Development'],[/(introduct\w*|general|principles).*sociology/i,'Introductory Sociology'],[/american government/i,'American Government'],
+[/college algebra/i,'College Algebra'],[/pre-?calculus/i,'Precalculus'],[/^calculus( i| 1)?$/i,'Calculus'],[/(general|introduct\w*|principles of) biology/i,'Biology'],[/general chemistry/i,'Chemistry'],[/american literature/i,'American Literature'],[/(english|british) literature/i,'English Literature'],[/(college|english) composition|^composition( i| 1| ii| 2)?$|first-year writing/i,'College Composition'],
+[/(elementary|beginning|introduct\w*).*spanish|^spanish (i|ii|1|2)$/i,'Spanish Language: Levels 1 and 2'],[/(elementary|beginning|introduct\w*).*french|^french (i|ii|1|2)$/i,'French Language: Levels 1 and 2'],[/(elementary|beginning|introduct\w*).*german|^german (i|ii|1|2)$/i,'German Language: Levels 1 and 2']];
+const creditBox=c=>{const e=CLEP.find(x=>x[0].test(c.q.title))?.[1]||CLEP.find(x=>x[0].test(c.title))?.[1];
+  return `<div class="box"><h3>Get real college credit</h3><p>This site isn't a college, so finishing here doesn't give you credit by itself. ${e?`But there's a national exam on this subject that many colleges give credit for: <b>${esc(e)}</b>, from CLEP. Learn it here, then take the exam.`:'Many colleges let you test out of a class. Ask the registrar about "credit by exam".'}</p><p>${e?'Before you pay for it, ask':'Ask'} ${c.q.cls?esc(c.q.school):'your school'} ${e?'if it accepts this exam and what score you need. ':'what it accepts for this class. '}<a href="https://clep.collegeboard.org/clep-exams" target="_blank" rel="noopener">See the CLEP exams</a></p></div>`};
+function certificate(c){const n=(prompt2()||'').trim();if(!n)return;const v=document.createElement('canvas');v.width=1600;v.height=1130;const x=v.getContext('2d'),T=(t,y,f,k)=>{x.font=f;x.fillStyle=k;let s=t;while(x.measureText(s).width>1360&&s.length>9)s=s.slice(0,-4).trimEnd()+'...';x.fillText(s,800,y)};
+  x.fillStyle='#05070d';x.fillRect(0,0,1600,1130);x.strokeStyle='#3b82f6';x.lineWidth=6;x.strokeRect(50,50,1500,1030);x.lineCap=x.lineJoin='round';x.lineWidth=16;for(const [y,k] of [[190,'#7cc4ff'],[225,'#3b82f6']]){x.strokeStyle=k;x.beginPath();x.moveTo(762,y);x.lineTo(800,y-38);x.lineTo(838,y);x.stroke()}
+  x.textAlign='center';T('Certificate of completion',350,'700 66px Sora,sans-serif','#fff');T(n,520,'700 84px Sora,sans-serif','#7cc4ff');T('passed every quiz and the final project in',610,'34px Inter,sans-serif','#c9dcf7');T(c.title,700,'600 48px Sora,sans-serif','#fff');T(new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}),810,'32px Inter,sans-serif','#c9dcf7');T('EducationBuilder by 2x AI',930,'600 34px Sora,sans-serif','#fff');T('Graded by AI. This is not college credit or a degree.',985,'26px Inter,sans-serif','#9db8de');
+  const a=document.createElement('a');a.download='certificate.png';a.href=v.toDataURL('image/png');a.click()}
+const prompt2=()=>$('cn')?.value;
 function drawCourse(){
   const ck=view.ck,c=courses[ck],p=P(ck),n=passed(ck,c),N=c.units.length,next=c.units.findIndex((_,i)=>!(p.qz[i]>=PASS));
   if(n===total(c)&&!p.full){p.full=true;saveProg(ck)}
@@ -308,13 +325,15 @@ function drawCourse(){
   <button data-u="${N}" class="${p.pj>=70?'ok':''}" ${view.u===N?'aria-current="true"':''} ${open_(ck,N)?'':'disabled title="Pass every quiz to unlock it"'}><i>${p.pj>=70?'✓':'★'}</i><span>Final project</span></button></div>
   <div class="les" id="les"></div></div>`;
   if(view.u<0){
-    $('les').innerHTML=`${p.full?'<p class="done">You passed every quiz and the final project. This course is done.</p>':''}${md(c.intro)}
+    $('les').innerHTML=`${p.full?'<p class="done">You passed every quiz and the final project. This course is done.</p><div class="box" style="margin:0 0 26px"><h3>Your certificate</h3><label for="cn" class="meta">Name to put on it</label><input id="cn" maxlength="60" style="display:block;width:100%;background:var(--deep);color:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:16px;margin:6px 0 12px"><button class="btn" id="cb">Download it</button></div>':''}${md(c.intro)}
     ${c.outcomes.length?`<h3>What you'll be able to do</h3><ul>${c.outcomes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
     <h3>How it works</h3><p>${c.audited?'The units were compared with real syllabi and textbooks to catch missing topics. ':''}Every unit has a lesson, a teacher you can ask anything, an exercise you write out and get graded on, and a quiz. You need ${PASS}% on the quiz to unlock the next unit. The final project opens after the last one.</p>
     <button class="btn" id="start_">${n?(next<0?'Go to the final project':'Keep going'):'Start unit 1'}</button>
     <h3>Final project: ${esc(c.project.title)}</h3>${md(c.project.brief)}
+    ${creditBox(c)}
     ${c.sources.length?`<h3>Built from</h3><ul>${c.sources.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('')}</ul>`:''}
     <p class="note">Written and graded by AI${c.q.cls?", and not the professor's actual syllabus":''}. If something looks wrong, check it against the links.</p>`;
+    if($('cb'))$('cb').onclick=()=>certificate(c);
     $('start_').onclick=()=>go(next<0?N:next);
   }else if(view.u===N)drawProject();else drawUnit(view.u);
 }
@@ -329,13 +348,30 @@ async function getUnit(ck,i){
 function ready(ck,i,again){const k=ck+'-w'+(i+1),u=units[k];if(u.ok&&u.fc&&!again)return Promise.resolve();
   return checks[k]??=(async()=>{if(again)u.quiz=(await api('quiz',{ck,i})).quiz;else Object.assign(u,await api('check',{ck,i},'units/'+k));ls.set('u:'+k,u)})().finally(()=>delete checks[k])}
 
+// Three real videos for the unit, each loaded only when someone presses play
+async function videoBox(i){const ck=view.ck,c=courses[ck],k=ck+'-w'+(i+1),el=$('vdb'),find='https://www.youtube.com/results?search_query='+encodeURIComponent(c.units[i].title+' '+(c.q.cls?c.q.title:c.title));
+  const more=`<p class="meta"><a href="${esc(find)}" target="_blank" rel="noopener">Find more on YouTube</a></p>`;el.innerHTML='<h3>Watch it</h3><p>Finding good videos for this unit.</p><div class="load"></div>';
+  let v=vid[k];if(!v)try{v=vid[k]=await (vidP[k]??=api('videos',{ck,i},'videos/'+k).finally(()=>delete vidP[k]))}catch(e){v={list:[]}}
+  if(!el.isConnected)return;
+  el.innerHTML='<h3>Watch it</h3>'+(v.list.length?`<div class="vids">${v.list.map(x=>`<div><button class="vid" data-v="${esc(x.v)}" aria-label="Play ${esc(x.t)}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(x.v)}/mqdefault.jpg"><i>▶</i></button><b>${esc(x.t)}</b><small>${esc(x.by)}</small></div>`).join('')}</div><p class="meta">Picked by AI from YouTube. They aren't made by this site.</p>`:"<p>No video checked out for this unit yet.</p>")+more;
+  el.querySelectorAll('.vid').forEach(b=>b.onclick=()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1';f.title=b.getAttribute('aria-label').slice(5);f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';b.replaceWith(f)})}
+const vid={},vidP={};
+function reportBox(i,u,text){const ck=view.ck,el=$('rpb');el.innerHTML=`<h3>Something look wrong?</h3><p>Paste the sentence. It gets checked again against good sources, and if it's wrong it's fixed for everyone.</p><label for="rl" class="meta">The sentence from the lesson</label><textarea id="rl" maxlength="600" style="min-height:80px"></textarea><button class="btn">Check it</button><div class="fb" hidden aria-live="polite"></div>`;
+  const b=el.querySelector('.btn'),f=el.querySelector('.fb');b.onclick=async()=>{const s=$('rl').value.replace(/\s*not confirmed\s*$/,'').trim();if(!s)return;f.hidden=false;
+    const strip=t=>t.replace(/\*\*|`/g,'').replace(/\s+/g,' ').trim(),all=[...u.sections.map(x=>x.body),...u.ideas.map(x=>x[1]),...u.mis],flat=strip(s);
+    // The page shows no ** marks, so match what they copied back to the raw line
+    let line=all.some(t=>t.includes(s))?s:'';if(!line)for(const t of all){const q=t.split(/\n+|(?<=[.!?])\s+/).find(z=>strip(z).replace(/^- /,'')===flat);if(q){line=q.trim();break}}
+    if(!line){f.textContent='Copy one full sentence from the lesson, exactly as it is written there.';return}
+    b.disabled=true;f.textContent='Checking it against good sources. This can take a minute.';
+    try{const r=await api('report',{ck,i,line});f.innerHTML=`<p><b>${r.wrong?'You were right. It has been fixed for everyone.':'It holds up.'}</b> ${esc(r.why)}</p>${r.src.map(x=>`<p class="meta"><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></p>`).join('')}`;
+      if(r.unit){Object.assign(u,{sections:r.unit.sections,ideas:r.unit.ideas,mis:r.unit.mis,unsure:r.unit.unsure,fixed:r.unit.fixed});ls.set('u:'+ck+'-w'+(i+1),u);if(view.ck===ck&&view.u===i&&$('txt'))text()}}catch(e){f.textContent=why(e)}b.disabled=false}}
 async function drawUnit(i){
   const ck=view.ck,c=courses[ck],here=()=>view.ck===ck&&view.u===i&&cur==='course-'+ck&&$('les');
   if(!units[ck+'-w'+(i+1)])$('les').innerHTML=spin('Writing unit '+(i+1)+': '+c.units[i].title,'Checking facts and writing the full lesson. This can take a minute or two.');
   let u;try{u=await getUnit(ck,i)}catch(e){if(here()){$('les').innerHTML=`<p>${esc(why(e))}</p><button class="btn" id="again">Try again</button>`;$('again').onclick=()=>drawUnit(i)}return}
   if(!here())return;
   $('les').innerHTML=`<p class="meta">Unit ${i+1} of ${c.units.length}</p><h2>${esc(c.units[i].title)}</h2><p>${esc(c.units[i].goal)}</p><p class="meta" id="fc"></p><div id="txt"></div>
-  <div class="box" id="tcb"></div><div class="box" id="exb"></div><div class="box" id="qzb"></div>
+  <div class="box" id="vdb"></div><div class="box" id="tcb"></div><div class="box" id="exb"></div><div class="box" id="qzb"></div><div class="box" id="rpb"></div>
   ${u.sources.length?`<h3>Go deeper</h3><ul>${u.sources.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('')}</ul>`:''}`;
   const mk=t=>{for(const q of u.unsure||[])t=t.replace(q,()=>q+' [[?]]');return t},tag=h=>h.replaceAll('[[?]]','<span class="uns">not confirmed</span>');
   const text=()=>{$('fc').textContent=u.fc?(u.fixed?`Fact-checked by AI ${u.fc>1?u.fc+' times':'once'}. ${u.fixed} ${u.fixed===1?'line was':'lines were'} corrected.`:'Fact-checked by AI. Nothing needed fixing.')+(u.unsure?.length?` ${u.unsure.length} ${u.unsure.length===1?"claim it couldn't back up is":"claims it couldn't back up are"} marked.`:''):'Fact-check running. You can start reading, and anything wrong gets corrected here.';
@@ -343,7 +379,7 @@ async function drawUnit(i){
   ${u.ex?`<div class="box"><h3>Worked example</h3>${md(u.ex.p)}<ol>${u.ex.s.map(x=>`<li>${md(x.replace(/^\s*(step\s*)?\d+[.):]\s*/i,''))}</li>`).join('')}</ol>${md('**Answer:** '+u.ex.a)}</div>`:''}
   ${u.ideas.length?`<h3>Key ideas</h3><dl>${u.ideas.map(x=>`<dt>${esc(x[0])}</dt><dd>${tag(esc(mk(x[1])))}</dd>`).join('')}</dl>`:''}
   ${u.mis.length?`<h3>Mistakes to avoid</h3><ul>${u.mis.map(x=>`<li>${tag(md(mk(x)))}</li>`).join('')}</ul>`:''}`};text();
-  teacher(i,u,text);
+  videoBox(i);teacher(i,u,text);reportBox(i,u,text);
   grader($('exb'),{h:'Exercise',body:md(u.task),draft:ck+'-e'+i,min:40,score:P(ck).ex[i],need:60,button:'Grade my work',
     send:t=>api('grade',{ck,i,t}),
     on:v=>{if(v>=60){P(ck).ex[i]=v;saveProg(ck);if(here())quizBox(i)}}});
@@ -394,6 +430,21 @@ function drawProject(){
     send:t=>api('grade',{ck,i:'p',t}),
     on:v=>{if(v>=70){P(ck).pj=Math.max(v,P(ck).pj);if(passed(ck,c)===total(c))P(ck).full=true;saveProg(ck);const m=document.querySelector(`.toc [data-u="${c.units.length}"]`);m?.classList.add('ok')}}});
 }
+
+/* ---- save code: the same progress on any device, with no email or password ---- */
+const showCode=c=>c.match(/.{4}/g).join('-');let syncT=0,myCode=ls.get('code')||'';
+const putProg=p=>{for(const k in p)prog[k]=p[k];ls.set('prog2',prog)};
+async function syncNow(code=myCode,make=false){if(!code)return;const r=await api('sync',{code,make,prog});putProg(r.prog);return r}
+const syncSoon=()=>{if(!myCode)return;clearTimeout(syncT);syncT=setTimeout(()=>syncNow().catch(()=>{}),1500)};
+const again_=()=>{if(plans[cur]&&$('deg'))marks(cur);else if(view&&cur==='course-'+view.ck&&view.u<0&&courses[view.ck])drawCourse()};
+function drawSave(msg=''){const e=$('sv');e.innerHTML=`<h2>Save your progress</h2>${myCode?`<p>This is your save code. Type it in on any other device to pick up where you left off.</p><p class="code">${showCode(myCode)}</p><p>Keep it somewhere safe. Anyone with it can open your progress, and it can't be recovered if you lose it.</p><button class="btn" id="sc">Copy the code</button> <button class="btn alt" id="so">Stop saving on this device</button>`:`<p>Get a code and your progress follows you to any phone or computer. No email or password.</p><button class="btn" id="sn">Get my save code</button><label for="si">Already have a code?</label><input id="si" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="xxxx-xxxx-xxxx-xxxx"><button class="btn alt" id="su">Open my progress</button>`}<p id="sm" aria-live="polite">${esc(msg)}</p><button class="x2" id="sx">Close</button>`;
+  $('sx').onclick=()=>e.close();const run=async(b,f)=>{b.disabled=true;$('sm').textContent='One second.';try{await f()}catch(x){b.disabled=false;$('sm').textContent=why(x)}};
+  if($('sc'))$('sc').onclick=async()=>{try{await navigator.clipboard.writeText(showCode(myCode));$('sm').textContent='Copied.'}catch(x){$('sm').textContent="Couldn't copy. Write it down instead."}};
+  if($('so'))$('so').onclick=()=>{myCode='';ls.set('code','');drawSave('Your progress is still on this device, and your code still works.')};
+  if($('sn'))$('sn').onclick=ev=>run(ev.target,async()=>{const A='abcdefghjkmnpqrstuvwxyz23456789',r=[];while(r.length<16)for(const x of crypto.getRandomValues(new Uint8Array(32)))if(x<A.length*8&&r.length<16)r.push(A[x%A.length]);const c=r.join('');await syncNow(c,true);myCode=c;ls.set('code',c);drawSave('Saved.')});
+  if($('su'))$('su').onclick=ev=>run(ev.target,async()=>{const c=$('si').value.toLowerCase().replace(/[^a-z0-9]/g,'');await syncNow(c);myCode=c;ls.set('code',c);again_();drawSave('Your progress is here.')})}
+$('svb').onclick=()=>{drawSave();$('sv').showModal()};
+if(myCode)syncNow().then(again_).catch(()=>{});
 
 /* ---- pickers ---- */
 function combo(inp,box,find,pick){
