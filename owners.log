@@ -1,0 +1,11 @@
+companies 200 matched to SEC 200
+filings needed 1224 to fetch 1224
+200 28 s
+400 56 s
+600 84 s
+800 112 s
+1000 140 s
+1200 168 s
+1224 172 s
+errors []
+{'kept older': 222, 'under 5': 138, 'other issuer': 387, 'zero': 152, 'kept structured': 328, 'no numbers': 4} | companies with owners 192 | none reported 8 | top 60 covered 58
