@@ -3334,7 +3334,6 @@ HTZ,"Hertz Global Holdings, Inc",NASDAQ,353247712
 FBYD,"Falcon's Beyond Global, Inc.",NASDAQ,352955744
 HYAC,Haymaker Acquisition Corp V,NYSE,352906240
 TLNC,Talon Capital Corp.,NASDAQ,352362240
-PIII,P3 Health Partners Inc.,NASDAQ,352309248
 SORN,Soren Acquisition Corp.,NASDAQ,352199488
 EVN,Eaton Vance Municipal Income Trust,NYSE,352119744
 JXG,JX Luxventure Group Inc.,NASDAQ,351679328
@@ -4189,7 +4188,6 @@ MHF,"Western Asset Municipal High Income Fund, Inc.",NYSE,129342656
 FWAC,Futurewave Acquisition Corporation,NASDAQ,129292504
 FXAC,FortuneX Acquisition Corporation,NASDAQ,129098320
 GLQ,Clough Global Equity Fund Clough Global Equity Fund,NYSE American,128918264
-QNME,"Quanome Technologies, Inc.",NASDAQ,128621888
 SUPA,"Superplanet, Inc.",NASDAQ,128601648
 JRVR,"James River Group Holdings, Inc.",NASDAQ,128572328
 OPHC,"OptimumBank Holdings, Inc.",NYSE American,128410096
@@ -4433,7 +4431,6 @@ VSA,VisionSys AI Inc.,NASDAQ,85096168
 ATOM,Atomera Incorporated,NASDAQ,85006400
 MGN,Megan Holdings Limited,NASDAQ,84900512
 IPHA,Innate Pharma S.A.,NASDAQ,84892264
-OLB,"The OLB Group, Inc.",NASDAQ,84861992
 MGLD,"The Marygold Companies, Inc.",NYSE American,84761848
 BARK,"BARK, Inc.",NYSE,84621744
 UYSC,UY Scuti Acquisition Corp.,NASDAQ,84548160
@@ -4651,7 +4648,6 @@ RIBB,Ribbon Acquisition Corp,NASDAQ,55794220
 VIVO,VivoPower PLC,NASDAQ,55704596
 YIBO,Planet Image International Limited,NASDAQ,55680168
 ZJK,"ZJK Industrial Co., Ltd.",NASDAQ,55516532
-CDT,CDT Equity Inc.,NASDAQ,55359916
 PXS,Pyxis Tankers Inc.,NASDAQ,55291488
 SERA,"Sera Prognostics, Inc.",NASDAQ,55280076
 GOSS,"Gossamer Bio, Inc.",NASDAQ,55047512
@@ -5388,6 +5384,7 @@ MTVA,MetaVia Inc.,NASDAQ,6405841
 ATCX,Atlas Critical Minerals Corporation,NASDAQ,6405003
 LIMN,"Liminatus Pharma, Inc.",NASDAQ,6379168
 HUDI,"Huadi International Group Co., Ltd.",NASDAQ,6358967
+PIII,P3 Health Partners Inc.,NASDAQ,6344654
 EXYN,"Exyn Technologies, Inc.",NASDAQ,6312260
 UPC,Universe Pharmaceuticals Inc,NASDAQ,6280487
 HAIN,"The Hain Celestial Group, Inc.",NASDAQ,6246000
@@ -5514,6 +5511,7 @@ PDC,Perpetuals.com Ltd,NASDAQ,3716275
 SILO,"Silo Pharma, Inc.",NASDAQ,3708822
 IBG,Innovation Beverage Group Limited,NASDAQ,3707728
 NIXX,"Nixxy, Inc.",NASDAQ,3658000
+OLB,"The OLB Group, Inc.",NASDAQ,3653433
 CXAI,CXApp Inc.,NASDAQ,3646196
 NIKI,"Niki BioSolutions, Inc.",NASDAQ,3639108
 HKPD,"Cellyan Biotechnology Co., Ltd",NASDAQ,3637211
@@ -5595,6 +5593,7 @@ BTTC,Black Titan Corp,NASDAQ,2597200
 IVF,"INVO Fertility, Inc.",NASDAQ,2564649
 IVDA,"Iveda Solutions, Inc.",NASDAQ,2550755
 GELS,Gelteq Limited,NASDAQ,2546759
+QNME,"Quanome Technologies, Inc.",NASDAQ,2519397
 INAB,"IN8bio, Inc.",NASDAQ,2518332
 UPLD,"Upland Software, Inc.",NASDAQ,2513950
 SCNX,"Scienture Holdings, Inc.",NASDAQ,2503134
@@ -5746,6 +5745,7 @@ SCNI,Scinai Immunotherapeutics Ltd.,NASDAQ,828583
 RUBI,Rubico Inc.,NASDAQ,815793
 SXTP,"60 Degrees Pharmaceuticals, Inc.",NASDAQ,787988
 FCHL,Fitness Champs Holdings Limited,NASDAQ,783350
+CDT,CDT Equity Inc.,NASDAQ,779139
 RDGT,"Ridgetech, Inc.",NASDAQ,777463
 DCX,Digital Currency X Technology Inc.,NASDAQ,765511
 ABTS,Abits Group Inc,NASDAQ,750980
