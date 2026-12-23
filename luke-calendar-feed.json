@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:50:05+00:00",
+"updated": "2026-12-23T00:48:57+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-20",
@@ -10737,6 +10737,15 @@
 "gid": "1dqjgd210v6id3of332lupq7gk_20261227T200000Z"
 },
 {
+"date": "2026-12-27",
+"time": "16:30",
+"endTime": "17:00",
+"title": "DEADLINE: Catrice TikTok Shop & Social Commerce Intern application (5pm, optional)",
+"category": "Personal",
+"src": "gcal",
+"gid": "083lv50i27gtjtbdolavo0qkh8"
+},
+{
 "date": "2026-12-28",
 "time": "06:00",
 "endTime": "07:00",
@@ -11464,6 +11473,16 @@
 "category": "Health",
 "src": "gcal",
 "gid": "bl5rqdtqosumq65cf69maa9i94_20270117T140000Z"
+},
+{
+"date": "2027-01-17",
+"time": "10:00",
+"endTime": "11:00",
+"title": "Fordham move-in for returning students (McMahon Hall)",
+"category": "School",
+"src": "gcal",
+"gid": "ulcagg5mv8s7bckhoj97jvklns",
+"location": "McMahon Hall, Fordham Lincoln Center"
 },
 {
 "date": "2027-01-17",
