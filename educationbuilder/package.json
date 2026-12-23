@@ -1,1 +1,1 @@
-{"name":"educationbuilder","private":true,"type":"module","dependencies":{"@netlify/blobs":"^11.1.0"}}
+{"name":"educationbuilder","private":true,"type":"module","scripts":{"deploy":"wrangler deploy"},"devDependencies":{"wrangler":"^4.45.0"},"dependencies":{"@netlify/blobs":"^11.1.0"}}

@@ -11,6 +11,7 @@ const nice=u=>{try{const x=new URL(u),h=x.hostname.replace(/^www\./,''),p=x.path
 async function real(u){if(!/vertexaisearch|grounding-api-redirect/.test(u))return u;try{const r=await fetch(u,{redirect:'manual',signal:AbortSignal.timeout(6000)});r.body?.cancel?.();return r.headers.get('location')||''}catch(e){return''}}
 export function makeAI(env,{onCall=()=>{},log=()=>{}}={}){
   const SEARCH=[env('SEARCH_MODEL'),'gemini-2.5-flash-lite','gemini-3.5-flash-lite'].filter(Boolean),WRITE=[env('WRITE_MODEL'),'gemini-3.8-flash','gemini-3.5-flash-lite','gemini-flash-lite-latest'].filter(Boolean);
+  const skip={};let left=22; // search links we may still follow in this request
   async function one(model,q,search,opt){
     const old=model.includes('2.5'),cfg={temperature:search?.3:.4,maxOutputTokens:48000};
     if(opt.think)cfg.thinkingConfig=old?{thinkingBudget:4096}:{thinkingLevel:'medium'};
@@ -23,23 +24,24 @@ export function makeAI(env,{onCall=()=>{},log=()=>{}}={}){
     if(!getKey(env))throw err('no_key');
     let last;
     for(const model of search?SEARCH:WRITE){
-      const opt={think:true,pages:search};
+      const opt={think:!skip[model+'t'],pages:search&&!skip[model+'p']};if(skip[model+(search?'s':'w')])continue;
       for(let n=0;n<4;n++){
         let r;try{r=await one(model,q,search,opt)}catch(e){last=err('slow');log(model,'timeout or network',e?.name);break}
         if(r.ok){const d=await r.json(),c=d.candidates?.[0]||{};const text=(c.content?.parts||[]).filter(p=>!p.thought).map(p=>p.text||'').join('');
-          const g=c.groundingMetadata,raw=[...(g?.groundingChunks||[]).map(x=>x.web?.uri),...(c.urlContextMetadata?.urlMetadata||[]).filter(x=>/SUCCESS/.test(x.urlRetrievalStatus||'')).map(x=>x.retrievedUrl)].filter(Boolean).slice(0,24);
+          const g=c.groundingMetadata,raw=[...(g?.groundingChunks||[]).map(x=>x.web?.uri),...(c.urlContextMetadata?.urlMetadata||[]).filter(x=>/SUCCESS/.test(x.urlRetrievalStatus||'')).map(x=>x.retrievedUrl)].filter(Boolean).slice(0,10).filter(u=>!/vertexaisearch|grounding-api-redirect/.test(u)||left-->0);
           const urls=[...new Set((await Promise.all(raw.map(real))).filter(u=>/^https:\/\//.test(u)))];
           log(model,search?'search':'write','finish',c.finishReason,'chars',text.length,'sources',urls.length,'queries',g?.webSearchQueries?.length||0);
           return{text,cut:c.finishReason==='MAX_TOKENS',src:urls.map(u=>({t:nice(u),u})),model}}
         let e={};try{e=(await r.json()).error||{}}catch(x){}
         const m=String(e.message||'').slice(0,220);log(model,r.status,e.status||'',m);
         last=err(r.status===429?(/per ?day|PerDay|daily/i.test(JSON.stringify(e))?'day_limit':search&&/grounding|search/i.test(m)?'no_search':'rate_limited'):r.status===404?'no_model':'ai_'+r.status);last.detail=model+' '+r.status+' '+m;
-        if(r.status===400&&opt.pages){opt.pages=false;continue}
-        if(r.status===400&&opt.think){opt.think=false;continue}
+        if(r.status===400&&opt.pages){opt.pages=false;skip[model+'p']=1;continue}
+        if(r.status===400&&opt.think){opt.think=false;skip[model+'t']=1;continue}
         if([500,503].includes(r.status)&&n<2){await new Promise(z=>setTimeout(z,2500*(n+1)));continue}
+        if([404,429].includes(r.status))skip[model+(search?'s':'w')]=1;
         break}
     }
-    throw last}
+    throw last||err('rate_limited')}
   return async function ai(q,search=true){
     await onCall();let last;
     for(let n=0;n<2;n++){
