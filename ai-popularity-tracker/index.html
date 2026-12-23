@@ -4,11 +4,7 @@
 <meta property="og:title" content="AI Popularity Tracker"><meta property="og:description" content="25 of the most-used AI chatbots, ranked by the latest reported users. Refreshed every morning.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://ai-popularity-tracker.netlify.app/"><meta property="og:image" content="https://ai-popularity-tracker.netlify.app/og2.jpg?v=202612230442"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI Popularity Tracker"><meta name="twitter:image" content="https://ai-popularity-tracker.netlify.app/og2.jpg?v=202612230442">
-<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.morewrap{display:flex; justify-content:center; margin:14px 0 0}
-.morewrap[hidden]{display:none}
-.morewrap button{font:600 14px var(--f-body); color:var(--fg); background:var(--panel); border:1px solid currentColor; border-radius:10px; padding:11px 22px; cursor:pointer}
-.morewrap button:hover{background:var(--panel-2)}
-</style></head><body>
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2305070d'/%3E%3Cpath d='M22 62 L50 36 L78 62' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M22 84 L50 58 L78 84' fill='none' stroke='%233b82f6' stroke-width='11' stroke-linecap='round' stroke-linejoin='round' opacity='.45'/%3E%3Cpath d='M22 40 L50 14 L78 40' fill='none' stroke='%237cc4ff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="alternate icon" type="image/png" sizes="64x64" href="/icon-2x.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -221,14 +217,13 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radi
 
   <section class="board" aria-labelledby="bh">
     <div class="board-head">
-      <h2 id="bh">Top chatbots</h2>
+      <h2 id="bh">Top 25</h2>
       <div class="ptabs" role="tablist" aria-label="Change period"><button data-p="day">Day</button><button data-p="week">Week</button><button data-p="month" aria-selected="true">Month</button><button data-p="year">Year</button></div>
     </div>
     <div class="cols"><span>Rank</span><span>Chatbot</span><span>Reach</span><span class="r">Users · <span id="pcol">month</span></span></div>
     <div id="rows"><div class="empty"><b>Pulling the latest numbers</b>The leaderboard fills in as soon as the data loads.</div></div>
   </section>
 
-  <div class="morewrap" id="morewrap" hidden><button type="button" id="more" aria-expanded="false" aria-controls="rows"></button></div>
 
 
   <section aria-labelledby="sh">
@@ -254,7 +249,6 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radi
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const TOP = 10;
-  let SHOWALL = false;
 
   function fmt(n){
     if (!isFinite(n)) return "—";
@@ -393,7 +387,7 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radi
     `;
 
     // rows
-    $("#rows").innerHTML = (SHOWALL ? bots : top).map(b => {
+    $("#rows").innerHTML = bots.map(b => {
       let mv;
       if (!isFinite(b.prevRank)) mv = `<span class="mv flat">—</span>`;
       else if (b.prevRank >= 99) mv = `<span class="mv new">NEW</span>`;
@@ -418,18 +412,10 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radi
       </div>`;
     }).join("");
 
-    // show all / top 10 only
-    $("#morewrap").hidden = !rest.length;
-    $("#more").textContent = SHOWALL ? "Show top 10 only" : `Show all ${bots.length} chatbots`;
-    $("#more").setAttribute("aria-expanded", SHOWALL ? "true" : "false");
+
   }
 
   let LAST = null;
-  $("#more").addEventListener("click", () => {
-    SHOWALL = !SHOWALL;
-    if (LAST) render(LAST[0].map(x => ({...x})), LAST[1]);
-    if (!SHOWALL) $("#bh").scrollIntoView({block:"start"});
-  });
   document.querySelectorAll(".ptabs button").forEach(btn => btn.addEventListener("click", () => {
     PERIOD = btn.dataset.p;
     document.querySelectorAll(".ptabs button").forEach(x => x.setAttribute("aria-selected", x === btn ? "true" : "false"));
