@@ -74,7 +74,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
     <ul class="how">
       <li><b>1</b><span>Enter your website.</span></li>
       <li><b>2</b><span>We run 13 checks on what AI crawlers can read: access, business facts, content and basics.</span></li>
-      <li><b>3</b><span>You get a score out of 100, a grade, a fix list, and a look at what AI says about your space.</span></li>
+      <li><b>3</b><span>You get two results: how well AI can read your site, and how often AI recommends you. Plus a fix list.</span></li>
     </ul>
   </div>
 
@@ -140,6 +140,15 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 .ck span{flex:1}.ck small{color:var(--mute);display:block;font-size:12px}
 .ck em{font-style:normal;color:var(--mute);white-space:nowrap}
 .grp{margin-bottom:18px}
+#rbox .lab{margin:0 0 6px;color:var(--sky);font-size:14px;font-weight:600}
+.rec{display:grid;grid-template-columns:170px minmax(0,1fr);gap:28px;align-items:center;background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:20px 0 0}
+.rec h2{font-size:clamp(20px,3vw,26px);margin:0 0 6px}
+.rec p{margin:0;color:var(--mute);max-width:62ch}
+.rec a{color:var(--sky)}
+.recn{text-align:center;font-family:Sora;color:#fff;font-size:44px;font-weight:800;display:grid;place-items:center;min-height:84px}
+.recn b{font-size:56px;line-height:1}.recn small{font-size:14px;color:var(--mute);font-family:Inter;font-weight:500}
+.recn.lo b{color:var(--bad)}.recn.mid b{color:#e3b341}.recn.hi b{color:var(--good)}
+@media(max-width:560px){.rec{grid-template-columns:minmax(0,1fr);text-align:center;gap:12px}.rec p{margin:0 auto}}
 @media(max-width:640px){.edit{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.rtop{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.rtop p{margin:0 auto}}
@@ -173,7 +182,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="mail">lukechristophersullivan@gmail.com</div>
   </div>
 </div></section>
-<footer><div class="wrap"><span>© 2x AI · AI marketing for small businesses</span><span>Scores show how easy your homepage is for AI to read. No one can guarantee what AI will recommend.</span></div></footer>
+<footer><div class="wrap"><span>© 2x AI · AI marketing for small businesses</span><span>The score is how easy your homepage is for AI to read. Recommendations come from a sample of Gemini answers.</span></div></footer>
 
 <script>
 {
@@ -200,7 +209,8 @@ function render(a){
   const fixes=a.checks.filter(c=>!c.ok).sort((x,y)=>(y.max-y.pts)-(x.max-x.pts)).map(c=>c.fix);
   if(!fixes.length)fixes.push('Nothing major to fix. Keep content fresh, add new FAQs as customers ask them, and re-check after site changes.');
   const g=gradeOf(a.score),host=a.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
-  $('rbox').innerHTML=`<div class="rtop">${ring(a.score)}<div><span class="grade">Grade ${g}</span><h2>${esc(host)}: ${esc(verdict(a.score))}</h2><p>Based on ${a.checks.length} checks of what AI crawlers can read on your homepage right now.</p>${a.cap?`<p style="color:var(--bad)">${esc(a.cap)}</p>`:''}<div class="read" id="readAs"></div></div></div>
+  $('rbox').innerHTML=`<div class="rtop">${ring(a.score)}<div><p class="lab">Can AI read your site?</p><span class="grade">Grade ${g}</span><h2>${esc(host)}: ${esc(verdict(a.score))}</h2><p>Based on ${a.checks.length} checks of what AI crawlers can read on your homepage right now.</p>${a.cap?`<p style="color:var(--bad)">${esc(a.cap)}</p>`:''}<div class="read" id="readAs"></div></div></div>
+  <div class="rec" id="recTop"></div>
   <div class="cols"><div class="panel"><h3>Score breakdown</h3>${breakdown}</div><div class="panel" id="fixPanel"></div></div>
   <div class="cols" style="grid-template-columns:minmax(0,1fr)"><div class="panel" id="aiPanel"></div></div>`;
   last={host,score:a.score,g,fixes:fixes.slice(0,8)};
@@ -218,12 +228,24 @@ function drawRead(){
   });
 }
 
+function drawRec(){
+  const T=$('recTop');if(!T)return;
+  const row=(num,h,p,cls)=>`<div class="recn ${cls||''}">${num}</div><div><p class="lab">Does AI recommend you?</p><h2>${h}</h2><p>${p}</p></div>`;
+  if(!profile||!profile.category){T.innerHTML=row('?','We couldn\'t check this one.','Your homepage doesn\'t clearly say what your business does, so we didn\'t know what to ask AI.');return}
+  if(!aiState||aiState.loading){T.innerHTML=row('<div class="spin"></div>','Asking AI now…',`We're asking about ${esc(profile.category)}${profile.location?' in '+esc(profile.location):''} without telling it your name.`);return}
+  if(aiState.error){T.innerHTML=row('?','This check couldn\'t run right now.','Your reading score above is still complete. Try again in a few minutes.');return}
+  const n=aiState.prompts.length,h=aiState.hits,r=h/n;
+  const say=h===0?'Not yet. AI didn\'t name you.':r<.5?'Sometimes. AI names others more.':r<1?'Often. AI knows you.':'Yes. AI named you every time.';
+  T.innerHTML=row(`<b>${h}</b><small>of ${n} answers</small>`,say,`We asked Google's Gemini ${n} questions a customer might ask, without telling it your name. This is a quick sample, so it can change a little each time. <a href="#aiPanel">See the answers</a>`,h===0?'lo':r<.5?'mid':'hi');
+}
+
 function drawAI(){
+  drawRec();
   const P=$('aiPanel');if(!P)return;
-  const head=`<h3>What AI says when customers ask</h3><p class="note" style="margin:-6px 0 14px">Not part of your grade. Google's Gemini answers customer questions without knowing who's being checked, then we look for you in its answers.</p>`;
+  const head=`<h3>What AI says when customers ask</h3><p class="note" style="margin:-6px 0 14px">These are the answers behind your result at the top. Google's Gemini answers customer questions without knowing who's being checked, then we look for you in its answers.</p>`;
   if(!profile||!profile.category){P.innerHTML=head+`<p class="note">We couldn't tell what your business does from your homepage. That's worth fixing too: AI has the same problem.</p>`;return}
   if(!aiState||aiState.loading){P.innerHTML=head+`<div class="loading" style="padding:14px;border:0"><div class="spin"></div><span>Asking AI about ${esc(profile.category)}${profile.location?' in '+esc(profile.location):''}…</span></div>`;return}
-  if(aiState.error){P.innerHTML=head+`<p class="note">${aiState.error==='rate_limited'?'Our AI check has hit its limit for now. Your grade above is complete; try this part again later.':'The AI check couldn\'t run just now. Your grade above is complete; try this part again in a minute.'}</p>`;return}
+  if(aiState.error){P.innerHTML=head+`<p class="note">${aiState.error==='rate_limited'?'Our AI check has hit its limit for now. Your score above is complete; try this part again later.':'The AI check couldn\'t run just now. Your grade above is complete; try this part again in a minute.'}</p>`;return}
   const ps=aiState.prompts;
   P.innerHTML=head+`<p style="margin:0 0 12px;font-family:Sora;font-size:20px;color:${aiState.hits?'#fff':'var(--bad)'}">AI named you in ${aiState.hits} of ${ps.length} answers.</p>`+ps.map(p=>`<div class="q"><div class="qq">"${esc(p.q)}"</div><span class="tag ${p.mentioned?'y':'n'}">${p.mentioned?'You\'re #'+esc(p.position):'Not mentioned'}</span><div class="who">AI named: ${esc(p.top.join(', ')||'no specific businesses')}</div></div>`).join('');
 }
