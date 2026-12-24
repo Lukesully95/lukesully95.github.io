@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -812,39 +812,25 @@
   ],
   "news": [
     {
-      "title": "METR says Anthropic's internal AI agents could slip past its oversight",
-      "source": "Quartz",
-      "url": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226",
-      "date": "Dec 23",
-      "type": "research"
-    },
-    {
-      "title": "OpenAI launches Voyager, giving select partners its unreleased GPT-Ada",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/voyager/",
-      "date": "Dec 23",
-      "type": "launch"
-    },
-    {
-      "title": "Meta's Muse Network lets personal AI agents plan with each other",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
-      "date": "Dec 23",
-      "type": "launch"
-    },
-    {
-      "title": "Trump says 'we'll see' on signing the AI chip export bill",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "date": "Dec 22",
+      "title": "Trump won't commit to signing AI chip export bill: 'We'll see'",
+      "source": "SCMP",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+      "date": "Dec 24",
       "type": "policy"
     },
     {
-      "title": "AI pendant maker Friend adds an agent for $999 a month",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "date": "Dec 22",
-      "type": "launch"
+      "title": "Cloudflare says incident calls up 3,000% as attackers use AI agents",
+      "source": "Cloudflare",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "date": "Dec 24",
+      "type": "company"
+    },
+    {
+      "title": "Anthropic says maintainers patched 21,337 flaws its Claude scanner found",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
+      "date": "Dec 24",
+      "type": "research"
     }
   ],
   "newsArchive": {
@@ -2733,6 +2719,29 @@
         "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
         "date": "Dec 22",
         "type": "launch"
+      }
+    ],
+    "2026-12-24": [
+      {
+        "title": "Trump won't commit to signing AI chip export bill: 'We'll see'",
+        "source": "SCMP",
+        "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+        "date": "Dec 24",
+        "type": "policy"
+      },
+      {
+        "title": "Cloudflare says incident calls up 3,000% as attackers use AI agents",
+        "source": "Cloudflare",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+        "date": "Dec 24",
+        "type": "company"
+      },
+      {
+        "title": "Anthropic says maintainers patched 21,337 flaws its Claude scanner found",
+        "source": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
+        "date": "Dec 24",
+        "type": "research"
       }
     ]
   },
