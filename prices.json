@@ -1,123 +1,123 @@
 {
-  "updated": "2026-12-24T02:09:09.398289+00:00",
+  "updated": "2026-12-24T08:47:21.791185+00:00",
   "prices": {
     "AMZN": {
-      "price": 272.83,
-      "change": 3.21,
-      "changePct": 1.1906,
-      "prevClose": 269.62,
-      "marketCap": 2954581910731
+      "price": 273.24,
+      "change": 0.41,
+      "changePct": 0.1503,
+      "prevClose": 272.83,
+      "marketCap": 2954581805134
     },
     "COIN": {
-      "price": 97.08,
-      "change": 0.25,
-      "changePct": 0.2582,
-      "prevClose": 96.83,
-      "marketCap": 26007710550
+      "price": 98.23,
+      "change": 1.15,
+      "changePct": 1.1846,
+      "prevClose": 97.08,
+      "marketCap": 26007711438
     },
     "DIS": {
-      "price": 132.15,
-      "change": 1.42,
-      "changePct": 1.0862,
-      "prevClose": 130.73,
-      "marketCap": 230481523399
+      "price": 134.94,
+      "change": 2.79,
+      "changePct": 2.1112,
+      "prevClose": 132.15,
+      "marketCap": 230481527569
     },
     "HODL": {
-      "price": 13.29,
-      "change": 0.68,
-      "changePct": 5.3925,
-      "prevClose": 12.61
+      "price": 13.31,
+      "change": 0.02,
+      "changePct": 0.1505,
+      "prevClose": 13.29
     },
     "JOBY": {
-      "price": 3.57,
-      "change": -0.25,
-      "changePct": -6.5445,
-      "prevClose": 3.82,
-      "marketCap": 3680244977
+      "price": 3.62,
+      "change": 0.05,
+      "changePct": 1.4006,
+      "prevClose": 3.57,
+      "marketCap": 3680244861
     },
     "MRNA": {
-      "price": 249.31,
-      "change": 3.65,
-      "changePct": 1.4858,
-      "prevClose": 245.66,
-      "marketCap": 102013040217
+      "price": 252.12,
+      "change": 2.81,
+      "changePct": 1.1271,
+      "prevClose": 249.31,
+      "marketCap": 102013038241
     },
     "NET": {
-      "price": 388.59,
-      "change": -9.41,
-      "changePct": -2.3643,
-      "prevClose": 398.0,
-      "marketCap": 141697545859
+      "price": 395.37,
+      "change": 6.78,
+      "changePct": 1.7448,
+      "prevClose": 388.59,
+      "marketCap": 141697544109
     },
     "NFLX": {
-      "price": 63.2,
-      "change": 0.13,
-      "changePct": 0.2061,
-      "prevClose": 63.07,
+      "price": 64.75,
+      "change": 1.55,
+      "changePct": 2.4525,
+      "prevClose": 63.2,
       "marketCap": 265884602219
     },
     "NVDA": {
-      "price": 134.93,
-      "change": -6.51,
-      "changePct": -4.6027,
-      "prevClose": 141.44,
-      "marketCap": 3379440000000
+      "price": 140.81,
+      "change": 5.88,
+      "changePct": 4.3578,
+      "prevClose": 134.93,
+      "marketCap": 3379439941406
     },
     "SNAP": {
-      "price": 5.88,
-      "change": 0.07,
-      "changePct": 1.2048,
-      "prevClose": 5.81,
-      "marketCap": 10048676696
+      "price": 5.82,
+      "change": -0.06,
+      "changePct": -1.0204,
+      "prevClose": 5.88,
+      "marketCap": 10048676993
     },
     "TSLA": {
-      "price": 392.16,
-      "change": 0.62,
-      "changePct": 0.1583,
-      "prevClose": 391.54,
-      "marketCap": 1557465685882
+      "price": 394.02,
+      "change": 1.86,
+      "changePct": 0.4743,
+      "prevClose": 392.16,
+      "marketCap": 1557465642456
     },
     "ZM": {
-      "price": 87.83,
-      "change": 0.08,
-      "changePct": 0.0912,
-      "prevClose": 87.75,
-      "marketCap": 25608212897
+      "price": 88.43,
+      "change": 0.6,
+      "changePct": 0.6831,
+      "prevClose": 87.83,
+      "marketCap": 25608212986
     },
     "SPCX": {
-      "price": 150.35,
-      "change": -1.42,
-      "changePct": -0.9356,
-      "prevClose": 151.77,
-      "marketCap": 2103842579161
+      "price": 154.91,
+      "change": 4.56,
+      "changePct": 3.0329,
+      "prevClose": 150.35,
+      "marketCap": 2103842628896
     },
     "MSFT": {
-      "price": 458.91,
-      "change": 0.15,
-      "changePct": 0.0327,
-      "prevClose": 458.76,
-      "marketCap": 3417608994775
+      "price": 460.21,
+      "change": 1.3,
+      "changePct": 0.2833,
+      "prevClose": 458.91,
+      "marketCap": 3417608931319
     },
     "GOOGL": {
-      "price": 289.92,
-      "change": -0.24,
-      "changePct": -0.0827,
-      "prevClose": 290.16,
-      "marketCap": 3558129480000
+      "price": 289.42,
+      "change": -0.5,
+      "changePct": -0.1725,
+      "prevClose": 289.92,
+      "marketCap": 3558129645080
     },
     "META": {
-      "price": 732.04,
-      "change": 9.55,
-      "changePct": 1.3218,
-      "prevClose": 722.49,
-      "marketCap": 1866618487765
+      "price": 730.22,
+      "change": -1.82,
+      "changePct": -0.2486,
+      "prevClose": 732.04,
+      "marketCap": 1866618412875
     },
     "BABA": {
-      "price": 84.65,
-      "change": -0.07,
-      "changePct": -0.0826,
-      "prevClose": 84.72,
-      "marketCap": 211907954231
+      "price": 85.12,
+      "change": 0.47,
+      "changePct": 0.5552,
+      "prevClose": 84.65,
+      "marketCap": 211907961069
     },
     "TCEHY": {
       "price": 45.77,
