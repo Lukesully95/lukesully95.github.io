@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T16:03:00.035583+00:00",
+ "updated": "2026-12-24T21:16:32.828723+00:00",
  "symbols": {
   "^GSPC": {
-   "price": 7427.2998,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 7431.1099,
+   "priceTime": "2026-12-24T13:00:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 7378.4399,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.6622,
+   "changePct": 0.7138,
    "history": [
     [
      "2026-12-11",
@@ -48,20 +48,20 @@
     ],
     [
      "2026-12-24",
-     7427.29
+     7430.9302
     ]
    ],
    "low52": 6343.7202,
    "high52": 7818.9302
   },
   "^IXIC": {
-   "price": 25218.7109,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 25187.1504,
+   "priceTime": "2026-12-24T13:00:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 25028.9609,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.7581,
+   "changePct": 0.632,
    "history": [
     [
      "2026-12-11",
@@ -101,20 +101,20 @@
     ],
     [
      "2026-12-24",
-     25218.7109
+     25187.1504
     ]
    ],
    "low52": 20794.6406,
    "high52": 27599.7891
   },
   "^DJI": {
-   "price": 50482.4609,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 50538.6211,
+   "priceTime": "2026-12-24T13:00:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 50106.4609,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.7504,
+   "changePct": 0.8625,
    "history": [
     [
      "2026-12-11",
@@ -154,20 +154,20 @@
     ],
     [
      "2026-12-24",
-     50481.25
+     50539.1484
     ]
    ],
    "low52": 45166.6406,
    "high52": 54349.1211
   },
   "BTC-USD": {
-   "price": 49458.5586,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 48484.6602,
+   "priceTime": "2026-12-24T16:16:00-05:00",
    "priceDate": "2026-12-24",
    "session": "24h",
-   "prevClose": 46668.7891,
+   "prevClose": 46892.4297,
    "prevCloseDate": null,
-   "changePct": 5.9778,
+   "changePct": 3.3955,
    "history": [
     [
      "2026-12-14",
@@ -207,20 +207,20 @@
     ],
     [
      "2026-12-23",
-     49458.5586
+     48484.6602
     ]
    ],
    "low52": 43018.3359,
    "high52": 96929.3281
   },
   "ETH-USD": {
-   "price": 1577.96,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 1545.62,
+   "priceTime": "2026-12-24T16:16:00-05:00",
    "priceDate": "2026-12-24",
    "session": "24h",
-   "prevClose": 1500.65,
+   "prevClose": 1513.04,
    "prevCloseDate": null,
-   "changePct": 5.1518,
+   "changePct": 2.1533,
    "history": [
     [
      "2026-12-14",
@@ -260,20 +260,20 @@
     ],
     [
      "2026-12-23",
-     1577.96
+     1545.62
     ]
    ],
    "low52": 1327.8859,
    "high52": 3354.7227
   },
   "^VIX": {
-   "price": 15.06,
-   "priceTime": "2026-12-24T10:47:00-05:00",
+   "price": 14.82,
+   "priceTime": "2026-12-24T13:15:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 15.68,
    "prevCloseDate": "2026-12-23",
-   "changePct": -3.9541,
+   "changePct": -5.4847,
    "history": [
     [
      "2026-12-11",
@@ -313,20 +313,20 @@
     ],
     [
      "2026-12-24",
-     15.06
+     14.82
     ]
    ],
    "low52": 13.47,
    "high52": 35.89
   },
   "HUBS": {
-   "price": 159.71,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 160.0,
+   "priceTime": "2026-12-24T15:34:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 156.91,
    "prevCloseDate": "2026-12-23",
-   "changePct": 1.7845,
+   "changePct": 1.9693,
    "history": [
     [
      "2026-12-11",
@@ -366,21 +366,21 @@
     ],
     [
      "2026-12-24",
-     159.71
+     160.99
     ]
    ],
    "low52": 156.91,
    "high52": 405.83,
-   "marketCap": 7799671514
+   "marketCap": 7862182124
   },
   "NVDA": {
-   "price": 142.805,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 140.8082,
+   "priceTime": "2026-12-24T16:15:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 140.81,
    "prevCloseDate": "2026-12-23",
-   "changePct": 1.4168,
+   "changePct": -0.0013,
    "history": [
     [
      "2026-12-11",
@@ -420,21 +420,21 @@
     ],
     [
      "2026-12-24",
-     142.805
+     141.83
     ]
    ],
    "low52": 119.22,
    "high52": 239.24,
-   "marketCap": 3427319824218
+   "marketCap": 3403920043945
   },
   "SPCX": {
-   "price": 156.42,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 154.73,
+   "priceTime": "2026-12-24T16:14:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 154.91,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.9748,
+   "changePct": -0.1162,
    "history": [
     [
      "2026-12-11",
@@ -474,21 +474,21 @@
     ],
     [
      "2026-12-24",
-     156.42
+     155.15
     ]
    ],
    "low52": 108.27,
    "high52": 211.39,
-   "marketCap": 2124349960494
+   "marketCap": 2107101951559
   },
   "NET": {
-   "price": 397.0,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 396.4,
+   "priceTime": "2026-12-24T15:22:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 395.37,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.4123,
+   "changePct": 0.2605,
    "history": [
     [
      "2026-12-11",
@@ -528,21 +528,21 @@
     ],
     [
      "2026-12-24",
-     397.22
+     396.92
     ]
    ],
    "low52": 160.19,
    "high52": 398.0,
-   "marketCap": 142360571968
+   "marketCap": 142253058666
   },
   "HODL": {
-   "price": 13.985,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 13.6611,
+   "priceTime": "2026-12-24T15:59:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 13.31,
    "prevCloseDate": "2026-12-23",
-   "changePct": 5.0714,
+   "changePct": 2.6379,
    "history": [
     [
      "2026-12-11",
@@ -582,20 +582,20 @@
     ],
     [
      "2026-12-24",
-     13.985
+     14.02
     ]
    ],
    "low52": 12.37,
    "high52": 27.62
   },
   "JOBY": {
-   "price": 3.615,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 3.59,
+   "priceTime": "2026-12-24T16:06:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 3.62,
    "prevCloseDate": "2026-12-23",
-   "changePct": -0.1381,
+   "changePct": -0.8287,
    "history": [
     [
      "2026-12-11",
@@ -635,21 +635,21 @@
     ],
     [
      "2026-12-24",
-     3.615
+     3.6
     ]
    ],
    "low52": 3.35,
    "high52": 16.3,
-   "marketCap": 3675161775
+   "marketCap": 3659912035
   },
   "AMZN": {
-   "price": 273.85,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 273.8066,
+   "priceTime": "2026-12-24T16:14:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 273.24,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.2232,
+   "changePct": 0.2074,
    "history": [
     [
      "2026-12-11",
@@ -689,21 +689,21 @@
     ],
     [
      "2026-12-24",
-     273.85
+     274.21
     ]
    ],
    "low52": 198.79,
    "high52": 284.02,
-   "marketCap": 2961177991096
+   "marketCap": 2965070562490
   },
   "COIN": {
-   "price": 101.8753,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 100.85,
+   "priceTime": "2026-12-24T16:15:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 98.23,
    "prevCloseDate": "2026-12-23",
-   "changePct": 3.711,
+   "changePct": 2.6672,
    "history": [
     [
      "2026-12-11",
@@ -743,21 +743,21 @@
     ],
     [
      "2026-12-24",
-     101.8753
+     101.72
     ]
    ],
    "low52": 86.57,
    "high52": 255.86,
-   "marketCap": 26972851988
+   "marketCap": 26931735202
   },
   "TSLA": {
-   "price": 393.7242,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 392.2195,
+   "priceTime": "2026-12-24T16:15:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 394.02,
    "prevCloseDate": "2026-12-23",
-   "changePct": -0.0751,
+   "changePct": -0.457,
    "history": [
     [
      "2026-12-11",
@@ -797,21 +797,21 @@
     ],
     [
      "2026-12-24",
-     393.7242
+     393.52
     ]
    ],
    "low52": 298.32,
-   "high52": 485.4,
-   "marketCap": 1556296510070
+   "high52": 475.19,
+   "marketCap": 1555489263483
   },
   "SNAP": {
-   "price": 5.8305,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 5.8301,
+   "priceTime": "2026-12-24T15:55:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 5.82,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.1804,
+   "changePct": 0.1735,
    "history": [
     [
      "2026-12-11",
@@ -851,21 +851,21 @@
     ],
     [
      "2026-12-24",
-     5.83
+     5.85
     ]
    ],
    "low52": 3.93,
    "high52": 8.79,
-   "marketCap": 10065942332
+   "marketCap": 10100473834
   },
   "ZM": {
-   "price": 88.765,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 88.3722,
+   "priceTime": "2026-12-24T13:58:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 88.43,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.3788,
+   "changePct": -0.0654,
    "history": [
     [
      "2026-12-11",
@@ -905,21 +905,21 @@
     ],
     [
      "2026-12-24",
-     88.765
+     88.43
     ]
    ],
    "low52": 72.72,
    "high52": 111.88,
-   "marketCap": 25705224496
+   "marketCap": 25608212986
   },
   "NFLX": {
-   "price": 65.445,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 65.58,
+   "priceTime": "2026-12-24T16:06:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 64.75,
    "prevCloseDate": "2026-12-23",
-   "changePct": 1.0734,
+   "changePct": 1.2819,
    "history": [
     [
      "2026-12-11",
@@ -959,21 +959,21 @@
     ],
     [
      "2026-12-24",
-     65.445
+     65.59
     ]
    ],
    "low52": 56.73,
    "high52": 107.79,
-   "marketCap": 268738497468
+   "marketCap": 269333900939
   },
   "DIS": {
-   "price": 136.195,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 136.31,
+   "priceTime": "2026-12-24T16:13:00-05:00",
    "priceDate": "2026-12-24",
-   "session": "regular",
+   "session": "post",
    "prevClose": 134.94,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.93,
+   "changePct": 1.0153,
    "history": [
     [
      "2026-12-11",
@@ -1013,21 +1013,21 @@
     ],
     [
      "2026-12-24",
-     136.195
+     136.27
     ]
    ],
    "low52": 92.42,
-   "high52": 136.195,
-   "marketCap": 232625113143
+   "high52": 136.27,
+   "marketCap": 232753210155
   },
   "MRNA": {
-   "price": 249.7,
-   "priceTime": "2026-12-24T11:02:00-05:00",
+   "price": 249.5005,
+   "priceTime": "2026-12-24T15:57:00-05:00",
    "priceDate": "2026-12-24",
    "session": "regular",
    "prevClose": 252.12,
    "prevCloseDate": "2026-12-23",
-   "changePct": -0.9599,
+   "changePct": -1.039,
    "history": [
     [
      "2026-12-11",
@@ -1067,21 +1067,21 @@
     ],
     [
      "2026-12-24",
-     249.7
+     250.86
     ]
    ],
    "low52": 29.49,
    "high52": 269.0,
-   "marketCap": 101033856222
+   "marketCap": 101503218035
   },
   "ES=F": {
-   "price": 7493.5,
-   "priceTime": "2026-12-24T10:52:00-05:00",
+   "price": 7495.25,
+   "priceTime": "2026-12-24T13:00:00-05:00",
    "priceDate": "2026-12-24",
    "session": "futures",
    "prevClose": 7441.5,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.6988,
+   "changePct": 0.7223,
    "history": [
     [
      "2026-12-11",
@@ -1121,20 +1121,20 @@
     ],
     [
      "2026-12-24",
-     7493.5
+     7494.25
     ]
    ],
    "low52": 6388.25,
    "high52": 7874.0
   },
   "NQ=F": {
-   "price": 28355.0,
-   "priceTime": "2026-12-24T10:52:00-05:00",
+   "price": 28276.5,
+   "priceTime": "2026-12-24T13:00:00-05:00",
    "priceDate": "2026-12-24",
    "session": "futures",
    "prevClose": 28142.5,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.7551,
+   "changePct": 0.4761,
    "history": [
     [
      "2026-12-11",
@@ -1174,20 +1174,20 @@
     ],
     [
      "2026-12-24",
-     28355.0
+     28272.5
     ]
    ],
    "low52": 23139.75,
    "high52": 31483.25
   },
   "YM=F": {
-   "price": 50876.0,
-   "priceTime": "2026-12-24T10:52:00-05:00",
+   "price": 50896.0,
+   "priceTime": "2026-12-24T13:00:00-05:00",
    "priceDate": "2026-12-24",
    "session": "futures",
    "prevClose": 50484.0,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.7765,
+   "changePct": 0.8161,
    "history": [
     [
      "2026-12-11",
@@ -1227,7 +1227,7 @@
     ],
     [
      "2026-12-24",
-     50876.0
+     50880.0
     ]
    ],
    "low52": 45424.0,
