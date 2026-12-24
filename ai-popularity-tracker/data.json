@@ -221,8 +221,8 @@
       "prevUsers": 150000000,
       "prevRank": 6,
       "asOf": "Oct 2025 (over 150M, all Copilot apps)",
-      "source": "Microsoft earnings, via Parsnipp",
-      "sourceUrl": "https://parsnipp.com/ai-chatbot-users/microsoft-copilot/",
+      "source": "Microsoft earnings call",
+      "sourceUrl": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1",
       "history": [
         {
           "date": "2025-07",
@@ -831,6 +831,20 @@
       "url": "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
       "date": "Dec 24",
       "type": "research"
+    },
+    {
+      "title": "Palo Alto Networks to buy AI security startup Terra, reportedly for $550M",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+      "date": "Dec 23",
+      "type": "company"
+    },
+    {
+      "title": "Anthropic staff struggle to keep pace with tens of thousands of AI agents",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "Dec 23",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -2742,6 +2756,20 @@
         "url": "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
         "date": "Dec 24",
         "type": "research"
+      },
+      {
+        "title": "Palo Alto Networks to buy AI security startup Terra, reportedly for $550M",
+        "source": "CyberScoop",
+        "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+        "date": "Dec 23",
+        "type": "company"
+      },
+      {
+        "title": "Anthropic staff struggle to keep pace with tens of thousands of AI agents",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "date": "Dec 23",
+        "type": "company"
       }
     ]
   },
@@ -3461,7 +3489,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "voice",
@@ -3613,9 +3641,9 @@
               "maker": "Notes and docs with AI",
               "users": 100000000,
               "metric": "Total",
-              "asOf": "Dec 2026 (over 100M)",
-              "source": "Mean CEO",
-              "sourceUrl": "https://blog.mean.ceo/notion-usage-statistics/",
+              "asOf": "2026 (100M)",
+              "source": "Notion",
+              "sourceUrl": "https://www.notion.com/customers",
               "color": "#27272a",
               "colors": [
                 "#27272a",
@@ -3628,7 +3656,7 @@
                   "users": 100000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "QuillBot",
@@ -3657,9 +3685,9 @@
               "maker": "Sales and marketing copy",
               "users": 17000000,
               "metric": "Total",
-              "asOf": "Jul 2026 (company claim)",
-              "source": "CheckThat",
-              "sourceUrl": "https://checkthat.ai/answers/what-are-the-best-ai-writing-assistants",
+              "asOf": "2026 (17M)",
+              "source": "Copy.ai",
+              "sourceUrl": "https://www.copy.ai/",
               "color": "#4338ca",
               "colors": [
                 "#4338ca",
@@ -3672,7 +3700,7 @@
                   "users": 17000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Wordtune",
@@ -3702,8 +3730,8 @@
               "users": 8000000,
               "metric": "Total",
               "asOf": "2026 (over 8M)",
-              "source": "Artificedia",
-              "sourceUrl": "https://artificedia.com/ai-tools/ai-writing-tools/",
+              "source": "Rytr",
+              "sourceUrl": "https://rytr.me/",
               "color": "#0f766e",
               "colors": [
                 "#0f766e",
@@ -3716,7 +3744,7 @@
                   "users": 8000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             }
           ]
         },
@@ -3778,7 +3806,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "coding",
@@ -4257,11 +4285,11 @@
             {
               "name": "Semrush",
               "maker": "Adobe · SEO and AI search",
-              "users": 116000,
+              "users": 117000,
               "metric": "Customers",
-              "asOf": "Jun 2025",
-              "source": "Semrush Q2 2025 results",
-              "sourceUrl": "https://www.semrush.com/news/417318-semrush-announces-second-quarter-2025-financial-results/",
+              "asOf": "Jul 2026 (over 117K paying)",
+              "source": "Semrush",
+              "sourceUrl": "https://www.semrush.com/semrush-questions/",
               "color": "#c2410c",
               "colors": [
                 "#c2410c",
@@ -4276,6 +4304,10 @@
                 {
                   "date": "2025-06-30",
                   "users": 116000
+                },
+                {
+                  "date": "2026-07",
+                  "users": 117000
                 }
               ],
               "proof": "Official"
@@ -4285,9 +4317,9 @@
               "maker": "AI marketing writer",
               "users": 100000,
               "metric": "Customers",
-              "asOf": "2026 (company claim, over 100K)",
-              "source": "Neura Market",
-              "sourceUrl": "https://www.neura.market/blog/jasper-vs-copy-ai-2026-the-automation-first-comparison",
+              "asOf": "2026 (over 100K)",
+              "source": "Jasper",
+              "sourceUrl": "https://www.jasper.ai/",
               "color": "#be185d",
               "colors": [
                 "#be185d",
@@ -4300,12 +4332,12 @@
                   "users": 100000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             }
           ]
         }
       ],
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "crm",
@@ -4430,8 +4462,8 @@
               "users": 120000,
               "metric": "Customers",
               "asOf": "Mar 2026 (over 120K)",
-              "source": "Victory Sales Agency",
-              "sourceUrl": "https://victorysalesagency.com/blog/gohighlevel-statistics",
+              "source": "HighLevel",
+              "sourceUrl": "https://www.gohighlevel.com/post/how-highlevel-customers-built-real-momentum-in-2025",
               "color": "#0369a1",
               "colors": [
                 "#0369a1",
@@ -4444,16 +4476,16 @@
                   "users": 120000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Pipedrive",
               "maker": "Sales CRM",
-              "users": 100000,
+              "users": 105000,
               "metric": "Customers",
-              "asOf": "2023 (over 100K, latest official)",
+              "asOf": "2026 (over 105K)",
               "source": "Pipedrive",
-              "sourceUrl": "https://www.pipedrive.com/en/newsroom/pipedrive-announces-record-sales-growth-among-small-business-customers-worldwide",
+              "sourceUrl": "https://www.pipedrive.com/en/newsroom/pipedrive-named-smb-crm-solution-of-the-year-in-the-2026-martech-breakthrough-awards",
               "color": "#166534",
               "colors": [
                 "#166534",
@@ -4464,6 +4496,10 @@
                 {
                   "date": "2023-03",
                   "users": 100000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 105000
                 }
               ],
               "proof": "Official"
@@ -4471,11 +4507,11 @@
             {
               "name": "Attio",
               "maker": "AI-native CRM",
-              "users": 30000,
+              "users": 35000,
               "metric": "Customers",
-              "asOf": "Aug 2026 (over 30K)",
-              "source": "YesPress",
-              "sourceUrl": "https://yespress.io/attio",
+              "asOf": "Dec 2026 (over 35K)",
+              "source": "Attio",
+              "sourceUrl": "https://attio.com/about",
               "color": "#18181b",
               "colors": [
                 "#18181b",
@@ -4486,9 +4522,13 @@
                 {
                   "date": "2026-08",
                   "users": 30000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 35000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Copper",
@@ -4496,8 +4536,8 @@
               "users": 30000,
               "metric": "Customers",
               "asOf": "2026 (over 30K)",
-              "source": "YesPress",
-              "sourceUrl": "https://yespress.io/copper-crm",
+              "source": "Copper",
+              "sourceUrl": "https://www.copper.com/",
               "color": "#be123c",
               "colors": [
                 "#be123c",
@@ -4510,7 +4550,7 @@
                   "users": 30000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Freshworks",
@@ -4518,8 +4558,8 @@
               "users": 25498,
               "metric": "Customers",
               "asOf": "Sep 2026 (only those paying over $5K a year)",
-              "source": "Freshworks Q3 2026",
-              "sourceUrl": "https://www.investing.com/news/company-news/freshworks-q3-2026-slides-30-margins-enterprise-push-drives-growth-93CH-4996929",
+              "source": "Freshworks 10-Q",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001544522/000154452226000172/frsh-20260930.htm",
               "color": "#1e40af",
               "colors": [
                 "#1e40af",
@@ -4528,11 +4568,27 @@
               "url": "https://www.freshworks.com/",
               "history": [
                 {
+                  "date": "2025-09",
+                  "users": 24377
+                },
+                {
+                  "date": "2025-12",
+                  "users": 24762
+                },
+                {
+                  "date": "2026-03",
+                  "users": 25088
+                },
+                {
+                  "date": "2026-06",
+                  "users": 25356
+                },
+                {
                   "date": "2026-09",
                   "users": 25498
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Insightly",
@@ -4559,7 +4615,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "finance",
