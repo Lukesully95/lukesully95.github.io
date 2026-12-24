@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-23T21:50:29+00:00",
+"updated": "2026-12-24T11:50:26+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
-"to": "2027-04-21",
+"to": "2027-04-22",
 "events": [
 {
 "date": "2026-01-15",
@@ -26611,6 +26611,107 @@
 "category": "Work",
 "src": "gcal",
 "gid": "nk7kdgiodlddidfa34dn07rm24_20270421T220000Z"
+},
+{
+"date": "2027-04-22",
+"time": "09:40",
+"endTime": "09:45",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "imou4av6de845tgv139sdfqgfc_20270422T134000Z"
+},
+{
+"date": "2027-04-22",
+"time": "10:00",
+"endTime": "11:00",
+"title": "Gym",
+"category": "Health",
+"src": "gcal",
+"gid": "9cle38ci0kmebm1g2ivt8em9pc_20270422T140000Z"
+},
+{
+"date": "2027-04-22",
+"time": "11:00",
+"endTime": "11:30",
+"title": "Shower",
+"category": "Health",
+"src": "gcal",
+"gid": "dnoi9ua7gp7vudagfbfi7qdv0k_20270422T150000Z"
+},
+{
+"date": "2027-04-22",
+"time": "11:30",
+"endTime": "12:00",
+"title": "Self Care",
+"category": "Health",
+"src": "gcal",
+"gid": "0piv2778eood87miarjlerh1eo_20270422T153000Z"
+},
+{
+"date": "2027-04-22",
+"time": "12:00",
+"endTime": "12:30",
+"title": "Lunch",
+"category": "Personal",
+"src": "gcal",
+"gid": "u6vapmri952nbdnpdapb8tpnss_20270422T160000Z"
+},
+{
+"date": "2027-04-22",
+"time": "12:30",
+"endTime": "13:15",
+"title": "Fresh Air",
+"category": "Health",
+"src": "gcal",
+"gid": "9j4idcears3fhu88lnlo12ugbc_20270422T163000Z"
+},
+{
+"date": "2027-04-22",
+"time": "13:15",
+"endTime": "14:15",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "lujo80ckeiqefuf5eutcbrqcb8_20270422T171500Z"
+},
+{
+"date": "2027-04-22",
+"time": "14:30",
+"endTime": "17:15",
+"title": "Marketing Strategy (MKBU 4441)",
+"category": "School",
+"src": "gcal",
+"gid": "o5i56mre2leqrrsaj75qg20ht4_20270422T183000Z",
+"location": "Fordham University (campus and room TBD)"
+},
+{
+"date": "2027-04-22",
+"time": "17:15",
+"endTime": "17:45",
+"title": "Dinner",
+"category": "Personal",
+"src": "gcal",
+"gid": "fqotqimv23dgjj3j4ctoice140_20270422T211500Z"
+},
+{
+"date": "2027-04-22",
+"time": "18:00",
+"endTime": "20:45",
+"title": "Fundamentals of Communication and Media Studies (COMM 1000)",
+"category": "School",
+"src": "gcal",
+"gid": "vbjuqmaeunel1e8t46cmte12f8_20270422T220000Z",
+"location": "Fordham University (campus and room TBD)"
+},
+{
+"date": "2027-04-22",
+"time": "21:15",
+"endTime": "23:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "bdtih3fhliqkgot9c7rsarv450_20270423T011500Z"
 }
 ]
 }
