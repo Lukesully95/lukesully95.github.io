@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -812,38 +812,24 @@
   ],
   "news": [
     {
-      "title": "AI chip export bill heads to Trump, who hasn't said if he'll sign",
-      "source": "SCMP",
-      "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
-      "date": "Dec 24",
+      "title": "Sam Altman proposes a federal agency to oversee the most powerful AI",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+      "date": "Dec 25",
       "type": "policy"
     },
     {
-      "title": "Cloudflare says incident calls up 3,000% as attackers use AI agents",
-      "source": "Cloudflare",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-      "date": "Dec 24",
+      "title": "OpenAI restores limited internal use of long-horizon models with new safeguards",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/safety-alignment-long-horizon-models/",
+      "date": "Dec 25",
       "type": "company"
     },
     {
-      "title": "Anthropic says maintainers patched 21,337 flaws its Claude scanner found",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/anthropic-oss-scanner-patches-open-source-vulnerabilities/",
-      "date": "Dec 24",
-      "type": "research"
-    },
-    {
-      "title": "Palo Alto Networks to buy AI security startup Terra, reportedly for $550M",
-      "source": "CyberScoop",
-      "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-      "date": "Dec 23",
-      "type": "company"
-    },
-    {
-      "title": "Anthropic staff struggle to keep pace with tens of thousands of AI agents",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "date": "Dec 23",
+      "title": "Cohere completes its merger with Germany's Aleph Alpha",
+      "source": "ITPro",
+      "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+      "date": "Dec 25",
       "type": "company"
     }
   ],
@@ -2769,6 +2755,29 @@
         "source": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "date": "Dec 23",
+        "type": "company"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "title": "Sam Altman proposes a federal agency to oversee the most powerful AI",
+        "source": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+        "date": "Dec 25",
+        "type": "policy"
+      },
+      {
+        "title": "OpenAI restores limited internal use of long-horizon models with new safeguards",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/safety-alignment-long-horizon-models/",
+        "date": "Dec 25",
+        "type": "company"
+      },
+      {
+        "title": "Cohere completes its merger with Germany's Aleph Alpha",
+        "source": "ITPro",
+        "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+        "date": "Dec 25",
         "type": "company"
       }
     ]
