@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:50:31+00:00",
+"updated": "2026-12-25T17:50:33+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-23",
@@ -18528,6 +18528,15 @@
 "category": "Work",
 "src": "gcal",
 "gid": "8ek30t7iu3ek0d5fsui0krof58_20270125T000000Z"
+},
+{
+"date": "2027-01-24",
+"time": "23:29",
+"endTime": "23:59",
+"title": "DEADLINE: Fordham Foundry Pitch Challenge application (11:59pm, optional)",
+"category": "School",
+"src": "gcal",
+"gid": "9vqaefgt2ofd213q6fpr4vm7m4"
 },
 {
 "date": "2027-01-25",
