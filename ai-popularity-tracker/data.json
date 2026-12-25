@@ -13,9 +13,9 @@
       "users": 1200000000,
       "prevUsers": 1200000000,
       "prevRank": 1,
-      "asOf": "Sep 2026",
-      "source": "OpenAI DevDay",
-      "sourceUrl": "https://superlines.io/articles/chatgpt-statistics",
+      "asOf": "Oct 2026",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/pbc-impact-report-2026/",
       "history": [
         {
           "date": "2025-10",
@@ -116,7 +116,7 @@
         "#e541ff"
       ],
       "url": "https://www.meta.ai/",
-      "proof": "Official"
+      "proof": "Reported"
     },
     {
       "id": "doubao",
@@ -339,7 +339,7 @@
         "#4a4a4a"
       ],
       "url": "https://grok.com/",
-      "proof": "Official"
+      "proof": "Reported"
     },
     {
       "id": "yuanbao",
@@ -831,6 +831,20 @@
       "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
       "date": "Dec 25",
       "type": "company"
+    },
+    {
+      "title": "Study: AI chatbots drop safe medical advice when patients push back",
+      "source": "Weill Cornell Medicine",
+      "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "date": "Dec 24",
+      "type": "research"
+    },
+    {
+      "title": "Baidu launches Xiaoda, a work assistant that acts without being asked",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+      "date": "Dec 25",
+      "type": "launch"
     }
   ],
   "newsArchive": {
@@ -2779,6 +2793,20 @@
         "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
         "date": "Dec 25",
         "type": "company"
+      },
+      {
+        "title": "Study: AI chatbots drop safe medical advice when patients push back",
+        "source": "Weill Cornell Medicine",
+        "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "date": "Dec 24",
+        "type": "research"
+      },
+      {
+        "title": "Baidu launches Xiaoda, a work assistant that acts without being asked",
+        "source": "TechNode",
+        "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+        "date": "Dec 25",
+        "type": "launch"
       }
     ]
   },
@@ -4030,9 +4058,9 @@
               "maker": "Vercel",
               "users": 4000000,
               "metric": "Total",
-              "asOf": "Feb 2026",
-              "source": "Questera",
-              "sourceUrl": "https://www.questera.ai/blogs/vibe-coding-statistics-2026",
+              "asOf": "Feb 2026 (over 4M)",
+              "source": "Vercel",
+              "sourceUrl": "https://vercel.com/blog/introducing-the-new-v0",
               "color": "#18181b",
               "colors": [
                 "#18181b",
@@ -4045,7 +4073,7 @@
                   "users": 4000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Base44",
@@ -4072,7 +4100,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "marketing",
@@ -4641,8 +4669,8 @@
               "users": 8900000,
               "metric": "Customers",
               "asOf": "Jul 2026 (includes Mailchimp)",
-              "source": "Zinstall, from Intuit",
-              "sourceUrl": "https://zinstall.com/research/most-used-software-statistics",
+              "source": "Intuit earnings call",
+              "sourceUrl": "https://investors.intuit.com/_assets/_47c34c4bdc3a2daa838f135a69c13d29/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf",
               "color": "#15803d",
               "colors": [
                 "#15803d",
@@ -4655,7 +4683,7 @@
                   "users": 8900000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Xero",
@@ -4776,11 +4804,11 @@
             {
               "name": "Brex",
               "maker": "Cards and expenses",
-              "users": 25000,
+              "users": 35000,
               "metric": "Customers",
-              "asOf": "Jan 2026",
-              "source": "Payments Dive, via 100xFounder",
-              "sourceUrl": "https://100xfounder.com/us-fintech-infrastructure-ramp-brex-2/",
+              "asOf": "Aug 2026 (over 35K)",
+              "source": "Brex",
+              "sourceUrl": "https://www.brex.com/about",
               "color": "#9a3412",
               "colors": [
                 "#9a3412",
@@ -4789,11 +4817,15 @@
               "url": "https://www.brex.com/",
               "history": [
                 {
-                  "date": "2026-01",
-                  "users": 25000
+                  "date": "2025-02",
+                  "users": 30000
+                },
+                {
+                  "date": "2026-03",
+                  "users": 35000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Navan",
@@ -4848,9 +4880,9 @@
               "maker": "Supplier payments",
               "users": 6500,
               "metric": "Customers",
-              "asOf": "Sep 2026 (over 6,500)",
-              "source": "IndustryLens",
-              "sourceUrl": "https://industry-lens.com/reports/mercury-books-payroll-launch-october-2026",
+              "asOf": "2026 (over 6,500)",
+              "source": "Tipalti",
+              "sourceUrl": "https://tipalti.com/global-finance-survey-2026/",
               "color": "#1d4ed8",
               "colors": [
                 "#1d4ed8",
@@ -4863,7 +4895,7 @@
                   "users": 6500
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Payhawk",
@@ -4894,7 +4926,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "legal",
@@ -5008,11 +5040,11 @@
             {
               "name": "MyCase",
               "maker": "Law firm software",
-              "users": 60000,
+              "users": 70000,
               "metric": "Total",
-              "asOf": "2026 (over 60K)",
+              "asOf": "Nov 2026 (about 70K)",
               "source": "MyCase",
-              "sourceUrl": "https://www.mycase.com/why-mycase/",
+              "sourceUrl": "https://www.mycase.com/",
               "color": "#0369a1",
               "colors": [
                 "#0369a1",
@@ -5023,6 +5055,10 @@
                 {
                   "date": "2026-12",
                   "users": 60000
+                },
+                {
+                  "date": "2026-11",
+                  "users": 70000
                 }
               ],
               "proof": "Official"
@@ -5035,11 +5071,11 @@
             {
               "name": "Docusign",
               "maker": "E-signing and contracts",
-              "users": 1900000,
+              "users": 1960000,
               "metric": "Customers",
-              "asOf": "Jul 2026 (over 1.9M, all industries)",
-              "source": "Docusign 10-Q",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001261333/000126133326000099/docu-20260731.htm",
+              "asOf": "Oct 2026 (1.96M, all industries)",
+              "source": "Docusign investor deck",
+              "sourceUrl": "https://s21.q4cdn.com/706790701/files/doc_earnings/2027/q3/presentation/3Q27-Earnings-Presentation.pdf",
               "color": "#4c1d95",
               "colors": [
                 "#4c1d95",
@@ -5048,12 +5084,24 @@
               "url": "https://www.docusign.com/",
               "history": [
                 {
+                  "date": "2025-10",
+                  "users": 1780000
+                },
+                {
                   "date": "2026-01",
-                  "users": 1800000
+                  "users": 1820000
+                },
+                {
+                  "date": "2026-04",
+                  "users": 1870000
                 },
                 {
                   "date": "2026-07",
-                  "users": 1900000
+                  "users": 1910000
+                },
+                {
+                  "date": "2026-10",
+                  "users": 1960000
                 }
               ],
               "proof": "Official"
@@ -5083,11 +5131,11 @@
             {
               "name": "Filevine",
               "maker": "Case management",
-              "users": 6000,
+              "users": 6500,
               "metric": "Customers",
-              "asOf": "May 2026 (nearly 6,000)",
-              "source": "AI Funding Tracker",
-              "sourceUrl": "https://aifundingtracker.com/top-legal-ai-startups/",
+              "asOf": "Dec 2026 (over 6,500)",
+              "source": "Filevine",
+              "sourceUrl": "https://www.filevine.com/about/",
               "color": "#15803d",
               "colors": [
                 "#15803d",
@@ -5096,20 +5144,24 @@
               "url": "https://www.filevine.com/",
               "history": [
                 {
-                  "date": "2026-05",
+                  "date": "2025-09",
                   "users": 6000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 6500
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Spellbook",
               "maker": "Contract drafting",
               "users": 5000,
               "metric": "Customers",
-              "asOf": "Nov 2026 (over 5,000)",
-              "source": "NewMarketPitch",
-              "sourceUrl": "https://newmarketpitch.com/blogs/news/legal-ai-top-revenue",
+              "asOf": "2026 (over 5,000)",
+              "source": "Spellbook",
+              "sourceUrl": "https://spellbook.com/about",
               "color": "#6d28d9",
               "colors": [
                 "#6d28d9",
@@ -5126,16 +5178,16 @@
                   "users": 5000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "EvenUp",
               "maker": "Injury claims",
               "users": 2000,
               "metric": "Customers",
-              "asOf": "Dec 2026 (over 2,000)",
-              "source": "NewMarketPitch",
-              "sourceUrl": "https://newmarketpitch.com/blogs/news/legaltech-top-startups",
+              "asOf": "2026 (over 2,000)",
+              "source": "EvenUp",
+              "sourceUrl": "https://www.evenuplaw.com/about/",
               "color": "#0f766e",
               "colors": [
                 "#0f766e",
@@ -5148,7 +5200,7 @@
                   "users": 2000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Eve",
@@ -5175,7 +5227,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "education",
@@ -5358,8 +5410,8 @@
               "users": 15000000,
               "metric": "Total",
               "asOf": "Jun 2025 (over 15M)",
-              "source": "TechnoTrenz",
-              "sourceUrl": "https://technotrenz.com/stats/language-learning-apps-statistics",
+              "source": "Speak",
+              "sourceUrl": "https://www.speak.com/blog/new-languages",
               "color": "#1e40af",
               "colors": [
                 "#1e40af",
@@ -5372,16 +5424,16 @@
                   "users": 15000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "MagicSchool",
               "maker": "AI for teachers",
               "users": 6000000,
               "metric": "Total",
-              "asOf": "Oct 2025 (over 6M)",
-              "source": "TutorBase",
-              "sourceUrl": "https://tutorbase.com/statistics/edtech-ai",
+              "asOf": "Over 6M educators signed up",
+              "source": "MagicSchool",
+              "sourceUrl": "https://www.magicschool.ai/blog-posts/next-chapter-of-ai-education-tools",
               "color": "#7e22ce",
               "colors": [
                 "#7e22ce",
@@ -5394,7 +5446,7 @@
                   "users": 6000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Khanmigo",
