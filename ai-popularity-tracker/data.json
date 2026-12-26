@@ -3565,11 +3565,11 @@
             {
               "name": "Speechify",
               "maker": "Reads text aloud",
-              "users": 50000000,
+              "users": 60000000,
               "metric": "Total",
-              "asOf": "2026 (over 50M)",
+              "asOf": "Dec 2026 (over 60M)",
               "source": "Speechify",
-              "sourceUrl": "https://speechify.com/product-reviews/",
+              "sourceUrl": "https://speechify.com/",
               "color": "#1d4ed8",
               "colors": [
                 "#1d4ed8",
@@ -3578,8 +3578,12 @@
               "url": "https://speechify.com/",
               "history": [
                 {
-                  "date": "2026-12",
+                  "date": "2026-02",
                   "users": 50000000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 60000000
                 }
               ],
               "proof": "Official"
