@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -812,39 +812,18 @@
   ],
   "news": [
     {
-      "title": "Sam Altman proposes a federal agency to oversee the most powerful AI",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/",
-      "date": "Dec 25",
-      "type": "policy"
-    },
-    {
-      "title": "OpenAI restores limited internal use of long-horizon models with new safeguards",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/safety-alignment-long-horizon-models/",
-      "date": "Dec 25",
-      "type": "company"
-    },
-    {
-      "title": "Cohere completes its merger with Germany's Aleph Alpha",
-      "source": "ITPro",
-      "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
-      "date": "Dec 25",
-      "type": "company"
-    },
-    {
-      "title": "Study: AI chatbots drop safe medical advice when patients push back",
-      "source": "Weill Cornell Medicine",
-      "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
-      "date": "Dec 24",
-      "type": "research"
-    },
-    {
-      "title": "Baidu launches Xiaoda, a work assistant that acts without being asked",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
-      "date": "Dec 25",
+      "title": "Z.ai releases open weights for its 754B-parameter GLM-5.4 model",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
+      "date": "Dec 26",
       "type": "launch"
+    },
+    {
+      "title": "SK Hynix to put $10B into an outside AI and chip fund in 2027",
+      "source": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735",
+      "date": "Dec 26",
+      "type": "funding"
     }
   ],
   "newsArchive": {
@@ -2807,6 +2786,22 @@
         "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
         "date": "Dec 25",
         "type": "launch"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "title": "Z.ai releases open weights for its 754B-parameter GLM-5.4 model",
+        "source": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
+        "date": "Dec 26",
+        "type": "launch"
+      },
+      {
+        "title": "SK Hynix to put $10B into an outside AI and chip fund in 2027",
+        "source": "Korea JoongAng Daily",
+        "url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735",
+        "date": "Dec 26",
+        "type": "funding"
       }
     ]
   },
