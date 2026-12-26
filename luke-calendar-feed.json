@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-25T17:50:33+00:00",
+"updated": "2026-12-26T11:50:30+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
-"to": "2027-04-23",
+"to": "2027-04-24",
 "events": [
 {
 "date": "2026-01-15",
@@ -26822,6 +26822,96 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "6o400n6s25i0o6scil1sqqhi5o_20270423T223000Z"
+},
+{
+"date": "2027-04-24",
+"time": "09:40",
+"endTime": "09:45",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "imou4av6de845tgv139sdfqgfc_20270424T134000Z"
+},
+{
+"date": "2027-04-24",
+"time": "09:45",
+"endTime": "10:15",
+"title": "Gym",
+"category": "Health",
+"src": "gcal",
+"gid": "70p190pd7r7pi0i07u7oj4gpdo_20270424T134500Z"
+},
+{
+"date": "2027-04-24",
+"time": "10:15",
+"endTime": "10:30",
+"title": "Shower",
+"category": "Health",
+"src": "gcal",
+"gid": "62tti5irhreboa8i2466t9u4v0_20270424T141500Z"
+},
+{
+"date": "2027-04-24",
+"time": "10:30",
+"endTime": "11:00",
+"title": "Self Care",
+"category": "Health",
+"src": "gcal",
+"gid": "kjrib548p0k0ip3ce04o79l1qg_20270424T143000Z"
+},
+{
+"date": "2027-04-24",
+"time": "11:00",
+"endTime": "12:00",
+"title": "Driving Practice",
+"category": "Personal",
+"src": "gcal",
+"gid": "8indbqis1shk0beppjjumgcb74_20270424T150000Z"
+},
+{
+"date": "2027-04-24",
+"time": "12:00",
+"endTime": "12:30",
+"title": "Lunch",
+"category": "Personal",
+"src": "gcal",
+"gid": "42ivrm8j1ha2d07jkpsv028ilc_20270424T160000Z"
+},
+{
+"date": "2027-04-24",
+"time": "13:00",
+"endTime": "14:00",
+"title": "Acting Practice",
+"category": "Personal",
+"src": "gcal",
+"gid": "59rtkjo0hgf8q3o28mu58snmfk_20270424T170000Z"
+},
+{
+"date": "2027-04-24",
+"time": "14:00",
+"endTime": "14:45",
+"title": "Fresh Air",
+"category": "Health",
+"src": "gcal",
+"gid": "ud05bv91kcaqvtj1j0hjbvfsqg_20270424T180000Z"
+},
+{
+"date": "2027-04-24",
+"time": "15:00",
+"endTime": "19:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "69gkd07uivbq8ou7dmtp51hm9s_20270424T190000Z"
+},
+{
+"date": "2027-04-24",
+"time": "19:00",
+"endTime": "20:00",
+"title": "Dinner",
+"category": "Personal",
+"src": "gcal",
+"gid": "tvukchmgbunm46ofq7mg8oekh8_20270424T230000Z"
 }
 ]
 }
