@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:55:32.686193+00:00",
+ "updated": "2026-12-26T18:34:57.405160+00:00",
  "symbols": {
   "^GSPC": {
    "price": 7431.1099,
@@ -161,13 +161,13 @@
    "high52": 54349.1211
   },
   "BTC-USD": {
-   "price": 49423.1602,
-   "priceTime": "2026-12-26T08:55:00-05:00",
+   "price": 49578.2109,
+   "priceTime": "2026-12-26T13:34:00-05:00",
    "priceDate": "2026-12-26",
    "session": "24h",
-   "prevClose": 49774.0312,
+   "prevClose": 49465.8594,
    "prevCloseDate": null,
-   "changePct": -0.7049,
+   "changePct": 0.2271,
    "history": [
     [
      "2026-12-16",
@@ -207,20 +207,20 @@
     ],
     [
      "2026-12-25",
-     49423.1602
+     49578.2109
     ]
    ],
    "low52": 43018.3359,
    "high52": 96929.3281
   },
   "ETH-USD": {
-   "price": 1577.46,
-   "priceTime": "2026-12-26T08:55:00-05:00",
+   "price": 1581.6,
+   "priceTime": "2026-12-26T13:34:00-05:00",
    "priceDate": "2026-12-26",
    "session": "24h",
-   "prevClose": 1590.6,
+   "prevClose": 1575.4301,
    "prevCloseDate": null,
-   "changePct": -0.8261,
+   "changePct": 0.3916,
    "history": [
     [
      "2026-12-16",
@@ -260,7 +260,7 @@
     ],
     [
      "2026-12-25",
-     1577.46
+     1581.6
     ]
    ],
    "low52": 1327.8859,
@@ -1075,13 +1075,13 @@
    "marketCap": 101503218035
   },
   "ES=F": {
-   "price": 7495.0,
+   "price": 7495.25,
    "priceTime": "2026-12-24T13:00:00-05:00",
    "priceDate": "2026-12-24",
    "session": "futures",
    "prevClose": 7441.5,
    "prevCloseDate": "2026-12-23",
-   "changePct": 0.7189,
+   "changePct": 0.7223,
    "history": [
     [
      "2026-12-11",
