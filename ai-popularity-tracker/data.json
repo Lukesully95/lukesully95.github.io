@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -792,39 +792,18 @@
   ],
   "news": [
     {
-      "title": "Z.ai releases open weights for its 754B-parameter GLM-5.4 model",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights",
-      "date": "Dec 26",
-      "type": "launch"
+      "title": "AI-assisted hackers hit accounts at 50+ Chinese payment firms, Caixin reports",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+      "date": "Dec 27",
+      "type": "policy"
     },
     {
-      "title": "SK Hynix to put $10B into an outside AI and chip fund in 2027",
-      "source": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735",
-      "date": "Dec 26",
-      "type": "funding"
-    },
-    {
-      "title": "SoftBank reportedly pauses IPO of the firm building OpenAI's Ohio campus",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
-      "date": "Dec 25",
-      "type": "funding"
-    },
-    {
-      "title": "AI services firm Straive files for a $323M India IPO",
-      "source": "Reuters, via MarketScreener",
-      "url": "https://www.marketscreener.com/news/eqt-backed-ai-services-firm-straive-files-for-ipo-in-india-ce7959dbda89f026",
-      "date": "Dec 25",
-      "type": "funding"
-    },
-    {
-      "title": "More AI researchers quit in 2026 to push for a slower pace",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "date": "Dec 25",
-      "type": "company"
+      "title": "Cambodia approves its 2026–2030 national AI strategy",
+      "source": "Asia Financial",
+      "url": "https://af.net/realtime/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy/",
+      "date": "Dec 27",
+      "type": "policy"
     }
   ],
   "newsArchive": {
@@ -2824,6 +2803,22 @@
         "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
         "date": "Dec 25",
         "type": "company"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "title": "AI-assisted hackers hit accounts at 50+ Chinese payment firms, Caixin reports",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+        "date": "Dec 27",
+        "type": "policy"
+      },
+      {
+        "title": "Cambodia approves its 2026–2030 national AI strategy",
+        "source": "Asia Financial",
+        "url": "https://af.net/realtime/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy/",
+        "date": "Dec 27",
+        "type": "policy"
       }
     ]
   },
