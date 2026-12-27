@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-26T11:50:30+00:00",
+"updated": "2026-12-27T11:50:16+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
-"to": "2027-04-24",
+"to": "2027-04-25",
 "events": [
 {
 "date": "2026-01-15",
@@ -26912,6 +26912,114 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "tvukchmgbunm46ofq7mg8oekh8_20270424T230000Z"
+},
+{
+"date": "2027-04-25",
+"time": "09:40",
+"endTime": "09:45",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "imou4av6de845tgv139sdfqgfc_20270425T134000Z"
+},
+{
+"date": "2027-04-25",
+"time": "10:15",
+"endTime": "10:30",
+"title": "Shower",
+"category": "Health",
+"src": "gcal",
+"gid": "62tti5irhreboa8i2466t9u4v0_20270425T141500Z"
+},
+{
+"date": "2027-04-25",
+"time": "10:30",
+"endTime": "11:00",
+"title": "Self Care",
+"category": "Health",
+"src": "gcal",
+"gid": "kjrib548p0k0ip3ce04o79l1qg_20270425T143000Z"
+},
+{
+"date": "2027-04-25",
+"time": "11:00",
+"endTime": "12:00",
+"title": "Driving Practice",
+"category": "Personal",
+"src": "gcal",
+"gid": "8indbqis1shk0beppjjumgcb74_20270425T150000Z"
+},
+{
+"date": "2027-04-25",
+"time": "12:00",
+"endTime": "13:00",
+"title": "Guitar",
+"category": "Personal",
+"src": "gcal",
+"gid": "uq9586novcuokp5irr2cbhr5l4_20270425T160000Z"
+},
+{
+"date": "2027-04-25",
+"time": "13:00",
+"endTime": "14:00",
+"title": "Acting Practice",
+"category": "Personal",
+"src": "gcal",
+"gid": "59rtkjo0hgf8q3o28mu58snmfk_20270425T170000Z"
+},
+{
+"date": "2027-04-25",
+"time": "14:00",
+"endTime": "14:30",
+"title": "Lunch",
+"category": "Personal",
+"src": "gcal",
+"gid": "k6rvm2hh1brfkj16vtr338ulhk_20270425T180000Z"
+},
+{
+"date": "2027-04-25",
+"time": "14:30",
+"endTime": "15:30",
+"title": "Swim",
+"category": "Personal",
+"src": "gcal",
+"gid": "fe2ui2ck2s0k37dsnhq53t7pus_20270425T183000Z"
+},
+{
+"date": "2027-04-25",
+"time": "15:30",
+"endTime": "16:15",
+"title": "Fresh Air",
+"category": "Health",
+"src": "gcal",
+"gid": "g3msovdovkocvr8ok397vo58fs_20270425T193000Z"
+},
+{
+"date": "2027-04-25",
+"time": "16:15",
+"endTime": "18:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "9dubdvbm3bjd0dlbft7e52uig0_20270425T201500Z"
+},
+{
+"date": "2027-04-25",
+"time": "18:00",
+"endTime": "19:00",
+"title": "Dinner",
+"category": "Personal",
+"src": "gcal",
+"gid": "6smo7sl0hedgm4a1h8tn1hpthg_20270425T220000Z"
+},
+{
+"date": "2027-04-25",
+"time": "19:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "8ek30t7iu3ek0d5fsui0krof58_20270425T230000Z"
 }
 ]
 }
