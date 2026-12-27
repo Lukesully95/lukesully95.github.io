@@ -804,6 +804,27 @@
       "url": "https://af.net/realtime/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy/",
       "date": "Dec 27",
       "type": "policy"
+    },
+    {
+      "title": "SK hynix starts mass production of HBM4E memory for AI chips",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+      "date": "Dec 27",
+      "type": "launch"
+    },
+    {
+      "title": "North Korean hackers used US chatbots in $400M crypto theft, WSJ finds",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
+      "date": "Dec 26",
+      "type": "research"
+    },
+    {
+      "title": "Amazon in slow talks to allow OpenAI and Meta shopping agents, FT reports",
+      "source": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/",
+      "date": "Dec 26",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -2819,6 +2840,27 @@
         "url": "https://af.net/realtime/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy/",
         "date": "Dec 27",
         "type": "policy"
+      },
+      {
+        "title": "SK hynix starts mass production of HBM4E memory for AI chips",
+        "source": "The Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+        "date": "Dec 27",
+        "type": "launch"
+      },
+      {
+        "title": "North Korean hackers used US chatbots in $400M crypto theft, WSJ finds",
+        "source": "The Express Tribune",
+        "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
+        "date": "Dec 26",
+        "type": "research"
+      },
+      {
+        "title": "Amazon in slow talks to allow OpenAI and Meta shopping agents, FT reports",
+        "source": "Stock Analysis",
+        "url": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/",
+        "date": "Dec 26",
+        "type": "company"
       }
     ]
   },
@@ -3387,9 +3429,9 @@
               "maker": "AI song maker",
               "users": 100000000,
               "metric": "Total",
-              "asOf": "Feb 2026 (over 100M)",
-              "source": "Sacra",
-              "sourceUrl": "https://sacra.com/c/suno/",
+              "asOf": "2026 (over 100M)",
+              "source": "Suno",
+              "sourceUrl": "https://suno.com/careers",
               "color": "#ea580c",
               "colors": [
                 "#ea580c",
@@ -3406,7 +3448,7 @@
                   "users": 100000000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "BandLab",
@@ -3469,9 +3511,9 @@
               "maker": "AI song maker",
               "users": 10000000,
               "metric": "Total",
-              "asOf": "Jan 2026 (nearly 10M)",
-              "source": "Superprompt",
-              "sourceUrl": "https://superprompt.com/blog/best-ai-music-generators",
+              "asOf": "Aug 2026 (nearly 10M)",
+              "source": "invideo",
+              "sourceUrl": "https://invideo.io/blog/mureka-ai-music-generator/",
               "color": "#4c1d95",
               "colors": [
                 "#4c1d95",
@@ -3480,7 +3522,11 @@
               "url": "https://www.mureka.ai/",
               "history": [
                 {
-                  "date": "2026-01",
+                  "date": "2025-09",
+                  "users": 10000000
+                },
+                {
+                  "date": "2026-08",
                   "users": 10000000
                 }
               ],
@@ -3546,7 +3592,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-27"
     },
     {
       "id": "voice",
@@ -3871,7 +3917,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-27"
     },
     {
       "id": "coding",
@@ -4142,11 +4188,11 @@
             {
               "name": "Mailchimp",
               "maker": "Email marketing",
-              "users": 800000,
+              "users": 900000,
               "metric": "Customers",
-              "asOf": "2021 (last official count of paying customers)",
-              "source": "Expanded Ramblings",
-              "sourceUrl": "https://expandedramblings.com/index.php/mailchimp-statistics/",
+              "asOf": "Jul 2023 (last official count of paying customers)",
+              "source": "Intuit fact sheet",
+              "sourceUrl": "https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-fact-sheet-document-icom-20240401.pdf",
               "color": "#ca8a04",
               "colors": [
                 "#ca8a04",
@@ -4157,31 +4203,13 @@
                 {
                   "date": "2021-09",
                   "users": 800000
-                }
-              ],
-              "proof": "Reported"
-            },
-            {
-              "name": "MailerLite",
-              "maker": "Email marketing",
-              "users": 645000,
-              "metric": "Customers",
-              "asOf": "Oct 2026 (over 645K)",
-              "source": "Jotform",
-              "sourceUrl": "https://www.jotform.com/blog/best-email-marketing-services/",
-              "color": "#16a34a",
-              "colors": [
-                "#16a34a",
-                "#86efac"
-              ],
-              "url": "https://www.mailerlite.com/",
-              "history": [
+                },
                 {
-                  "date": "2026-10",
-                  "users": 645000
+                  "date": "2023-07",
+                  "users": 900000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             },
             {
               "name": "Brevo",
@@ -4330,9 +4358,9 @@
               "maker": "Marketing automation",
               "users": 180000,
               "metric": "Customers",
-              "asOf": "Nov 2026",
-              "source": "Marketing Chief",
-              "sourceUrl": "https://marketingchief.com/about-us/top-10-ai-marketing-platforms",
+              "asOf": "2026 (over 180K)",
+              "source": "ActiveCampaign",
+              "sourceUrl": "https://www.activecampaign.com/about",
               "color": "#1d4ed8",
               "colors": [
                 "#1d4ed8",
@@ -4345,7 +4373,33 @@
                   "users": 180000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
+            },
+            {
+              "name": "MailerLite",
+              "maker": "Email marketing",
+              "users": 154600,
+              "metric": "Customers",
+              "asOf": "Sep 2026 (paying, counts its whole parent company Vercom)",
+              "source": "Vercom investor deck",
+              "sourceUrl": "https://vercom.pl/wp-content/uploads/2026/11/Vercom-investor-presentation-2026Q3-vF.pdf",
+              "color": "#16a34a",
+              "colors": [
+                "#16a34a",
+                "#86efac"
+              ],
+              "url": "https://www.mailerlite.com/",
+              "history": [
+                {
+                  "date": "2025-09",
+                  "users": 111500
+                },
+                {
+                  "date": "2026-09",
+                  "users": 154600
+                }
+              ],
+              "proof": "Official"
             },
             {
               "name": "Semrush",
@@ -4402,7 +4456,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-27"
     },
     {
       "id": "crm",
@@ -4680,7 +4734,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-24"
+      "checkedAt": "2026-12-27"
     },
     {
       "id": "finance",
