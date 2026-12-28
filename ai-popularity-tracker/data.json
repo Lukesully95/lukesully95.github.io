@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -792,39 +792,11 @@
   ],
   "news": [
     {
-      "title": "AI-assisted hackers hit accounts at 50+ Chinese payment firms, Caixin reports",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
-      "date": "Dec 27",
+      "title": "Trump says he won't veto the AI chip export bill passed by Congress",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "date": "Dec 28",
       "type": "policy"
-    },
-    {
-      "title": "Cambodia approves its 2026–2030 national AI strategy",
-      "source": "Asia Financial",
-      "url": "https://af.net/realtime/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy/",
-      "date": "Dec 27",
-      "type": "policy"
-    },
-    {
-      "title": "SK hynix starts mass production of HBM4E memory for AI chips",
-      "source": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
-      "date": "Dec 27",
-      "type": "launch"
-    },
-    {
-      "title": "North Korean hackers used US chatbots in $400M crypto theft, WSJ finds",
-      "source": "The Express Tribune",
-      "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report",
-      "date": "Dec 26",
-      "type": "research"
-    },
-    {
-      "title": "Amazon in slow talks to allow OpenAI and Meta shopping agents, FT reports",
-      "source": "Stock Analysis",
-      "url": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/",
-      "date": "Dec 26",
-      "type": "company"
     }
   ],
   "newsArchive": {
@@ -2861,6 +2833,15 @@
         "url": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/",
         "date": "Dec 26",
         "type": "company"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "title": "Trump says he won't veto the AI chip export bill passed by Congress",
+        "source": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+        "date": "Dec 28",
+        "type": "policy"
       }
     ]
   },
