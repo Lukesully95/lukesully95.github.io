@@ -797,6 +797,34 @@
       "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
       "date": "Dec 28",
       "type": "policy"
+    },
+    {
+      "title": "Google adds limits so Gemini models can't help break common encryption",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "date": "Dec 27",
+      "type": "policy"
+    },
+    {
+      "title": "DeepSeek and Moonshot lean on Huawei chips to rely less on Nvidia",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+      "date": "Dec 27",
+      "type": "company"
+    },
+    {
+      "title": "South Korea says firms are responsible for data their AI agents handle",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services",
+      "date": "Dec 28",
+      "type": "policy"
+    },
+    {
+      "title": "Geoffrey Hinton wants FDA-style testing before AI systems are released",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64443639/godfather-of-ai-geoffrey-hinton-says-2027-could-bring-a-chernobyl-disaster",
+      "date": "Dec 27",
+      "type": "policy"
     }
   ],
   "newsArchive": {
@@ -2842,6 +2870,34 @@
         "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
         "date": "Dec 28",
         "type": "policy"
+      },
+      {
+        "title": "Google adds limits so Gemini models can't help break common encryption",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "date": "Dec 27",
+        "type": "policy"
+      },
+      {
+        "title": "DeepSeek and Moonshot lean on Huawei chips to rely less on Nvidia",
+        "source": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+        "date": "Dec 27",
+        "type": "company"
+      },
+      {
+        "title": "South Korea says firms are responsible for data their AI agents handle",
+        "source": "The Korea Times",
+        "url": "https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services",
+        "date": "Dec 28",
+        "type": "policy"
+      },
+      {
+        "title": "Geoffrey Hinton wants FDA-style testing before AI systems are released",
+        "source": "Benzinga",
+        "url": "https://www.benzinga.com/markets/tech/26/12/64443639/godfather-of-ai-geoffrey-hinton-says-2027-could-bring-a-chernobyl-disaster",
+        "date": "Dec 27",
+        "type": "policy"
       }
     ]
   },
@@ -4155,7 +4211,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2026-12-28"
     },
     {
       "id": "marketing",
@@ -4939,6 +4995,36 @@
               "proof": "Official"
             },
             {
+              "name": "Payhawk",
+              "maker": "Cards and expenses",
+              "users": 7000,
+              "metric": "Customers",
+              "asOf": "Dec 2026 (over 7,000)",
+              "source": "Payhawk",
+              "sourceUrl": "https://payhawk.com/about",
+              "color": "#7c3aed",
+              "colors": [
+                "#7c3aed",
+                "#c4b5fd"
+              ],
+              "url": "https://payhawk.com/",
+              "history": [
+                {
+                  "date": "2026-02",
+                  "users": 5000
+                },
+                {
+                  "date": "2026-11",
+                  "users": 6000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 7000
+                }
+              ],
+              "proof": "Official"
+            },
+            {
               "name": "Tipalti",
               "maker": "Supplier payments",
               "users": 6500,
@@ -4959,37 +5045,11 @@
                 }
               ],
               "proof": "Official"
-            },
-            {
-              "name": "Payhawk",
-              "maker": "Cards and expenses",
-              "users": 6000,
-              "metric": "Customers",
-              "asOf": "Nov 2026 (over 6,000)",
-              "source": "Accountio",
-              "sourceUrl": "https://accountio.co.uk/vendors/compare/payhawk-vs-pleo/",
-              "color": "#7c3aed",
-              "colors": [
-                "#7c3aed",
-                "#c4b5fd"
-              ],
-              "url": "https://payhawk.com/",
-              "history": [
-                {
-                  "date": "2026-02",
-                  "users": 5000
-                },
-                {
-                  "date": "2026-11",
-                  "users": 6000
-                }
-              ],
-              "proof": "Reported"
             }
           ]
         }
       ],
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2026-12-28"
     },
     {
       "id": "legal",
@@ -5266,9 +5326,9 @@
               "maker": "Plaintiff law firms",
               "users": 2000,
               "metric": "Customers",
-              "asOf": "Dec 2026 (nearly 2,000)",
-              "source": "NewMarketPitch",
-              "sourceUrl": "https://newmarketpitch.com/blogs/news/legaltech-top-startups",
+              "asOf": "Sep 2026 (nearly 2,000)",
+              "source": "Eve press release",
+              "sourceUrl": "https://www.businesswire.com/news/home/20261028908176/en/More-Than-350000-Plaintiff-Cases-Now-Run-on-Eve-Up-75-Since-June",
               "color": "#be185d",
               "colors": [
                 "#be185d",
@@ -5277,16 +5337,24 @@
               "url": "https://www.eve.legal/",
               "history": [
                 {
-                  "date": "2026-12",
+                  "date": "2026-04",
+                  "users": 1000
+                },
+                {
+                  "date": "2026-06",
+                  "users": 1400
+                },
+                {
+                  "date": "2026-09",
                   "users": 2000
                 }
               ],
-              "proof": "Reported"
+              "proof": "Official"
             }
           ]
         }
       ],
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2026-12-28"
     },
     {
       "id": "education",
