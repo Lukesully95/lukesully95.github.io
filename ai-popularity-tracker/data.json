@@ -4049,6 +4049,40 @@
           "label": "By total users",
           "items": [
             {
+              "name": "Replit",
+              "maker": "AI app builder",
+              "users": 60000000,
+              "metric": "Total",
+              "asOf": "Sep 2026 (over 60M)",
+              "source": "Replit",
+              "sourceUrl": "https://replit.com/news/replit-opens-london-office",
+              "color": "#ea580c",
+              "colors": [
+                "#ea580c",
+                "#fdba74"
+              ],
+              "url": "https://replit.com/",
+              "history": [
+                {
+                  "date": "2025-01",
+                  "users": 34000000
+                },
+                {
+                  "date": "2025-10",
+                  "users": 40000000
+                },
+                {
+                  "date": "2026-03",
+                  "users": 50000000
+                },
+                {
+                  "date": "2026-09",
+                  "users": 60000000
+                }
+              ],
+              "proof": "Official"
+            },
+            {
               "name": "GitHub Copilot",
               "maker": "Microsoft",
               "users": 50000000,
@@ -4077,36 +4111,6 @@
                 },
                 {
                   "date": "2026-07",
-                  "users": 50000000
-                }
-              ],
-              "proof": "Official"
-            },
-            {
-              "name": "Replit",
-              "maker": "AI app builder",
-              "users": 50000000,
-              "metric": "Total",
-              "asOf": "Mar 2026 (over 50M)",
-              "source": "Replit",
-              "sourceUrl": "https://replit.com/blog/replit-raises-400-million-dollars",
-              "color": "#ea580c",
-              "colors": [
-                "#ea580c",
-                "#fdba74"
-              ],
-              "url": "https://replit.com/",
-              "history": [
-                {
-                  "date": "2025-01",
-                  "users": 34000000
-                },
-                {
-                  "date": "2025-10",
-                  "users": 40000000
-                },
-                {
-                  "date": "2026-03",
                   "users": 50000000
                 }
               ],
