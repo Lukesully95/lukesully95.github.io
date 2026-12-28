@@ -42,7 +42,7 @@ NVS,Novartis AG,NYSE,288109527040
 PM,Philip Morris International Inc,NYSE,287369330688
 RTX,RTX Corporation,NYSE,285244751872
 AZN,AstraZeneca PLC,NYSE,276793524224
-SHEL,Shell PLC,NYSE,274560811008
+SHEL,Shell PLC,NYSE,274460459008
 TMO,Thermo Fisher Scientific Inc,NYSE,269835599872
 CAT,"Caterpillar, Inc.",NYSE,269422313472
 NFLX,"Netflix, Inc.",NASDAQ,269333905408
@@ -118,7 +118,7 @@ VRTX,Vertex Pharmaceuticals Incorporated,NASDAQ,133211226112
 ACN,Accenture plc,NYSE,133150834688
 PGR,Progressive Corporation,NYSE,133044551680
 ETN,"Eaton Corporation, PLC",NYSE,130256281600
-SNY,Sanofi,NASDAQ,130140938240
+SNY,Sanofi,NASDAQ,130141511680
 PLD,"Prologis, Inc.",NYSE,129350926336
 MO,"Altria Group, Inc.",NYSE,128783286272
 BA,Boeing Company,NYSE,128551223296
@@ -2723,7 +2723,6 @@ ALRS,Alerus Financial Corporation,NASDAQ,722325568
 SNDX,"Syndax Pharmaceuticals, Inc.",NASDAQ,721126336
 RIGL,"Rigel Pharmaceuticals, Inc.",NASDAQ,719493184
 OOMA,"Ooma, Inc.",NYSE,716128000
-CPAC,Cementos Pacasmayo S.A.A.,NYSE,715794624
 FINV,FinVolution Group,NYSE,715364800
 SGMT,Sagimet Biosciences Inc.,NASDAQ,714392512
 PMT,PennyMac Mortgage Investment Trust,NYSE,714187264
@@ -3072,8 +3071,8 @@ EBF,"Ennis, Inc.",NYSE,467872672
 EVEX,"Eve Holding, Inc.",NYSE,466988384
 GCGR,General Catalyst Global Resilience Merger Corp.,NASDAQ,466942944
 ETO,Eaton Vance Tax-Advantage Global Dividend Opp,NYSE,466734176
+VALN,Valneva SE,NASDAQ,466419200
 ACIC,American Coastal Insurance Corporation,NASDAQ,466271392
-VALN,Valneva SE,NASDAQ,466125056
 MAMA,"Mama's Creations, Inc.",NASDAQ,465898464
 BGY,Blackrock Enhanced International Dividend Trust,NYSE,464852160
 LAC,Lithium Americas Corp.,NYSE,464121760
@@ -3414,7 +3413,7 @@ FTW,Presidio Production Company,NYSE,325733888
 API,"Agora, Inc.",NASDAQ,325516672
 FBYD,"Falcon's Beyond Global, Inc.",NASDAQ,325388800
 VKI,Invesco Advantage Municipal Income Trust II,NYSE American,325325440
-AWP,abrdn Global Premier Properties Fund,NYSE,324909952
+AWP,Aberdeen World Property Fund,NYSE,324909952
 ARL,"American Realty Investors, Inc.",NYSE,324817600
 PMTR,Perimeter Acquisition Corp. I,NASDAQ,324592512
 QTTB,Q32 Bio Inc.,NASDAQ,324075648
@@ -3886,6 +3885,7 @@ ANIK,Anika Therapeutics Inc.,NASDAQ,197446912
 KLTR,"Kaltura, Inc.",NASDAQ,197225296
 AGXI,"Ace Green Holdings, Inc.",NASDAQ,197144144
 FEAM,"5E Advanced Materials, Inc.",NASDAQ,197050448
+YOUL,Youlife Group Inc.,NASDAQ,196615744
 RDCM,Radcom Ltd.,NASDAQ,196324832
 LEDR,Leader's Advantage Acquisition Corp.,NASDAQ,196173360
 CADL,"Candel Therapeutics, Inc.",NASDAQ,196114848
@@ -5263,7 +5263,6 @@ HPAI,Helport AI Limited,NASDAQ,9974040
 QH,Quhuo Limited,NASDAQ,9903384
 HTCO,High-Trend International Group,NASDAQ,9878696
 PTN,"Palatin Technologies, Inc.",NASDAQ,9862879
-YOUL,Youlife Group Inc.,NASDAQ,9830787
 FEMY,Femasys Inc.,NASDAQ,9824874
 BRN,"Barnwell Industries, Inc.",NYSE American,9822785
 ATCX,Atlas Critical Minerals Corporation,NASDAQ,9760005
@@ -5276,6 +5275,7 @@ WETO,Wetour Robotics Limited,NASDAQ,9373821
 GYRO,"Gyrodyne , LLC",NASDAQ,9369053
 BTBD,"BT Brands, Inc.",NASDAQ,9319760
 VEEA,Veea Inc.,NASDAQ,9283054
+SRTM,Stratum Holdings Corp.,NASDAQ,9239144
 EVRL,Everli Global Holdings,NASDAQ,9143308
 GUTS,"Fractyl Health, Inc.",NASDAQ,9142187
 FGI,FGI Industries Ltd.,NASDAQ,9076781
@@ -5309,6 +5309,7 @@ BSEM,"BioStem Technologies, Inc.",NASDAQ,8265990
 MODD,"Modular Medical, Inc.",NASDAQ,8236451
 LZMH,LZ Technology Holdings Limited,NASDAQ,8227035
 KYNB,"Kyntra Bio, Inc.",NASDAQ,8221469
+SMX,SMX (Security Matters) Public Limited Company,NASDAQ,8186436
 CLWT,Euro Tech Holdings Company Limited,NASDAQ,8184143
 CCTG,CCSC Technology International Holdings Limited,NASDAQ,8141318
 JCSE,JE Cleantech Holdings Limited,NASDAQ,8129666
@@ -5425,7 +5426,6 @@ VTGN,"Vistagen Therapeutics, Inc.",NASDAQ,5057372
 SNES,"SenesTech, Inc.",NASDAQ,5049672
 SPHL,Springview Holdings Ltd,NASDAQ,5044217
 BAOS,Baosheng Media Group Holdings Limited,NASDAQ,5038842
-PULM,"Pulmatrix, Inc.",NASDAQ,5032849
 ADXN,Addex Therapeutics Ltd,NASDAQ,5016870
 FRTT,Fort Technology Inc.,NASDAQ,5013551
 AIMD,"Ainos, Inc.",NASDAQ,5001611
@@ -5569,6 +5569,7 @@ DFLI,Dragonfly Energy Holdings Corp,NASDAQ,2806362
 FLYE,"Fly-E Group, Inc.",NASDAQ,2775056
 RITR,Reitar Logtech Holdings Limited,NASDAQ,2771726
 AKAN,Akanda Corp.,NASDAQ,2771440
+TRAW,"Traws Pharma, Inc.",NASDAQ,2766287
 RDHL,Redhill Biopharma Ltd.,NASDAQ,2748960
 RENX,RenX Enterprises Corp.,NASDAQ,2731193
 NUR,Nuran Wireless Inc.,NASDAQ,2678032
@@ -5604,7 +5605,6 @@ AMST,Amesite Inc.,NASDAQ,2236774
 CTNT,Cheetah Net Supply Chain Service Inc.,NASDAQ,2236174
 XELB,"Xcel Brands, Inc",NASDAQ,2208884
 ICU,SeaStar Medical Holding Corporation,NASDAQ,2199979
-SMX,SMX (Security Matters) Public Limited Company,NASDAQ,2190429
 AIRE,reAlpha Tech Corp.,NASDAQ,2171719
 AGMH,AGM Group Holdings Inc.,NASDAQ,2162670
 ELPW,Elong Power Holding Limited,NASDAQ,2160256
@@ -5635,7 +5635,6 @@ MKZR,"MacKenzie Realty Capital, Inc.",NASDAQ,1813813
 AGRZ,Agroz Inc.,NASDAQ,1804801
 GNPX,"Genprex, Inc.",NASDAQ,1801916
 JYD,Jayud Global Logistics Limited,NASDAQ,1793286
-UPLD,"Upland Software, Inc.",NASDAQ,1788379
 ISPC,iSpecimen Inc.,NASDAQ,1783262
 FBGL,FBS Global Limited,NASDAQ,1741529
 YHC,LQR House Inc.,NASDAQ,1740649
@@ -5751,8 +5750,8 @@ OPTT,"Ocean Power Technologies, Inc.",NYSE American,627000
 ABTS,Abits Group Inc,NASDAQ,615155
 OGEN,Oragenics Inc.,NYSE American,579612
 EDBL,Edible Garden AG Incorporated,NASDAQ,564631
+ENLV,Enlivex Ltd.,NASDAQ,533533
 XXII,"22nd Century Group, Inc",NASDAQ,462270
-SRTM,Stratum Holdings Corp.,NASDAQ,461957
 AXG,Solowin Holdings,NASDAQ,457760
 RIME,"Algorhythm Holdings, Inc.",NASDAQ,433795
 RUBI,Rubico Inc.,NASDAQ,390379
@@ -5764,7 +5763,6 @@ SPRC,SciSparc Ltd.,NASDAQ,315064
 GMEX,GMEX ROBOTICS CORPORATION,NASDAQ,312254
 FBLG,"FibroBiologics, Inc.",NASDAQ,306506
 CODX,"Co-Diagnostics, Inc.",NASDAQ,266107
-TRAW,"Traws Pharma, Inc.",NASDAQ,184419
 IMCC,IM Cannabis Corp.,NASDAQ,183517
 VRAX,Virax Biolabs Group Limited,NASDAQ,161667
 UK,Ucommune International Ltd,NASDAQ,155928
@@ -5772,7 +5770,6 @@ TDTH,Trident Digital Tech Holdings Ltd,NASDAQ,122285
 TCRX,"TScan Therapeutics, Inc.",NASDAQ,119833
 BOXL,Boxlight Corporation,NASDAQ,113677
 FRGT,"Freight Technologies, Inc.",NASDAQ,109285
-ENLV,Enlivex Ltd.,NASDAQ,106706
 HUBC,Hub Cyber Security Ltd.,NASDAQ,99394
 SXTC,"China SXT Pharmaceuticals, Inc.",NASDAQ,71812
 NIVF,NewGen Global Limited,NASDAQ,42208
@@ -5780,6 +5777,7 @@ LGHL,Lion Group Holding Ltd.,NASDAQ,28954
 HCAI,"Huachen AI Parking Management Technology Holding Co., Ltd.",NASDAQ,9179
 RETO,"ReTo Eco-Solutions, Inc.",NASDAQ,9057
 ADBT,"Advasa Holdings, Inc.",NASDAQ,0
+MTXL,"Eos SENOLYTIX, Inc.",NASDAQ,0
 FBLL,Football Manager SPAC Inc.,NASDAQ,0
 FTRA,FutureCorp Space Acquisition 1,NYSE,0
 DPU,Nexpu Ltd.,NASDAQ,0
