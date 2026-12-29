@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -792,39 +792,25 @@
   ],
   "news": [
     {
-      "title": "Trump says he won't veto the AI chip export bill passed by Congress",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
-      "date": "Dec 28",
+      "title": "Trump won't sign AI chip export bill but will let it become law",
+      "source": "The Philadelphia Inquirer (AP)",
+      "url": "https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html",
+      "date": "Dec 29",
       "type": "policy"
     },
     {
-      "title": "Google adds limits so Gemini models can't help break common encryption",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "date": "Dec 27",
+      "title": "China's legislature takes up a draft national AI law this week",
+      "source": "People's Daily (Xinhua)",
+      "url": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
+      "date": "Dec 29",
       "type": "policy"
     },
     {
-      "title": "DeepSeek and Moonshot lean on Huawei chips to rely less on Nvidia",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
-      "date": "Dec 27",
+      "title": "Reuters: AI grew smarter, more lucrative and harder to control in 2026",
+      "source": "U.S. News (Reuters)",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
+      "date": "Dec 29",
       "type": "company"
-    },
-    {
-      "title": "South Korea says firms are responsible for data their AI agents handle",
-      "source": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services",
-      "date": "Dec 28",
-      "type": "policy"
-    },
-    {
-      "title": "Geoffrey Hinton wants FDA-style testing before AI systems are released",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64443639/godfather-of-ai-geoffrey-hinton-says-2027-could-bring-a-chernobyl-disaster",
-      "date": "Dec 27",
-      "type": "policy"
     }
   ],
   "newsArchive": {
@@ -2898,6 +2884,29 @@
         "url": "https://www.benzinga.com/markets/tech/26/12/64443639/godfather-of-ai-geoffrey-hinton-says-2027-could-bring-a-chernobyl-disaster",
         "date": "Dec 27",
         "type": "policy"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "title": "Trump won't sign AI chip export bill but will let it become law",
+        "source": "The Philadelphia Inquirer (AP)",
+        "url": "https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html",
+        "date": "Dec 29",
+        "type": "policy"
+      },
+      {
+        "title": "China's legislature takes up a draft national AI law this week",
+        "source": "People's Daily (Xinhua)",
+        "url": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
+        "date": "Dec 29",
+        "type": "policy"
+      },
+      {
+        "title": "Reuters: AI grew smarter, more lucrative and harder to control in 2026",
+        "source": "U.S. News (Reuters)",
+        "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
+        "date": "Dec 29",
+        "type": "company"
       }
     ]
   },
