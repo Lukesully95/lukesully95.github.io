@@ -811,6 +811,20 @@
       "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
       "date": "Dec 29",
       "type": "company"
+    },
+    {
+      "title": "Anthropic pulls hidden device-checking code from its Claude desktop app",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+      "date": "Dec 28",
+      "type": "company"
+    },
+    {
+      "title": "Startup funding hits a record $800B+ in 2026, led by AI",
+      "source": "Crunchbase News",
+      "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+      "date": "Dec 28",
+      "type": "funding"
     }
   ],
   "newsArchive": {
@@ -2907,6 +2921,20 @@
         "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
         "date": "Dec 29",
         "type": "company"
+      },
+      {
+        "title": "Anthropic pulls hidden device-checking code from its Claude desktop app",
+        "source": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+        "date": "Dec 28",
+        "type": "company"
+      },
+      {
+        "title": "Startup funding hits a record $800B+ in 2026, led by AI",
+        "source": "Crunchbase News",
+        "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+        "date": "Dec 28",
+        "type": "funding"
       }
     ]
   },
@@ -2923,11 +2951,11 @@
             {
               "name": "CapCut",
               "maker": "ByteDance",
-              "users": 736000000,
+              "users": 700000000,
               "metric": "Monthly",
-              "asOf": "Jan 2026 (mobile, estimate)",
-              "source": "a16z / Sensor Tower",
-              "sourceUrl": "https://a16z.com/100-gen-ai-apps-6/",
+              "asOf": "Nov 2026 (over 700M)",
+              "source": "CapCut",
+              "sourceUrl": "https://www.capcut.com/newsroom/capcut-world-london",
               "color": "#111827",
               "colors": [
                 "#111827",
@@ -2936,11 +2964,15 @@
               "url": "https://www.capcut.com/",
               "history": [
                 {
-                  "date": "2026-01",
-                  "users": 736000000
+                  "date": "2026-09",
+                  "users": 660000000
+                },
+                {
+                  "date": "2026-11",
+                  "users": 700000000
                 }
               ],
-              "proof": "Estimate"
+              "proof": "Official"
             },
             {
               "name": "Jimeng AI",
@@ -3162,7 +3194,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-29"
     },
     {
       "id": "image",
@@ -3459,7 +3491,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-29"
     },
     {
       "id": "music",
@@ -3782,7 +3814,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-29"
     },
     {
       "id": "writing",
@@ -5617,7 +5649,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-29"
     }
   ]
 }
