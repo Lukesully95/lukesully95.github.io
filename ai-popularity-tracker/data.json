@@ -799,11 +799,32 @@
       "type": "company"
     },
     {
-      "title": "Anthropic removes hidden device-scanning module from Claude Desktop after backlash",
+      "title": "Hacker steals code for two Gemini 4 models from Google test system",
       "source": "BleepingComputer",
-      "url": "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
-      "date": "Dec 30",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "date": "Dec 29",
       "type": "company"
+    },
+    {
+      "title": "Five top AI CEOs will testify to Congress on safety Feb. 9",
+      "source": "Techstrong.ai",
+      "url": "https://techstrong.ai/articles/top-ai-ceos-agree-to-testify-before-congress-on-safety-and-regulation-in-february/",
+      "date": "Dec 29",
+      "type": "policy"
+    },
+    {
+      "title": "Report: Oracle to borrow nearly $16B from Broadcom for OpenAI chips",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
+      "date": "Dec 29",
+      "type": "funding"
+    },
+    {
+      "title": "1X delivers its first Neo home robots, starting with friends and family",
+      "source": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/12/29/1x-begins-neo-humanoid-deliveries-to-friends-and-family-plans-wider-rollout-in-2027/",
+      "date": "Dec 29",
+      "type": "launch"
     }
   ],
   "newsArchive": {
@@ -2925,11 +2946,32 @@
         "type": "company"
       },
       {
-        "title": "Anthropic removes hidden device-scanning module from Claude Desktop after backlash",
+        "title": "Hacker steals code for two Gemini 4 models from Google test system",
         "source": "BleepingComputer",
-        "url": "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
-        "date": "Dec 30",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "date": "Dec 29",
         "type": "company"
+      },
+      {
+        "title": "Five top AI CEOs will testify to Congress on safety Feb. 9",
+        "source": "Techstrong.ai",
+        "url": "https://techstrong.ai/articles/top-ai-ceos-agree-to-testify-before-congress-on-safety-and-regulation-in-february/",
+        "date": "Dec 29",
+        "type": "policy"
+      },
+      {
+        "title": "Report: Oracle to borrow nearly $16B from Broadcom for OpenAI chips",
+        "source": "Reuters via MarketScreener",
+        "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
+        "date": "Dec 29",
+        "type": "funding"
+      },
+      {
+        "title": "1X delivers its first Neo home robots, starting with friends and family",
+        "source": "The AI Insider",
+        "url": "https://theaiinsider.tech/2026/12/29/1x-begins-neo-humanoid-deliveries-to-friends-and-family-plans-wider-rollout-in-2027/",
+        "date": "Dec 29",
+        "type": "launch"
       }
     ]
   },
@@ -3665,7 +3707,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-30"
     },
     {
       "id": "voice",
@@ -3990,7 +4032,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-30"
     },
     {
       "id": "coding",
@@ -4533,7 +4575,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-30"
     },
     {
       "id": "crm",
@@ -4703,9 +4745,9 @@
             {
               "name": "Attio",
               "maker": "AI-native CRM",
-              "users": 35000,
+              "users": 36000,
               "metric": "Customers",
-              "asOf": "Dec 2026 (over 35K)",
+              "asOf": "Dec 2026 (over 36K)",
               "source": "Attio",
               "sourceUrl": "https://attio.com/about",
               "color": "#18181b",
@@ -4721,7 +4763,7 @@
                 },
                 {
                   "date": "2026-12",
-                  "users": 35000
+                  "users": 36000
                 }
               ],
               "proof": "Official"
@@ -4811,7 +4853,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-30"
     },
     {
       "id": "finance",
