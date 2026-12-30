@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-30",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -792,39 +792,18 @@
   ],
   "news": [
     {
-      "title": "Trump won't sign AI chip export bill but will let it become law",
-      "source": "The Philadelphia Inquirer (AP)",
-      "url": "https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html",
-      "date": "Dec 29",
-      "type": "policy"
-    },
-    {
-      "title": "China's legislature takes up a draft national AI law this week",
-      "source": "People's Daily (Xinhua)",
-      "url": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
-      "date": "Dec 29",
-      "type": "policy"
-    },
-    {
-      "title": "Reuters: AI grew smarter, more lucrative and harder to control in 2026",
-      "source": "U.S. News (Reuters)",
-      "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
-      "date": "Dec 29",
+      "title": "FT: OpenAI misses Q4 sales targets after $13.5B quarterly cash burn",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/",
+      "date": "Dec 30",
       "type": "company"
     },
     {
-      "title": "Anthropic pulls hidden device-checking code from its Claude desktop app",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
-      "date": "Dec 28",
+      "title": "Anthropic removes hidden device-scanning module from Claude Desktop after backlash",
+      "source": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+      "date": "Dec 30",
       "type": "company"
-    },
-    {
-      "title": "Startup funding hits a record $800B+ in 2026, led by AI",
-      "source": "Crunchbase News",
-      "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
-      "date": "Dec 28",
-      "type": "funding"
     }
   ],
   "newsArchive": {
@@ -2935,6 +2914,22 @@
         "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
         "date": "Dec 28",
         "type": "funding"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "title": "FT: OpenAI misses Q4 sales targets after $13.5B quarterly cash burn",
+        "source": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/",
+        "date": "Dec 30",
+        "type": "company"
+      },
+      {
+        "title": "Anthropic removes hidden device-scanning module from Claude Desktop after backlash",
+        "source": "BleepingComputer",
+        "url": "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+        "date": "Dec 30",
+        "type": "company"
       }
     ]
   },
