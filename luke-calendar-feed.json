@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-29T11:50:27+00:00",
+"updated": "2026-12-30T11:50:43+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
-"to": "2027-04-27",
+"to": "2027-04-28",
 "events": [
 {
 "date": "2026-01-15",
@@ -27203,6 +27203,87 @@
 "category": "Work",
 "src": "gcal",
 "gid": "113s437l1bgibfpjdnat7lvbak_20270427T233000Z"
+},
+{
+"date": "2027-04-28",
+"time": "09:40",
+"endTime": "09:45",
+"title": "Feed Sheba",
+"category": "Personal",
+"src": "gcal",
+"gid": "imou4av6de845tgv139sdfqgfc_20270428T134000Z"
+},
+{
+"date": "2027-04-28",
+"time": "10:00",
+"endTime": "11:00",
+"title": "Gym",
+"category": "Health",
+"src": "gcal",
+"gid": "9cle38ci0kmebm1g2ivt8em9pc_20270428T140000Z"
+},
+{
+"date": "2027-04-28",
+"time": "11:00",
+"endTime": "11:30",
+"title": "Shower",
+"category": "Health",
+"src": "gcal",
+"gid": "dnoi9ua7gp7vudagfbfi7qdv0k_20270428T150000Z"
+},
+{
+"date": "2027-04-28",
+"time": "11:30",
+"endTime": "12:00",
+"title": "Self Care",
+"category": "Health",
+"src": "gcal",
+"gid": "0piv2778eood87miarjlerh1eo_20270428T153000Z"
+},
+{
+"date": "2027-04-28",
+"time": "12:00",
+"endTime": "12:30",
+"title": "Lunch",
+"category": "Personal",
+"src": "gcal",
+"gid": "u6vapmri952nbdnpdapb8tpnss_20270428T160000Z"
+},
+{
+"date": "2027-04-28",
+"time": "12:30",
+"endTime": "13:15",
+"title": "Fresh Air",
+"category": "Health",
+"src": "gcal",
+"gid": "r94l1nitgno274f98nk1h5rf4g_20270428T163000Z"
+},
+{
+"date": "2027-04-28",
+"time": "13:15",
+"endTime": "17:00",
+"title": "AI Business Work",
+"category": "Work",
+"src": "gcal",
+"gid": "dliocch4ku6rsp0bhseumn4808_20270428T171500Z"
+},
+{
+"date": "2027-04-28",
+"time": "17:00",
+"endTime": "18:00",
+"title": "Dinner",
+"category": "Personal",
+"src": "gcal",
+"gid": "n83618m19ulp90t816qvteof1k_20270428T210000Z"
+},
+{
+"date": "2027-04-28",
+"time": "18:00",
+"endTime": "21:00",
+"title": "School Work",
+"category": "Work",
+"src": "gcal",
+"gid": "nk7kdgiodlddidfa34dn07rm24_20270428T220000Z"
 }
 ]
 }
