@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2026-12-31",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -792,39 +792,25 @@
   ],
   "news": [
     {
-      "title": "FT: OpenAI misses Q4 sales targets after $13.5B quarterly cash burn",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/",
-      "date": "Dec 30",
-      "type": "company"
-    },
-    {
-      "title": "Hacker steals code for two Gemini 4 models from Google test system",
+      "title": "Google confirms hacker stole code from two Gemini 4 models",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "date": "Dec 29",
+      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+      "date": "Dec 31",
       "type": "company"
     },
     {
-      "title": "Five top AI CEOs will testify to Congress on safety Feb. 9",
-      "source": "Techstrong.ai",
-      "url": "https://techstrong.ai/articles/top-ai-ceos-agree-to-testify-before-congress-on-safety-and-regulation-in-february/",
-      "date": "Dec 29",
-      "type": "policy"
+      "title": "Meta AI chief Alexandr Wang apologizes after leaked remarks on AI replacing humans",
+      "source": "The National",
+      "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
+      "date": "Dec 31",
+      "type": "company"
     },
     {
-      "title": "Report: Oracle to borrow nearly $16B from Broadcom for OpenAI chips",
-      "source": "Reuters via MarketScreener",
-      "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
-      "date": "Dec 29",
-      "type": "funding"
-    },
-    {
-      "title": "1X delivers its first Neo home robots, starting with friends and family",
-      "source": "The AI Insider",
-      "url": "https://theaiinsider.tech/2026/12/29/1x-begins-neo-humanoid-deliveries-to-friends-and-family-plans-wider-rollout-in-2027/",
-      "date": "Dec 29",
-      "type": "launch"
+      "title": "Anthropic says Claude Mythos ported one workload to AMD GPUs in three days",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
+      "date": "Dec 31",
+      "type": "research"
     }
   ],
   "newsArchive": {
@@ -2972,6 +2958,29 @@
         "url": "https://theaiinsider.tech/2026/12/29/1x-begins-neo-humanoid-deliveries-to-friends-and-family-plans-wider-rollout-in-2027/",
         "date": "Dec 29",
         "type": "launch"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "title": "Google confirms hacker stole code from two Gemini 4 models",
+        "source": "BleepingComputer",
+        "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+        "date": "Dec 31",
+        "type": "company"
+      },
+      {
+        "title": "Meta AI chief Alexandr Wang apologizes after leaked remarks on AI replacing humans",
+        "source": "The National",
+        "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
+        "date": "Dec 31",
+        "type": "company"
+      },
+      {
+        "title": "Anthropic says Claude Mythos ported one workload to AMD GPUs in three days",
+        "source": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
+        "date": "Dec 31",
+        "type": "research"
       }
     ]
   },
