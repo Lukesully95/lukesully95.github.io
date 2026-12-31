@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:50:43+00:00",
+"updated": "2026-12-31T01:50:22+00:00",
 "source": "Google Calendar (lsullivan59@fordham.edu) via Christopher",
 "from": "2026-01-15",
 "to": "2027-04-28",
@@ -16400,6 +16400,16 @@
 },
 {
 "date": "2027-01-01",
+"time": "01:00",
+"endTime": "03:00",
+"title": "NYE party at Series (Chelsea)",
+"category": "Personal",
+"src": "gcal",
+"gid": "r5er0o58hvkbsu3j9l3ctbhjbk",
+"location": "Series, Chelsea, NYC"
+},
+{
+"date": "2027-01-01",
 "time": "09:40",
 "endTime": "09:45",
 "title": "Feed Sheba",
@@ -17288,6 +17298,16 @@
 "category": "Personal",
 "src": "gcal",
 "gid": "8hipslheghibibv9v8eoj64lb4_20270111T170000Z"
+},
+{
+"date": "2027-01-11",
+"time": "13:00",
+"endTime": "17:00",
+"title": "Knicks vs Nuggets (Jack's tickets)",
+"category": "Personal",
+"src": "gcal",
+"gid": "er0nmp1md0ruu5vu46a8cg2uf0",
+"location": "Madison Square Garden"
 },
 {
 "date": "2027-01-11",
