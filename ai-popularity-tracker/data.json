@@ -792,13 +792,6 @@
   ],
   "news": [
     {
-      "title": "Google confirms hacker stole code from two Gemini 4 models",
-      "source": "BleepingComputer",
-      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
-      "date": "Dec 31",
-      "type": "company"
-    },
-    {
       "title": "Meta AI chief Alexandr Wang apologizes after leaked remarks on AI replacing humans",
       "source": "The National",
       "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
@@ -811,6 +804,27 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
       "date": "Dec 31",
       "type": "research"
+    },
+    {
+      "title": "Anthropic blocked break-in attempts around the time of Google's code theft",
+      "source": "ITdaily",
+      "url": "https://itdaily.com/news/security/attack-anthropic-google-gemini-code/",
+      "date": "Dec 31",
+      "type": "company"
+    },
+    {
+      "title": "Alibaba launches Qwen-Image-3.5, built to survive 100+ edits per picture",
+      "source": "Qwen",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "date": "Dec 30",
+      "type": "launch"
+    },
+    {
+      "title": "SK Hynix orders €6.5B of ASML machines to make more AI memory",
+      "source": "NL Times",
+      "url": "https://nltimes.nl/2026/12/30/asml-secures-eur65-billion-order-south-korean-chipmaker-sk-hynix",
+      "date": "Dec 30",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -2962,13 +2976,6 @@
     ],
     "2026-12-31": [
       {
-        "title": "Google confirms hacker stole code from two Gemini 4 models",
-        "source": "BleepingComputer",
-        "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
-        "date": "Dec 31",
-        "type": "company"
-      },
-      {
         "title": "Meta AI chief Alexandr Wang apologizes after leaked remarks on AI replacing humans",
         "source": "The National",
         "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
@@ -2981,6 +2988,27 @@
         "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
         "date": "Dec 31",
         "type": "research"
+      },
+      {
+        "title": "Anthropic blocked break-in attempts around the time of Google's code theft",
+        "source": "ITdaily",
+        "url": "https://itdaily.com/news/security/attack-anthropic-google-gemini-code/",
+        "date": "Dec 31",
+        "type": "company"
+      },
+      {
+        "title": "Alibaba launches Qwen-Image-3.5, built to survive 100+ edits per picture",
+        "source": "Qwen",
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "date": "Dec 30",
+        "type": "launch"
+      },
+      {
+        "title": "SK Hynix orders €6.5B of ASML machines to make more AI memory",
+        "source": "NL Times",
+        "url": "https://nltimes.nl/2026/12/30/asml-secures-eur65-billion-order-south-korean-chipmaker-sk-hynix",
+        "date": "Dec 30",
+        "type": "company"
       }
     ]
   },
@@ -4204,6 +4232,36 @@
               "proof": "Official"
             },
             {
+              "name": "Base44",
+              "maker": "Wix",
+              "users": 13000000,
+              "metric": "Total",
+              "asOf": "Dec 2026",
+              "source": "Base44",
+              "sourceUrl": "https://base44.com/base-code",
+              "color": "#c2410c",
+              "colors": [
+                "#c2410c",
+                "#fbbf24"
+              ],
+              "url": "https://base44.com/",
+              "history": [
+                {
+                  "date": "2025-11",
+                  "users": 2000000
+                },
+                {
+                  "date": "2026-08",
+                  "users": 10000000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 13000000
+                }
+              ],
+              "proof": "Official"
+            },
+            {
               "name": "Lovable",
               "maker": "AI app builder",
               "users": 8000000,
@@ -4276,33 +4334,11 @@
                 }
               ],
               "proof": "Official"
-            },
-            {
-              "name": "Base44",
-              "maker": "Wix",
-              "users": 2000000,
-              "metric": "Total",
-              "asOf": "Nov 2025",
-              "source": "Visionary Talks",
-              "sourceUrl": "https://visionarytalks.com/vibe-coding-by-market-share/",
-              "color": "#c2410c",
-              "colors": [
-                "#c2410c",
-                "#fbbf24"
-              ],
-              "url": "https://base44.com/",
-              "history": [
-                {
-                  "date": "2025-11",
-                  "users": 2000000
-                }
-              ],
-              "proof": "Reported"
             }
           ]
         }
       ],
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "marketing",
@@ -5140,7 +5176,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "legal",
@@ -5415,11 +5451,11 @@
             {
               "name": "Eve",
               "maker": "Plaintiff law firms",
-              "users": 2000,
+              "users": 1800,
               "metric": "Customers",
-              "asOf": "Sep 2026 (nearly 2,000)",
-              "source": "Eve press release",
-              "sourceUrl": "https://www.businesswire.com/news/home/20261028908176/en/More-Than-350000-Plaintiff-Cases-Now-Run-on-Eve-Up-75-Since-June",
+              "asOf": "Dec 2026 (over 1,800)",
+              "source": "Eve",
+              "sourceUrl": "https://www.eve.legal/",
               "color": "#be185d",
               "colors": [
                 "#be185d",
@@ -5436,8 +5472,8 @@
                   "users": 1400
                 },
                 {
-                  "date": "2026-09",
-                  "users": 2000
+                  "date": "2026-12",
+                  "users": 1800
                 }
               ],
               "proof": "Official"
@@ -5445,7 +5481,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-28"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "education",
