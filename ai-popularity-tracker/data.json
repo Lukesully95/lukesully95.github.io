@@ -806,11 +806,25 @@
       "type": "policy"
     },
     {
-      "title": "New York's RAISE Act for frontier AI models is now in effect",
-      "source": "Fisher Phillips",
-      "url": "https://www.fisherphillips.com/en/insights/insights/new-york-governor-signs-sweeping-ai-safety-law",
-      "date": "Jan 1",
-      "type": "policy"
+      "title": "Grok 5 opens as a limited beta for coding and engineering work",
+      "source": "TechEBlog",
+      "url": "https://www.techeblog.com/grok-5-beta-release-demo-features/",
+      "date": "Dec 31",
+      "type": "launch"
+    },
+    {
+      "title": "Two Claude subscribers sue Anthropic over hidden checks in its desktop app",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
+      "date": "Dec 31",
+      "type": "company"
+    },
+    {
+      "title": "Report: Nvidia to put 9 trillion won into Samsung chip-part plants",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+      "date": "Dec 31",
+      "type": "company"
     }
   ],
   "newsArchive": {
@@ -3013,11 +3027,25 @@
         "type": "policy"
       },
       {
-        "title": "New York's RAISE Act for frontier AI models is now in effect",
-        "source": "Fisher Phillips",
-        "url": "https://www.fisherphillips.com/en/insights/insights/new-york-governor-signs-sweeping-ai-safety-law",
-        "date": "Jan 1",
-        "type": "policy"
+        "title": "Grok 5 opens as a limited beta for coding and engineering work",
+        "source": "TechEBlog",
+        "url": "https://www.techeblog.com/grok-5-beta-release-demo-features/",
+        "date": "Dec 31",
+        "type": "launch"
+      },
+      {
+        "title": "Two Claude subscribers sue Anthropic over hidden checks in its desktop app",
+        "source": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
+        "date": "Dec 31",
+        "type": "company"
+      },
+      {
+        "title": "Report: Nvidia to put 9 trillion won into Samsung chip-part plants",
+        "source": "Wccftech",
+        "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+        "date": "Dec 31",
+        "type": "company"
       }
     ]
   },
@@ -3169,11 +3197,11 @@
             {
               "name": "PixVerse",
               "maker": "AI video generator",
-              "users": 150000000,
+              "users": 170000000,
               "metric": "Total",
-              "asOf": "Jul 2026 (over 150M)",
+              "asOf": "Dec 2026 (over 170M)",
               "source": "PixVerse",
-              "sourceUrl": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
+              "sourceUrl": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
               "color": "#7c3aed",
               "colors": [
                 "#7c3aed",
@@ -3188,6 +3216,10 @@
                 {
                   "date": "2026-07",
                   "users": 150000000
+                },
+                {
+                  "date": "2026-12",
+                  "users": 170000000
                 }
               ],
               "proof": "Official"
@@ -3277,7 +3309,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "image",
@@ -3574,7 +3606,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "music",
@@ -3897,7 +3929,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "writing",
@@ -5537,6 +5569,28 @@
               "proof": "Official"
             },
             {
+              "name": "Gauth",
+              "maker": "Homework helper",
+              "users": 86000000,
+              "metric": "Monthly",
+              "asOf": "Jul 2026",
+              "source": "Business Insider, via Dealroom",
+              "sourceUrl": "https://app.dealroom.co/news/feed/bytedance-s-gauth-edtech-app-hits-86m-users-adds-seedance-ai-video-lessons-for-back-to-school",
+              "color": "#1d4ed8",
+              "colors": [
+                "#1d4ed8",
+                "#a78bfa"
+              ],
+              "url": "https://www.gauthmath.com/",
+              "history": [
+                {
+                  "date": "2026-07",
+                  "users": 86000000
+                }
+              ],
+              "proof": "Reported"
+            },
+            {
               "name": "Quizlet",
               "maker": "Flashcards and studying",
               "users": 60000000,
@@ -5580,32 +5634,6 @@
                 {
                   "date": "2026-06",
                   "users": 4820000
-                }
-              ],
-              "proof": "Estimate"
-            },
-            {
-              "name": "Gauth",
-              "maker": "Homework helper",
-              "users": 4340000,
-              "metric": "Monthly",
-              "asOf": "Jun 2026 (app only, estimate)",
-              "source": "AICPB global app ranking",
-              "sourceUrl": "https://www.aicpb.com/ai-rankings/products/global-ai-rankings/apps",
-              "color": "#1d4ed8",
-              "colors": [
-                "#1d4ed8",
-                "#a78bfa"
-              ],
-              "url": "https://www.gauthmath.com/",
-              "history": [
-                {
-                  "date": "2026-05",
-                  "users": 7110000
-                },
-                {
-                  "date": "2026-06",
-                  "users": 4340000
                 }
               ],
               "proof": "Estimate"
@@ -5740,7 +5768,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     }
   ]
 }
