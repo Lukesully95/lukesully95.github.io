@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -792,39 +792,25 @@
   ],
   "news": [
     {
-      "title": "Meta AI chief Alexandr Wang apologizes after leaked remarks on AI replacing humans",
-      "source": "The National",
-      "url": "https://thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy",
-      "date": "Dec 31",
-      "type": "company"
+      "title": "Banks in Europe and Asia restrict online services amid AI-powered attacks",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+      "date": "Jan 1",
+      "type": "policy"
     },
     {
-      "title": "Anthropic says Claude Mythos ported one workload to AMD GPUs in three days",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-      "date": "Dec 31",
-      "type": "research"
+      "title": "New state AI laws take effect Jan. 1 in Colorado, New York and elsewhere",
+      "source": "CIO Dive",
+      "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/",
+      "date": "Jan 1",
+      "type": "policy"
     },
     {
-      "title": "Anthropic blocked break-in attempts around the time of Google's code theft",
-      "source": "ITdaily",
-      "url": "https://itdaily.com/news/security/attack-anthropic-google-gemini-code/",
-      "date": "Dec 31",
-      "type": "company"
-    },
-    {
-      "title": "Alibaba launches Qwen-Image-3.5, built to survive 100+ edits per picture",
-      "source": "Qwen",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "date": "Dec 30",
-      "type": "launch"
-    },
-    {
-      "title": "SK Hynix orders €6.5B of ASML machines to make more AI memory",
-      "source": "NL Times",
-      "url": "https://nltimes.nl/2026/12/30/asml-secures-eur65-billion-order-south-korean-chipmaker-sk-hynix",
-      "date": "Dec 30",
-      "type": "company"
+      "title": "New York's RAISE Act for frontier AI models is now in effect",
+      "source": "Fisher Phillips",
+      "url": "https://www.fisherphillips.com/en/insights/insights/new-york-governor-signs-sweeping-ai-safety-law",
+      "date": "Jan 1",
+      "type": "policy"
     }
   ],
   "newsArchive": {
@@ -3009,6 +2995,29 @@
         "url": "https://nltimes.nl/2026/12/30/asml-secures-eur65-billion-order-south-korean-chipmaker-sk-hynix",
         "date": "Dec 30",
         "type": "company"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "title": "Banks in Europe and Asia restrict online services amid AI-powered attacks",
+        "source": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+        "date": "Jan 1",
+        "type": "policy"
+      },
+      {
+        "title": "New state AI laws take effect Jan. 1 in Colorado, New York and elsewhere",
+        "source": "CIO Dive",
+        "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/",
+        "date": "Jan 1",
+        "type": "policy"
+      },
+      {
+        "title": "New York's RAISE Act for frontier AI models is now in effect",
+        "source": "Fisher Phillips",
+        "url": "https://www.fisherphillips.com/en/insights/insights/new-york-governor-signs-sweeping-ai-safety-law",
+        "date": "Jan 1",
+        "type": "policy"
       }
     ]
   },
