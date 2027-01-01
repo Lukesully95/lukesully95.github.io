@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:01:21.859961+00:00",
+  "updated": "2027-01-01T10:58:17.162029+00:00",
   "prices": {
     "AMZN": {
       "price": 270.02,
@@ -120,11 +120,11 @@
       "marketCap": 204613666302
     },
     "TCEHY": {
-      "price": 44.59,
-      "change": 0.08,
-      "changePct": 0.1797,
+      "price": 44.55,
+      "change": 0.04,
+      "changePct": 0.0899,
       "prevClose": 44.51,
-      "marketCap": 401515454302
+      "marketCap": 401155261754
     }
   }
 }
