@@ -1,6 +1,6 @@
 {
   "status": {
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "cadence": "Refreshes every morning"
   },
   "bots": [
@@ -792,39 +792,11 @@
   ],
   "news": [
     {
-      "title": "Banks in Europe and Asia restrict online services amid AI-powered attacks",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/world/article/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
-      "date": "Jan 1",
+      "title": "China's draft AI law calls for safety controls across the full AI lifecycle",
+      "source": "Unite.AI",
+      "url": "https://unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability",
+      "date": "Jan 2",
       "type": "policy"
-    },
-    {
-      "title": "New state AI laws take effect Jan. 1 in Colorado, New York and elsewhere",
-      "source": "CIO Dive",
-      "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/",
-      "date": "Jan 1",
-      "type": "policy"
-    },
-    {
-      "title": "Grok 5 opens as a limited beta for coding and engineering work",
-      "source": "TechEBlog",
-      "url": "https://www.techeblog.com/grok-5-beta-release-demo-features/",
-      "date": "Dec 31",
-      "type": "launch"
-    },
-    {
-      "title": "Two Claude subscribers sue Anthropic over hidden checks in its desktop app",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
-      "date": "Dec 31",
-      "type": "company"
-    },
-    {
-      "title": "Report: Nvidia to put 9 trillion won into Samsung chip-part plants",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
-      "date": "Dec 31",
-      "type": "company"
     }
   ],
   "newsArchive": {
@@ -3046,6 +3018,15 @@
         "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
         "date": "Dec 31",
         "type": "company"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "title": "China's draft AI law calls for safety controls across the full AI lifecycle",
+        "source": "Unite.AI",
+        "url": "https://unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability",
+        "date": "Jan 2",
+        "type": "policy"
       }
     ]
   },
