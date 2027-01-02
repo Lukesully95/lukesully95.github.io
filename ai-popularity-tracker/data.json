@@ -797,6 +797,34 @@
       "url": "https://unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability",
       "date": "Jan 2",
       "type": "policy"
+    },
+    {
+      "title": "OpenAI admits Codex app uploaded private code despite analytics being off",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/openai-admits-codex-uploaded-developers-code-even-with-analytics-turned-off/",
+      "date": "Jan 2",
+      "type": "company"
+    },
+    {
+      "title": "Anthropic says Claude sent chat titles to an outside fraud firm",
+      "source": "Axios",
+      "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+      "date": "Jan 1",
+      "type": "company"
+    },
+    {
+      "title": "AI notetaker Plaud says a hacker got into some customer recordings",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+      "date": "Jan 1",
+      "type": "company"
+    },
+    {
+      "title": "OpenAI model claims to disprove a 57-year-old black hole theory",
+      "source": "OfficeChai",
+      "url": "https://officechai.com/ai/openai-model-proposes-a-counterexample-to-roger-penroses-57-year-old-cosmic-censorship-conjecture/",
+      "date": "Jan 1",
+      "type": "research"
     }
   ],
   "newsArchive": {
@@ -3027,6 +3055,34 @@
         "url": "https://unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability",
         "date": "Jan 2",
         "type": "policy"
+      },
+      {
+        "title": "OpenAI admits Codex app uploaded private code despite analytics being off",
+        "source": "Neowin",
+        "url": "https://www.neowin.net/news/openai-admits-codex-uploaded-developers-code-even-with-analytics-turned-off/",
+        "date": "Jan 2",
+        "type": "company"
+      },
+      {
+        "title": "Anthropic says Claude sent chat titles to an outside fraud firm",
+        "source": "Axios",
+        "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+        "date": "Jan 1",
+        "type": "company"
+      },
+      {
+        "title": "AI notetaker Plaud says a hacker got into some customer recordings",
+        "source": "9to5Google",
+        "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+        "date": "Jan 1",
+        "type": "company"
+      },
+      {
+        "title": "OpenAI model claims to disprove a 57-year-old black hole theory",
+        "source": "OfficeChai",
+        "url": "https://officechai.com/ai/openai-model-proposes-a-counterexample-to-roger-penroses-57-year-old-cosmic-censorship-conjecture/",
+        "date": "Jan 1",
+        "type": "research"
       }
     ]
   },
@@ -3766,7 +3822,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "voice",
@@ -4091,7 +4147,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "coding",
@@ -4642,7 +4698,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "crm",
@@ -4920,7 +4976,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "finance",
